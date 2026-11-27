@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { DEFAULT, MONTHS, compare, normalizeScenario, configHash, CASE_VERSION, MODEL_VERSION, type Run, type Scenario } from './model';
+import { DEFAULT, MONTHS, compare, normalizeScenario, configHash, traceFor, CASE_VERSION, MODEL_VERSION, type Run, type Scenario } from './model';
 import {parseUserRate,exposureDelta,csv} from './experimentAnalytics';
 import './experiments.css';
 
@@ -37,10 +37,10 @@ const specs: Record<string,NumberSpec[]> = {
     {key:'yardCapacity',label:'Available yard slots',min:40,max:100,step:1,unit:'%',help:'Fraction of the case’s 13,500 TEU slots available in this scenario.'},
     {key:'rtgs',label:'RTG pool availability',min:0,max:24,step:1,unit:'RTGs',help:'Available cranes for finite yard work; not inferred from reported downtime.'},
     {key:'headTrucks',label:'Head-truck pool',min:0,max:36,step:1,unit:'units',help:'Assumed active internal transport resources, bounded by fleet count.'},
-    {key:'retrieval',label:'Retrieval duration factor',min:.5,max:1.5,step:.01,unit:'×',help:'Changes modeled retrieval duration and resource contention.'},
+    {key:'retrieval',label:'Retrieval duration factor',min:.5,max:1.5,step:.01,unit:'×',help:'Scales modeled yard handover duration and contention for shared equipment.'},
   ],
   'Truck gates & release': [
-    {key:'truckDemand',label:'Import pickup attempt ratio',min:0,max:2,step:.01,unit:'×',help:'0 = no requests; 1 = one per import lot; above 1 can create duplicate requests. Synthetic volumes, not observed visit counts.'},
+    {key:'truckDemand',label:'Truck delivery / pickup attempt ratio',min:0,max:2,step:.01,unit:'×',help:'0 = no delivery or pickup requests; 1 = one visit per modeled cargo unit; above 1 can create duplicate attempts. Missing export deliveries can hold loading. Synthetic volumes only.'},
     {key:'truckClustering',label:'Truck arrival clustering',min:0,max:100,step:1,unit:'%',help:'Changes timing at fixed truck demand.'},
     {key:'inLanes',label:'Available inbound lanes',min:0,max:10,step:1,unit:'lanes',help:'Maximum 10 entry lanes from the case.'},
     {key:'outLanes',label:'Available outbound lanes',min:0,max:8,step:1,unit:'lanes',help:'Maximum 8 exit lanes from the case.'},
@@ -91,46 +91,61 @@ const metricRows = [
   {key:'meanTrtH',label:'Mean turnaround',unit:'h',digits:1,scope:'Month arrivals completed by bounded tail; ATA → ATD'},
   {key:'borPct',label:'Calendar berth occupancy',unit:'%',digits:1,scope:'Occupied / all berth calendar hours'},
   {key:'availableBorPct',label:'Available-hour BOR',unit:'%',digits:1,scope:'Occupied / available berth hours'},
-  {key:'meanTruckMin',label:'Mean truck turn',unit:'min',digits:1,scope:'Month arrivals exited with cargo by bounded tail; approach → exit',card:true},
-  {key:'p90TruckMin',label:'P90 truck turn',unit:'min',digits:1,scope:'Month arrivals exited with cargo by bounded tail; 90th percentile'},
-  {key:'meanApproachMin',label:'Approach / staging wait',unit:'min',digits:1,scope:'Completed nonrejected month-arrival cohorts through bounded tail'},
+  {key:'meanTruckMin',label:'Mean truck turn',unit:'min',digits:1,scope:'Successful individual month-arrival visits closed by bounded tail; arrival → departure',card:true},
+  {key:'p90TruckMin',label:'P90 truck turn',unit:'min',digits:1,scope:'Successful individual month-arrival visits closed by bounded tail; 90th percentile'},
+  {key:'meanApproachMin',label:'Approach / staging queue',unit:'min',digits:1,scope:'Completed nonrejected month-arrival cohorts through bounded tail'},
   {key:'meanGateInWaitMin',label:'Inbound gate wait',unit:'min',digits:1,scope:'Completed nonrejected month-arrival cohorts through bounded tail'},
-  {key:'meanYardWaitMin',label:'Yard / release wait',unit:'min',digits:1,scope:'Completed nonrejected month-arrival cohorts through bounded tail'},
+  {key:'meanYardWaitMin',label:'Yard / release queue',unit:'min',digits:1,scope:'Completed nonrejected month-arrival cohorts through bounded tail'},
   {key:'meanGateOutWaitMin',label:'Outbound gate wait',unit:'min',digits:1,scope:'Completed nonrejected month-arrival cohorts through bounded tail'},
-  {key:'meanInsideMin',label:'Inside-terminal turn',unit:'min',digits:1,scope:'Inbound service start → exit; bounded tail'},
+  {key:'meanRoadMin',label:'Mean road travel',unit:'min',digits:1,scope:'Individual successful month-arrival visits; modeled moving intervals, not queue wait'},
+  {key:'peakEntryQueue',label:'Peak entrance queue',unit:'trucks',digits:0,scope:'Calendar peak simultaneous modeled entry-side waiting vehicles'},
+  {key:'peakYardQueue',label:'Peak yard queue',unit:'trucks',digits:0,scope:'Calendar peak simultaneous modeled yard-wait vehicles'},
+  {key:'peakExitQueue',label:'Peak exit queue',unit:'trucks',digits:0,scope:'Calendar peak simultaneous modeled exit-wait vehicles'},
+  {key:'meanInsideMin',label:'Inside-terminal turn',unit:'min',digits:1,scope:'Inbound check start → final modeled exit, including departure-road segment'},
   {key:'peakYardTeu',label:'Peak modeled yard stock',unit:'TEU',digits:0,scope:'Simulated stock, not case YOR proxy',card:true},
   {key:'meanYorPct',label:'Mean modeled YOR',unit:'%',digits:1,scope:'Time-weighted modeled stock / nominal 13,500 TEU slots'},
   {key:'endStock',label:'Closing yard stock',unit:'TEU',digits:0,scope:'At reference window end'},
-  {key:'throughputTeu',label:'Handled throughput',unit:'TEU',digits:0,scope:'Modeled handling boundary'},
+  {key:'throughputTeu',label:'Handled throughput',unit:'TEU',digits:0,scope:'Import discharges + export loads; no second count for yard transfers'},
   {key:'callsArrived',label:'Vessel arrivals',unit:'calls',digits:0,scope:'Selected window'},
   {key:'callsBerthed',label:'Berthed calls',unit:'calls',digits:0,scope:'Selected window'},
   {key:'callsCompleted',label:'Completed vessel calls',unit:'calls',digits:0,scope:'Selected window'},
   {key:'openCalls',label:'Open vessel calls',unit:'calls',digits:0,scope:'Not closed by cutoff'},
   {key:'unservedCalls',label:'Unserved vessel calls',unit:'calls',digits:0,scope:'Unserved at bounded continuation'},
-  {key:'truckArrived',label:'Truck arrivals',unit:'visits',digits:0,scope:'Represented visits in month-arrival cohort'},
+  {key:'truckArrived',label:'Truck arrivals',unit:'visits',digits:0,scope:'Individual synthetic visits in month-arrival cohort'},
+  {key:'importTruckArrived',label:'Import pickup arrivals',unit:'visits',digits:0,scope:'Individual pickup visits arriving during the month'},
+  {key:'exportTruckArrived',label:'Export delivery arrivals',unit:'visits',digits:0,scope:'Individual delivery visits arriving during the month'},
+  {key:'importTruckExited',label:'Successful import exits',unit:'visits',digits:0,scope:'Month arrivals with successful pickup and exit by bounded tail'},
+  {key:'exportTruckExited',label:'Successful export exits',unit:'visits',digits:0,scope:'Month arrivals with successful delivery and exit by bounded tail'},
+  {key:'importTruckOpen',label:'Open import visits',unit:'visits',digits:0,scope:'Pickup arrivals not closed by bounded tail'},
+  {key:'exportTruckOpen',label:'Open export visits',unit:'visits',digits:0,scope:'Delivery arrivals not closed by bounded tail'},
+  {key:'importDeliveredTeu',label:'Import cargo delivered',unit:'TEU',digits:0,scope:'Calendar import cargo transferred from yard to external trucks'},
+  {key:'exportReceivedTeu',label:'Export cargo received',unit:'TEU',digits:0,scope:'Calendar export cargo transferred from external trucks into the yard'},
+  {key:'exportLoadedTeu',label:'Export cargo loaded aboard',unit:'TEU',digits:0,scope:'Calendar export cargo successfully loaded onto assigned vessels'},
+  {key:'exportPendingTeu',label:'Export cargo pending',unit:'TEU',digits:0,scope:'Planned export TEU minus loaded TEU at month end; missing deliveries remain explicit'},
   {key:'truckExited',label:'Truck exits',unit:'visits',digits:0,scope:'Month-arrival cohort, nonrejected exits through bounded tail'},
   {key:'truckOpen',label:'Unclosed truck visits',unit:'visits',digits:0,scope:'Month-arrival cohort not closed by bounded tail'},
-  {key:'truckRejected',label:'Closed rejected truck visits',unit:'visits',digits:0,scope:'Month-arrival cohort closed without cargo through bounded tail'},
+  {key:'truckRejected',label:'Closed rejected truck visits',unit:'visits',digits:0,scope:'Month-arrival cohort closed without a successful custody transfer through bounded tail'},
   {key:'truckOpenAtMonthEnd',label:'Open truck visits at month end',unit:'visits',digits:0,scope:'Calendar cutoff, not bounded tail'},
   {key:'truckExitedInMonth',label:'Truck exits within month',unit:'visits',digits:0,scope:'Calendar cutoff; nonrejected exits'},
-  {key:'truckRejectedInMonth',label:'Rejected truck visits within month',unit:'visits',digits:0,scope:'Calendar cutoff; completed without cargo'},
+  {key:'truckRejectedInMonth',label:'Rejected truck visits within month',unit:'visits',digits:0,scope:'Calendar cutoff; closed without a successful custody transfer'},
   {key:'unallocatedTeu',label:'Unallocated planned workload',unit:'TEU',digits:0,scope:'Planned aggregate not assigned to synthetic calls'},
   {key:'vesselWaitHours',label:'Vessel waiting exposure',unit:'vessel·h',digits:1,scope:'ATA → ATB sum for month arrivals berthed by bounded tail'},
-  {key:'truckWaitHours',label:'Truck queue-time exposure',unit:'truck·h',digits:1,scope:'Weighted sum of queue waits for month arrivals exited nonrejected by tail'},
+  {key:'truckWaitHours',label:'Truck queue-time exposure',unit:'truck·h',digits:1,scope:'Sum of disjoint queue intervals (travel excluded), successful month-arrival visits closed by tail'},
   {key:'berthOccupiedH',label:'Occupied hours',unit:'berth·h',digits:1,scope:'Clipped to calendar window'},
   {key:'berthAvailableH',label:'Available hours',unit:'berth·h',digits:1,scope:'Clipped to calendar window'}
 ] as const;
 const readMetric=(metrics:Run['metrics']|null|undefined,key:string):number|null=>{const v=metrics?(metrics as unknown as Record<string,unknown>)[key]:null;return typeof v==='number'&&Number.isFinite(v)?v:null;};
-type Branch = {id:string;name:string;scenario:Scenario;metrics:Run['metrics'];configHash:string;modelVersion:string;caseVersion:string;windowSec:number;horizonSec:number;created:string};
+type Branch = {id:string;name:string;scenario:Scenario;metrics:Run['metrics'];configHash:string;modelVersion:string;caseVersion:string;windowSec:number;horizonSec:number;created:string;assumptions:string[]};
 type SweepPoint={factor:string;value:number;seed:number;metrics:Run['metrics'];configHash:string;runtimeMs:number};
 type SweepResult={points:SweepPoint[];levels:number[];seedCount:number;factor:string;scenario:Scenario;elapsedMs:number};
-const BRANCH_KEY='snp.exp.branches.v1';
+const BRANCH_KEY='snp.exp.branches.v2';
+function hasLegacyBranches(){try{return (JSON.parse(localStorage.getItem('snp.exp.branches.v1')||'[]') as unknown[])?.length>0;}catch{return false;}}
 function loadBranches():Branch[]{
   try {
     const raw=JSON.parse(localStorage.getItem(BRANCH_KEY)||'[]');if(!Array.isArray(raw))return [];
     const valid:Branch[]=[];
     for(const b of raw.slice(0,3)){
-      if(!b||typeof b.name!=='string'||!b.scenario||!b.metrics||b.caseVersion!==CASE_VERSION||b.modelVersion!==MODEL_VERSION)continue;
+      if(!b||typeof b.name!=='string'||!b.scenario||!b.metrics||!Array.isArray(b.assumptions)||b.caseVersion!==CASE_VERSION||b.modelVersion!==MODEL_VERSION)continue;
       try{const scenario=normalizeScenario(b.scenario); if(configHash(scenario)!==b.configHash)continue;valid.push({...b,name:b.name.slice(0,64),scenario});}catch{/* invalid or unsupported branch ignored */}
     }
     return valid;
@@ -150,7 +165,7 @@ const presetDefinitions:{name:string;change:(s:Scenario)=>Partial<Scenario>;hint
   {name:'Yard contention',change:()=>({yardCapacity:55,rtgs:8}),hint:'Constrain yard reception and shared crane capacity; changes two assumptions.'},
   {name:'Release latency',change:()=>({releaseHours:24}),hint:'Set modeled cargo release latency to one day.'},
   {name:'Migration fixture · A',change:()=>({...DEFAULT,calls:4,teu:20000,rtgs:1,clustering:100,truckClustering:100,releaseHours:0,gateSpeed:1}),hint:'Extreme synthetic yard stress: four large calls and one RTG. Capture the result, then apply B.'},
-  {name:'Migration fixture · B',change:()=>({...DEFAULT,calls:4,teu:20000,rtgs:1,clustering:100,truckClustering:100,releaseHours:0,gateSpeed:.5}),hint:'Same extreme stress fixture with faster gate checks; compare queue migration within the matched branch.'},
+  {name:'Migration fixture · B',change:()=>({...DEFAULT,calls:4,teu:20000,rtgs:1,clustering:100,truckClustering:100,releaseHours:0,gateSpeed:.5}),hint:'Same stress fixture with faster gate checks; inspect queue migration and completed cohorts within the matched branch.'},
 ];
 const sensitivitySpec:Record<string,{label:string;levels:number[]}>={
   clustering:{label:'Vessel clustering (%)',levels:[0,50,100]},
@@ -160,7 +175,7 @@ const sensitivitySpec:Record<string,{label:string;levels:number[]}>={
   gateSpeed:{label:'Gate duration factor',levels:[.5,1,2]}
 };
 function branchFromRun(run:Run,name:string):Branch{
-  return {id:run.configHash+'-'+Date.now(),name,scenario:{...run.scenario,berths:[...run.scenario.berths]},metrics:run.metrics,configHash:run.configHash,caseVersion:run.caseVersion,modelVersion:run.modelVersion,windowSec:run.windowSec,horizonSec:run.horizonSec,created:new Date().toISOString()};
+  return {id:run.configHash+'-'+Date.now(),name,scenario:{...run.scenario,berths:[...run.scenario.berths]},metrics:run.metrics,configHash:run.configHash,caseVersion:run.caseVersion,modelVersion:run.modelVersion,windowSec:run.windowSec,horizonSec:run.horizonSec,created:new Date().toISOString(),assumptions:[...run.assumptions]};
 }
 function BarPanel({row,series}:{row:typeof metricRows[number];series:{label:string;metrics:Run['metrics'];kind:string}[]}){
   const values=series.map(item=>({...item,value:readMetric(item.metrics,row.key)}));
@@ -172,7 +187,7 @@ export default function Experiments({draft,setDraft,run,reference,onRun,onCancel
   const [branches,setBranches]=useState<Branch[]>(loadBranches);
   const [branchName,setBranchName]=useState('');
   const [selectedBranch,setSelectedBranch]=useState<string>('');
-  const [branchNotice,setBranchNotice]=useState('');
+  const [branchNotice,setBranchNotice]=useState(()=>hasLegacyBranches()?'V1 comparison branches remain archived in this browser and are excluded from V2 comparisons. Re-run their inputs to make a V2 branch.':'');
   const [traceId,setTraceId]=useState('');
   const [traceSearch,setTraceSearch]=useState('');
   const [tracePage,setTracePage]=useState(0);
@@ -199,16 +214,28 @@ export default function Experiments({draft,setDraft,run,reference,onRun,onCancel
     ...(run?[{label:'Selected',metrics:run.metrics,kind:'selected'}]:[]),
     ...(branch?[{label:branch.name,metrics:branch.metrics,kind:'branch'}]:[])
   ],[reference,run,branch]);
-  const entities=useMemo(()=>{
-    if(!run)return [];
-    const seen=new Map<string,{id:string;kind:string}>();
-    for(const event of run.ledger){for(const id of [event.subjectId,event.traceId]){if(id&&!seen.has(id))seen.set(id,{id,kind:event.kind});}}
-    return Array.from(seen.values());
+  // Keep the full collection of visits in the run only; materialize at most 100
+  // matching options. A full-month run may contain >100,000 individual visits.
+  const contextEntities=useMemo(()=>{
+    const known=new Map<string,{id:string;kind:string}>();
+    if(!run)return known;
+    for(const v of run.vessels)known.set(v.id,{id:v.id,kind:'Vessel call'});
+    for(const t of run.trucks)if(!known.has(t.lotId))known.set(t.lotId,{id:t.lotId,kind:'Cargo batch'});
+    // Truck IDs and cargo units are indexed directly from their complete journeys.
+    for(const event of run.ledger){for(const id of [event.subjectId,event.traceId])if(id&&!id.startsWith('T')&&!/-(I|E)\d+$/.test(id)&&!known.has(id))known.set(id,{id,kind:event.kind});}
+    return known;
   },[run]);
-  const activeTrace=traceId&&entities.some(e=>e.id===traceId)?traceId:(run?.ledger.find(e=>e.waitReasons&&e.waitReasons.length)?.subjectId||entities[0]?.id||'');
-  const matchingEntities=useMemo(()=>entities.filter(e=>e.id.toLowerCase().includes(traceSearch.trim().toLowerCase())),[entities,traceSearch]);
-  const traceOptions=useMemo(()=>{const list=matchingEntities.slice(0,100);if(activeTrace&&!list.some(e=>e.id===activeTrace)){return [{id:activeTrace,kind:'Selected'},...list];}return list;},[activeTrace,matchingEntities]);
-  const trace=useMemo(()=>run?.ledger.filter(e=>(e.subjectId===activeTrace||e.traceId===activeTrace)&&(traceFilter==='all'||e.waitReasons?.length))||[],[run,activeTrace,traceFilter]);
+  const activeTrace=useMemo(()=>traceId&&(contextEntities.has(traceId)||run?.trucks.some(t=>t.id===traceId||t.cargoId===traceId))?traceId:(run?.ledger.find(e=>e.waitReasons&&e.waitReasons.length)?.subjectId||contextEntities.keys().next().value||run?.trucks[0]?.id||''),[traceId,run,contextEntities]);
+  const entitySearch=useMemo(()=>{
+    const options:{id:string;kind:string}[]=[],term=traceSearch.trim().toLowerCase();
+    let total=0,matchedCount=0;
+    const consider=(id:string,kind:string)=>{total++;if(!term||id.toLowerCase().includes(term)){matchedCount++;if(options.length<100)options.push({id,kind})}};
+    for(const e of contextEntities.values())consider(e.id,e.kind);
+    for(const t of run?.trucks??[]){consider(t.id,'Truck visit');if(t.attempt===0)consider(t.cargoId,'Cargo unit');}
+    return {options,total,matchedCount};
+  },[run,contextEntities,traceSearch]);
+  const traceOptions=useMemo(()=>{const list=entitySearch.options;if(activeTrace&&!list.some(e=>e.id===activeTrace)){return [{id:activeTrace,kind:'Selected'},...list.slice(0,99)];}return list;},[activeTrace,entitySearch]);
+  const trace=useMemo(()=>run&&activeTrace?traceFor(run,activeTrace).filter(e=>traceFilter==='all'||(e.waitReasons?.length??0)>0):[],[run,activeTrace,traceFilter]);
   useEffect(()=>setTracePage(0),[run,activeTrace,traceFilter]);
   function updateNum(spec:NumberSpec,value:number) {
     let next={...draft,[spec.key]:value};
@@ -252,7 +279,7 @@ export default function Experiments({draft,setDraft,run,reference,onRun,onCancel
   function exportComparison(){
     const runs=[...(reference?[{label:'reference',run:reference}]:[]),...(run?[{label:'selected',run}]:[]),...(branch?[{label:branch.name,run:branch}]:[])];
     const branchComparison=branch&&run?{matched:branchMatched,referenceBranchId:branch.id,metrics:Object.fromEntries(metricRows.map(row=>{const a=readMetric(branch.metrics,row.key),b=readMetric(run.metrics,row.key);return [row.key,{reference:a,scenario:b,delta:a!==null&&b!==null?b-a:null}]}))}:null;
-    const payload={schema:'snp-comparison/1',created:new Date().toISOString(),timezone:'Asia/Jakarta',kind:'Simulated comparison',comparison:matched,branchComparison,runs:runs.map(({label,run:r})=>({label,scenario:r.scenario,caseVersion:r.caseVersion,modelVersion:r.modelVersion,configHash:r.configHash,windowSec:r.windowSec,horizonSec:r.horizonSec,metrics:r.metrics,assumptions:'assumptions' in r?r.assumptions:run?.assumptions??reference?.assumptions??[]})),metricDefinitions:metricRows.map(r=>({key:r.key,label:r.label,scope:r.scope,unit:r.unit})),sensitivity:sweepResult,customerTimeExposure:{period:run?monthTitle(run.scenario.month):null,comparisonPeriod:reference?monthTitle(reference.scenario.month):null,carrier:{costPerVesselHourIDR:costValid(costShip)?Number(costShip):null,deltaIDR:monetaryDelta('vesselWaitHours',costShip),denominator:'Modeled vessel waiting hours'},truckUser:{costPerTruckHourIDR:costValid(costTruck)?Number(costTruck):null,deltaIDR:monetaryDelta('truckWaitHours',costTruck),denominator:'Modeled completed-visit truck queue-hours'},terminalRevenueImpact:null,note:'Customer exposures, not terminal revenue or annualized amounts'}};
+    const payload={schema:'snp-comparison/2',created:new Date().toISOString(),timezone:'Asia/Jakarta',kind:'Simulated comparison',comparison:matched,branchComparison,runs:runs.map(({label,run:r})=>({label,scenario:r.scenario,caseVersion:r.caseVersion,modelVersion:r.modelVersion,configHash:r.configHash,windowSec:r.windowSec,horizonSec:r.horizonSec,metrics:r.metrics,assumptions:r.assumptions})),metricDefinitions:metricRows.map(r=>({key:r.key,label:r.label,scope:r.scope,unit:r.unit})),sensitivity:sweepResult,customerTimeExposure:{period:run?monthTitle(run.scenario.month):null,comparisonPeriod:reference?monthTitle(reference.scenario.month):null,carrier:{costPerVesselHourIDR:costValid(costShip)?Number(costShip):null,deltaIDR:monetaryDelta('vesselWaitHours',costShip),denominator:'Modeled vessel waiting hours'},truckUser:{costPerTruckHourIDR:costValid(costTruck)?Number(costTruck):null,deltaIDR:monetaryDelta('truckWaitHours',costTruck),denominator:'Modeled completed-visit truck queue-hours'},terminalRevenueImpact:null,note:'Customer exposures, not terminal revenue or annualized amounts'}};
     download('snp-comparison-'+(run?.configHash||'draft')+'.json',JSON.stringify(payload,null,2),'application/json');
   }
   function exportMetrics(){
@@ -284,7 +311,7 @@ export default function Experiments({draft,setDraft,run,reference,onRun,onCancel
           <p>Case reference: <strong>{f(refObserved?.calls,0)} calls · {f(refObserved?.teu,0)} TEU</strong></p>
           <button type="button" className="exp-button primary exp-action-full" style={{marginTop:12}} onClick={onRun} disabled={busy||sweepBusy}>{busy?'Computing…':'▶ Run comparison'}</button>
           {busy&&<button type="button" className="exp-button exp-action-full" onClick={onCancel}>Cancel pending run</button>}
-          <div className="exp-preset-grid">{presetDefinitions.map(p=><button key={p.name} type="button" className="exp-preset" title={p.hint} onClick={()=>setDraft({...draft,...p.change(draft)})}>{p.name}</button>)}</div><p style={{marginTop:10}}>Queue migration demo: run fixture A (extreme yard stress), capture the result below, then run B to compare faster gate checks while holding all other inputs fixed.</p>
+          <div className="exp-preset-grid">{presetDefinitions.map(p=><button key={p.name} type="button" className="exp-preset" title={p.hint} onClick={()=>setDraft({...draft,...p.change(draft)})}>{p.name}</button>)}</div><p style={{marginTop:10}}>Queue migration demo: run fixture A (extreme yard stress), capture the result below, then run B to compare faster gate checks while holding all other inputs fixed. Compare queue peaks, wait and open work together: faster gates do not guarantee lower total delay.</p>
         </div>
         {Object.entries(specs).map(([group,fields],i)=><details key={group} className="exp-control-group" open={i===0?true:undefined}>
           <summary>{group}</summary><div className="exp-group-body">
@@ -304,8 +331,15 @@ export default function Experiments({draft,setDraft,run,reference,onRun,onCancel
         <section className="exp-card exp-comparison" aria-label="Computed comparison">
           <div className="exp-section-header"><div><span className="exp-label">02 / computed outcome</span><h2>Reference vs selected run</h2></div><span className={'exp-badge '+(matched&&!matched.matched?'warn':'')}>{matched?(matched.matched?'Matched workload':'Unpaired comparison'):'Awaiting run'}</span></div>
           {matched&&<div className={'exp-status '+(!matched.matched?'warn':'')}>{matched.reason} {matched.matched?'Differences describe the modeled condition, not proven real-world causes.':'Counts, horizons or populations may differ; inspect denominators before interpreting a difference.'}</div>}
-          {run?<><p>{monthTitle(run.scenario.month)} · {run.scenario.calls} designed calls · {f(run.scenario.teu,0)} designed TEU · seed {run.scenario.seed} · <strong>Simulated</strong> — calendar quantities clip to the month; completed-arrival waiting and truck-turn metrics can include bounded continuation.</p>
+          {run?<><p>{monthTitle(run.scenario.month)} · {run.scenario.calls} designed calls · {f(run.scenario.teu,0)} designed TEU · seed {run.scenario.seed} · <strong>Simulated</strong> — calendar quantities clip to the month; completed-arrival waiting and truck-turn metrics can include bounded continuation. Road motion is separated from waiting.</p>
             <div className="exp-metrics">{metricRows.filter(r=>'card' in r&&r.card).map((row)=>{const a=readMetric(reference?.metrics,row.key),b=readMetric(run.metrics,row.key),d=a!==null&&b!==null?b-a:null;return <article className="exp-metric" key={row.key}><span className="exp-label">{row.label}</span><div className="exp-metric-value">{f(b,row.digits)}<span className="exp-metric-unit">{row.unit}</span></div><div className="exp-metric-delta"><span>{delta(d,row.digits)} vs reference</span></div><small>{row.scope}</small></article>})}</div>
+            <div className="exp-ops-summary" aria-label="Individual truck flow and queue comparison">
+              <div className="exp-ops-heading"><span className="exp-label">Operational anatomy / individual modeled visits</span><h3>Two-direction cargo flow</h3><p>Successful import and export journeys are counted separately. A pending visit is not a completion; cargo movements and successful truck exits are different boundaries.</p></div>
+              <div className="exp-ops-grid">{(['import','export'] as const).map(direction=>{const a=readMetric(run.metrics,direction+'TruckArrived'),complete=readMetric(run.metrics,direction+'TruckExited'),open=readMetric(run.metrics,direction+'TruckOpen');const closedUnsuccessful=a!==null&&complete!==null&&open!==null?a-complete-open:null;return <article key={direction} className={'exp-flow-card '+direction}><span className="exp-label">{direction==='import'?'Import · empty in, loaded out':'Export · loaded in, empty out'}</span><strong>{f(complete,0)} <small>successful exits</small></strong>{a!==null&&a>0&&complete!==null&&<div className="exp-flow-track" aria-hidden="true"><span style={{width:Math.min(100,100*complete/a)+'%'}}/></div>}<dl><div><dt>Arrived</dt><dd>{f(a,0)}</dd></div><div><dt>Open at tail</dt><dd>{f(open,0)}</dd></div><div><dt>Other closed</dt><dd>{f(closedUnsuccessful,0)}</dd></div></dl></article>})}</div>
+              <div className="exp-cargo-grid">{metricRows.filter(r=>['importDeliveredTeu','exportReceivedTeu','exportLoadedTeu','exportPendingTeu'].includes(r.key)).map(row=><div key={row.key}><strong>{f(readMetric(run.metrics,row.key),0)} <small>TEU</small></strong><span>{row.label}</span><small title={row.scope}>{row.scope}</small></div>)}</div>
+              <div className="exp-bars-grid">{metricRows.filter(r=>['peakEntryQueue','peakYardQueue','peakExitQueue','meanRoadMin'].includes(r.key)).map(row=><BarPanel row={row} series={series} key={row.key}/>)}</div>
+              <p className="exp-footnote">Queue peaks count concurrent modeled waiting vehicles within the calendar month, not historical GPS observations. The queues shown in the port replay use the same run states. Peak values at different stages need not occur at the same timestamp.</p>
+            </div>
             <div className="exp-compare-key">{series.map(item=><span className={'exp-key-dot '+item.kind} key={item.kind}>{item.label}</span>)}</div>
             {branch&&<p style={{marginBottom:10}}><span className={'exp-badge '+(branchMatched?'':'warn')}>{branchMatched?'Matched branch pair':'Unpaired branch'}</span> {branch.name} → selected; branch delta excludes the reference.</p>}
             <div className="exp-bar-chart">{metricRows.filter(r=>['meanWaitH','meanTruckMin','meanYardWaitMin','meanYorPct'].includes(r.key)).map(row=><BarPanel row={row} series={series} key={row.key}/>)}</div>
@@ -325,10 +359,10 @@ export default function Experiments({draft,setDraft,run,reference,onRun,onCancel
         </section>
 
         <section className="exp-card" id="exp-entity-trace">
-          <div className="exp-section-header"><div><span className="exp-label">04 / event lineage</span><h2>Trace a modeled entity</h2></div><span className="exp-badge neutral">Ledger events</span></div>
-          <p>Inspect actual emitted events. Every transition is in Asia/Jakarta time; the simulation may continue beyond the selected month. Search vessel, lot or truck IDs to trace all related transitions. The option list shows at most 100 matching IDs at a time.</p>
-          <div className="exp-step-controls"><label>Find ID<input type="search" className="exp-select" value={traceSearch} placeholder="e.g. L001-001" onChange={e=>setTraceSearch(e.target.value)} /></label><label>Entity<select className="exp-select" aria-label="Trace entity" value={activeTrace} onChange={e=>setTraceId(e.target.value)} disabled={!entities.length}>{traceOptions.length?traceOptions.map(e=><option value={e.id} key={e.id}>{e.id}</option>):<option value="">No events</option>}</select></label><label>Event filter<select className="exp-select" value={traceFilter} onChange={e=>setTraceFilter(e.target.value as typeof traceFilter)}><option value="all">All transitions</option><option value="waiting">Waiting constraints</option></select></label></div>
-          <p>{f(matchingEntities.length,0)} matching IDs of {f(entities.length,0)} in the ledger.</p>
+          <div className="exp-section-header"><div><span className="exp-label">04 / event lineage</span><h2>Trace a modeled entity</h2></div><span className="exp-badge neutral">Recorded transitions</span></div>
+          <p>Inspect recorded model transitions, including individual truck journeys reconstructed from stored timestamps. Every transition is in Asia/Jakarta time; the simulation may continue beyond the selected month. Search vessel, cargo unit, lot or truck IDs for linked cargo and resource events. At most 100 matches appear in the selector at a time.</p>
+          <div className="exp-step-controls"><label>Find ID<input type="search" className="exp-select" value={traceSearch} placeholder="e.g. T001-001-I01" onChange={e=>setTraceSearch(e.target.value)} /></label><label>Entity<select className="exp-select" aria-label="Trace entity" value={activeTrace} onChange={e=>setTraceId(e.target.value)} disabled={!entitySearch.total}>{traceOptions.length?traceOptions.map(e=><option value={e.id} key={e.id}>{e.id}</option>):<option value="">No events</option>}</select></label><label>Event filter<select className="exp-select" value={traceFilter} onChange={e=>setTraceFilter(e.target.value as typeof traceFilter)}><option value="all">All transitions</option><option value="waiting">Waiting constraints</option></select></label></div>
+          <p>{f(entitySearch.matchedCount,0)} matching IDs of {f(entitySearch.total,0)} in the run.</p>
           {trace.length&&run?<ol className="exp-trace">{trace.slice(tracePage*40,tracePage*40+40).map(e=><li key={e.id}><time>{clock(run.scenario.month,e.timeSec)}</time><span className="exp-trace-point"/><div><strong>{e.kind.replace(/[_-]/g,' ')}</strong><small>{e.detail}</small>{e.resourceId&&<small>Resource: {e.resourceId}</small>}{e.waitReasons?.length?<small>Constraint(s): {e.waitReasons.join(' · ')}</small>:null}<small>Lineage: {e.sourceOrAssumptionIds.join(', ')||'Modeled transition'}</small></div>{onFocus&&<button type="button" onClick={()=>onFocus(e.subjectId,e.timeSec)}>View event ↗</button>}</li>)}</ol>:<div className="exp-status">No matching transitions for the selected entity and filter.</div>}
           {trace.length>40&&<div className="exp-actions" style={{marginTop:10}}><button type="button" className="exp-button" disabled={tracePage===0} onClick={()=>setTracePage(n=>n-1)}>Previous 40</button><span className="exp-footnote" style={{marginTop:0}}>Events {tracePage*40+1}–{Math.min((tracePage+1)*40,trace.length)} of {f(trace.length,0)}</span><button type="button" className="exp-button" disabled={(tracePage+1)*40>=trace.length} onClick={()=>setTracePage(n=>n+1)}>Next 40</button></div>}
           <button type="button" className="exp-button" style={{marginTop:12}} disabled={!trace.length} onClick={()=>download('snp-trace-'+activeTrace+'.csv','\uFEFF'+csv([['time_sec','event','subject','resource','quantity','unit','wait_reasons','lineage','detail'],...trace.map(e=>[e.timeSec,e.kind,e.subjectId,e.resourceId,e.quantity,e.unit,e.waitReasons?.join('; '),e.sourceOrAssumptionIds.join('; '),e.detail])]),'text/csv;charset=utf-8')}>Export entity trace CSV</button>

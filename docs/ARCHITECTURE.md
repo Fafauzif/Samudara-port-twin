@@ -1,40 +1,29 @@
-# Application architecture and implementation notes
+# V2 application architecture
 
-## Runtime flow
+## Single source of truth
 
-```mermaid
-flowchart TD
-  A[Versioned scenario draft] --> B[Validated worker request]
-  B --> C[Deterministic event engine]
-  C --> D[Immutable ledger and trajectories]
-  D --> E[Time indexed snapshot]
-  E --> F[3D and 2D presentation]
-  E --> G[Inspector and event trace]
-  D --> H[Calendar and cohort metrics]
-  H --> I[Experiments and comparisons]
-  J[Case source register] --> G
-  J --> I
-  J --> K[Issues and Evidence]
-```
+The fictional port's physical operating sequence is computed by the deterministic local simulation. Rendering never determines berth assignment, cargo conservation, queue metrics, gate availability, equipment lease or service completion.
 
-React 19, Three.js 0.180, Zustand 5, TypeScript 5.9 and Vite 7; exact resolved dependencies in package-lock. State inside React owns the draft and completed run. Zustand owns the clock and selected entity. A dedicated module worker posts an immutable completed run and metadata; a monotonically increasing request ID rejects stale completion. Cancel terminates the worker and preserves last result. Worker failure displays a retry action; the saved scenario and case observations are not lost. The separate sensitivity worker runs a bounded comparison without mutating the active run. No backend or external assets.
+- Scenario inputs are validated before a dedicated worker computes a run.
+- The model records each external truck's unique visit identity, linked cargo unit, direction and compact time-stamped stage sequence, including explicit road travel. The audit ledger retains vessel/batch and representative real visit events; individual traces are reconstructed from the individual step records, not invented.
+- Given an integer WIB replay second, the model projects active actors, queues, occupancy and actual resource leases. Shared pure spatial functions map these states to architectural coordinates, road segments, service positions and ordered queue slots. Geometry and 2D/3D views share an identifier scheme and layout.
+- The visual layer renders real modeled actor identities, with a bounded exact visual subset if hardware/physical display capacity requires it. Its interpolation and camera don't mutate the operating model.
+- Both full-month and 30-minute operations replay use the same clock, snapshots and inputs. The 1× control accumulates fractional elapsed wall time until an integer model second advances. Seeking pauses; hidden tabs pause playback.
+- V2 retains the original four-page analytical workbench, case evidence register, scenario comparisons, local-only exports and source-linked issues.
+- To avoid retaining two large monthly traces in memory, the baseline reference is reduced to its scenario/metric/lineage summary; selected runs retain full operational records. Comparisons and exports use the baseline summary; the selected run supports detailed inspection.
 
-The view uses hash navigation for compatible static refresh and subpaths. Simulation time and entity selection are independent of orbit/pan/zoom. Data selection never reads telemetry from a canvas or draws dependent counts; the shared projection computes all analytical state. Clock controls use integer seconds from the selected month in WIB. Closing or rotating a panel does not alter run data.
+## Data contract
 
-## Persisted state
+The case has no historical individual truck, GPS, container-identity, road geometry, crane telemetry or mapped terminal layout. V2 accordingly labels all modeled traffic, cargo identities, synthetic routes, service stages, and equipment choreography as assumptions or simulated records. Case source values are unchanged. Visual quality never implies measured historical traffic, certified navigation, real terminal layout or causal impact. See model and evidence documentation.
 
-Scenario JSON schema 1 includes name, notes, normalized configuration, time, selected entity, timezone, case/model revision and exported date. Import requires complete known fields, supported revisions, valid numeric ranges and berth identifiers; 250 KB bound. A preview must be applied before it replaces current draft. The last saved scenario is read locally on reload. Branch storage is bounded to three computed summary records and avoids the full event ledger. Evidence and comparison exports are distinct from replay settings. Local storage errors are handled by keeping state in memory and offering explicit export. No secret or real customer data is required. The app uses browser-managed downloads, no upload endpoint.
+## Compatibility and deployment
 
-## Deliberate boundaries
+Project structure, static Vite output, relative asset paths, hash navigation and Vercel configuration are unchanged. V2 source files can replace their V1 counterparts in the repository root. The app does not upload scenario data. Model execution and replay operate in the browser.
 
-- Fixed 2025 month reference, empty start plus bounded 14-day continuation. Month calendar metrics and arrival-cohort outcomes have different denominators.
-- Representative synthetic grouped imports; aggregate non-import quay load. Six schematic blocks, no individual ship manifests or historical visit identities.
-- Ready-compatible dispatch and strict ordering; assumed closure window affects start of transit, not navigational clearance.
-- Reach stackers, maintenance calendar, workforce safety, digital adoption, hinterland, and market diversion are case context where direct telemetry is unavailable; no inferred failure, accident or customer-switch probabilities.
-- Energy and financial exposure are explicit, scoped arithmetic, not investment analysis. Avoid mixing carrier/truck user costs with operator profit or revenue.
-- Three rendering is optional; semantic 2D, inspector and analytical pages remain available without WebGL. Resource/geographic rendering is schematic.
-- Real physical midrange phone GPU/iOS hardware was not available in this build environment. See QA for browser software-rendering and viewport evidence.
+Schema-1 scenario files from the original V1, with the same case-data revision, are accepted as input settings and recomputed by V2. V1 grouped-truck selections are cleared by migration; no V1 outcomes are silently reused. Local current-scenario saves use a separate V2 storage key while reading a compatible old input record on first upgrade. Old comparison records remain stored separately and are excluded from matched V2 outcomes.
 
-## Build and release
+A worker generation token rejects stale run results. Cancellation terminates pending computation and retains the last completed run. Storage quota failures and invalid import inputs are handled without discarding the last result.
 
-The lockfile is generated with npm. Vercel configuration selects the Vite static builder, source-relative asset paths and dist output. The package contains authored code, scoped fixtures, docs and tested build only; excludes node_modules, IDE metadata, raw user attachment and credentials. Do not make a public release without reviewing competition data-sharing rules.
+## Verification
+
+See docs/V2_QA.md for actual current results and coverage. docs/QA.md is the prior V1 audit, retained as historical baseline and not a V2 certification.

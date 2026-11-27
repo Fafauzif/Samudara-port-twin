@@ -1,0 +1,60 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> samudra-nusantara-port-twin@2.0.0 test
+> node --experimental-strip-types --test --test-concurrency=1 tests/*.test.*
+
+✔ Source catalog IDs, scopes, labels, and discrepancies (1.776803ms)
+✔ Annual risk register explicitly observed, not injury forecasts (0.315691ms)
+✔ Carrier time/exposure respects missing rates, zero and signs (0.226556ms)
+✔ Shore power net emission units and signs, before losses (0.298929ms)
+✔ Priority formula handles missing/invalid weights and cannot exceed 100 (0.414211ms)
+✔ CSV text formula prefixes neutralized while numeric signs preserved (7.979984ms)
+✔ Missing and invalid rates remain unavailable; signed owner deltas (1.11256ms)
+✔ Comparison CSV does not turn textual formula prefixes into spreadsheet formulas (0.452561ms)
+✔ Matched V2 gate-speed pair preserves designed work, with independently summed individual queue/travel clocks (1781.288852ms)
+✔ shared berth descriptors exactly match lengths/depth and assigned nominal crane totals (1.127149ms)
+✔ yard descriptors are non-overlapping and shared IDs cover all six blocks (0.891796ms)
+✔ case authority unchanged, calendar and berth proxy (1.643468ms)
+✔ whole calendar official workload, complete bounded tail, independently projected throughput and utilization (67.858478ms)
+✔ one vessel exact one import and one export journey with complete linked cargo conservation (9.778818ms)
+✔ individual timed road steps, lane clocks, no negative/silent journey gaps (12.411898ms)
+✔ determinism on independent medium runs and paired keyed scenario (665.179414ms)
+✔ actual incompatible bookmark, open berth and no overlapping vessel reservations (5.803155ms)
+✔ bookmarked roadway motion and actual final-timestamp queue peaks (44.095074ms)
+✔ physical eligibility at equality, infeasible fixture has no phantom export truck appointments (3.772786ms)
+✔ zero demand or unavailable marine/gates/yard equipment bounded without fabricated export completion (24.093812ms)
+✔ zero demand hold is explicit and unprocessed export preserved (4.157891ms)
+✔ release latency and duplicate individual import/export visits cannot handle cargo twice (6.417326ms)
+✔ exact lane leases and individual resource traces do not overlap (1420.444813ms)
+✔ snapshot active stage totals, physical queue rank ordering, allocated tractor and RTG IDs (143.985514ms)
+✔ resource utilization reducers and registry provenance (256.723202ms)
+✔ changed gate capacity changes realized queue metrics but preserves planned vessel cargo (309.991654ms)
+✔ bounded substantial stress scenario with duplicate visits and constrained yard (5709.896534ms)
+✔ planned visit budget rejects oversized demand before returning a partial simulation (66.028758ms)
+✔ normalization guards numeric and identifier boundaries (0.45594ms)
+✔ terminal lane geometry matches 10 inbound, 8 outbound and 450 staging slots (5.510471ms)
+✔ distance-proportional continuous pose and direction conventions (1.661696ms)
+✔ actual ranks, not array order, map to disjoint queue positions (25.322335ms)
+✔ finite overflow slots are explicitly disclosed, never piled into visible geometry (6.436891ms)
+✔ gate service exit equals next road start; recorded destination rank and bay produce exact endpoints (1.965728ms)
+✔ anchorage lease persists through inbound and berth departure starts moored (1.552328ms)
+✔ leased internal tractors have stable bay, continuous transfer and cargo state (1.207911ms)
+✔ actor projection is deterministic and respects snapshot identities (1.320058ms)
+✔ queued arrivals waiting for a modeled road merge lease form meter rows, not piled moving meshes (9.050588ms)
+✔ gate merge-hold keeps the acquired lane stationary at the downstream clearance point (0.920938ms)
+✔ actual V2 import/export journeys preserve moving identity and connect timed stages (390.470591ms)
+✔ versioned scenario JSON round-trip preserves normalized inputs (4.675256ms)
+✔ reject unknown revision, model version, and invalid scenario without mutating input (1.357095ms)
+✔ bounds import bytes and validates integer replay time (0.817778ms)
+✔ V1 scenario inputs migrate without treating old grouped selections as V2 actors (0.510628ms)
+✔ Generated provenance is separate from case and covers all normalized run inputs and projections (46.936766ms)
+✔ V2 changes assumptions only; original case/derived/peer/unavailable records remain byte-identical (3.534767ms)
+✔ Trace lineage includes every recorded step for a nonsampled individual visit in each direction (30.726986ms)
+ℹ tests 47
+ℹ suites 0
+ℹ pass 47
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 19614.663126

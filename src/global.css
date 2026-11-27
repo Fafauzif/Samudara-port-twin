@@ -7,3 +7,22 @@
 @media(min-width:761px){.workbench{height:clamp(360px,calc(100dvh - 455px),760px);min-height:360px}.mobile-inspector-trigger{display:none!important}}
 .scene-status button{display:inline-flex;align-items:center;gap:3px}.trace-pages{display:flex;gap:8px;justify-content:center;align-items:center;color:#607e87;font-size:10px;margin-top:8px}.trace-pages button{padding:6px 8px;font-size:10px;border:1px solid #c9dcdf}
 @media(max-width:760px){.port-main{display:flex;flex-direction:column}.port-title{order:0}.help-strip,.error-banner{order:-1}.workbench{order:1}.timeline{order:2}.kpi-strip{order:3;margin-top:10px}.port-footer{order:4}.scene-panel{height:clamp(315px,45dvh,480px)}.inspector:not(.mobile-expanded){display:none}.scene-status{flex-wrap:nowrap;overflow:auto}.scene-status>span:nth-child(4){display:none}.scene-status button{position:sticky;right:0;white-space:nowrap;align-self:center;padding:3px 6px;min-height:25px}.timeline-options{margin-top:6px}.kpi-strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* V2: compact operational clock and actor journey controls, retaining V1's workbench. */
+.timeline-ops{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:7px;margin-top:9px;padding-top:8px;border-top:1px solid #e6eeef}
+.timeline-segment,.time-nudges{display:flex;gap:4px;align-items:center;flex-wrap:wrap}
+.timeline-segment{border:1px solid #d9e7e8;border-radius:7px;background:#f3f7f8;padding:3px}
+.timeline-segment button,.time-nudges button{border:0;border-radius:5px;padding:5px 8px;background:transparent;font-size:10px;font-weight:700;color:#54727a;min-height:26px}
+.timeline-segment button.active{background:#fff;color:#117c80;box-shadow:0 1px 3px #183e4420}.time-nudges button{background:#edf4f5;border:1px solid #e0eaec}
+.timeline-segment button:hover,.time-nudges button:hover{background:#dff3ef}.timeline-ops>.fineprint{margin:0;text-align:right}
+.entity-filter{display:grid;grid-template-columns:minmax(0,1fr) 86px;gap:5px}
+.entity-filter input{border:1px solid #d8e3e5;border-radius:6px;color:#284b59;background:#fff;padding:7px 8px;font-size:11px;min-width:0;width:100%}
+.entity-filter select{font-size:10px;padding:6px;min-height:30px}
+.journey-actions{display:grid;gap:7px;margin:12px 0}.flow-tag.import{color:#19777d}.flow-tag.export{color:#ad6c2d}
+.journey-steps{display:grid;gap:3px}.journey-steps button{border:1px solid #e1ebed;background:#f8fafb;border-radius:5px;padding:7px;display:flex;align-items:center;gap:7px;text-align:left;font-size:11px;color:#617b84}.journey-steps button.done{background:#edf8f6;border-color:#d1e9e4;color:#216d70}.journey-steps button span:nth-child(2){flex:1;min-width:0}.journey-steps b,.journey-steps small{display:block}.journey-steps small{font-size:9px;color:#84969c;padding-top:3px}.journey-dot{width:6px;height:6px;background:#b4c5c8;border-radius:50%;flex-shrink:0}.journey-steps button.done .journey-dot{background:#1d998c}
+@media(min-width:761px){.workbench{height:clamp(350px,calc(100dvh - 493px),730px);min-height:350px}}
+@media(max-width:760px){.timeline-ops{gap:6px}.timeline-ops>.fineprint{display:none}.timeline-segment button,.time-nudges button{font-size:9px;padding:4px 6px;min-height:30px}.scene-status>span:nth-child(4){display:inline}.scene-status>span:nth-child(5){display:none}.timeline-bottom{grid-template-columns:61px 1fr 61px}.time-block strong{font-size:12px}}
+.scene-status .queue-link{margin:0;flex-shrink:0;background:#edf5f5;color:#476d73;border:1px solid #dbe8e9;padding:3px 6px;min-height:23px;line-height:1.1}.scene-status .queue-link b{font-variant-numeric:tabular-nums;color:#b87538}.scene-status .queue-link:hover{background:#deefed;color:#126c72}.scene-status .queue-link:focus-visible{outline-offset:1px}.scene-status>.scene-throughput{margin-right:auto}
+@media(max-width:760px){.scene-status .queue-link{position:static}.scene-status>.scene-throughput{display:none!important}.scene-status>span:nth-child(3){display:none}.scene-status .queue-link{font-size:9px;min-width:52px}}
+@media(min-width:761px){.workbench-expanded{height:clamp(500px,72dvh,880px);min-height:500px}.expand-scene-btn[aria-pressed="true"]{background:#e3f4f1;border-color:#9ecfc9;color:#13767a}}
+@media(max-width:760px){.expand-scene-btn{display:none}}

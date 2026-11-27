@@ -1,0 +1,710 @@
+{
+  "checks": [
+    {
+      "name": "Observed case counts, TEU, dimensions and measured KPIs untouched",
+      "ok": true,
+      "detail": {
+        "calls": 95,
+        "teu": 207085
+      }
+    },
+    {
+      "name": "Each truck is a real modeled individual with stable unique identity, cargo direction and quantity",
+      "ok": true,
+      "detail": {
+        "import": 51787,
+        "export": 51796
+      }
+    },
+    {
+      "name": "Default reference does not fabricate permanent export-yard deadlock",
+      "ok": true,
+      "detail": {
+        "callsBerthed": 90,
+        "handledTeu": 191560,
+        "exportHandled": 103561
+      }
+    },
+    {
+      "name": "Independent step chronology and valid duration, with full routes for completed vehicles",
+      "ok": true,
+      "detail": 103583
+    },
+    {
+      "name": "Every completed pickup/deposit switches physical load state at its own yard handoff",
+      "ok": true,
+      "detail": {
+        "import": 51787,
+        "export": 51796
+      }
+    },
+    {
+      "name": "Gate lanes independently audited across every lease, no double occupancy",
+      "ok": true,
+      "detail": {
+        "lanes": 18,
+        "leases": 245965
+      }
+    },
+    {
+      "name": "Independent vessel berth and time accounting",
+      "ok": true,
+      "detail": {
+        "vessels": 95,
+        "avg": 16.148169590643274
+      }
+    },
+    {
+      "name": "Independent truck population and monthly cohort accounting",
+      "ok": true,
+      "detail": {
+        "monthlyArrivals": 93018,
+        "finished": 93018,
+        "rejected": 0,
+        "open": 0,
+        "meanTurnMin": 282.7974644692425
+      }
+    },
+    {
+      "name": "V2 flow-specific metrics independently reconcile completed trip travel and cargo quantities",
+      "ok": true,
+      "detail": {
+        "counts": {
+          "import": {
+            "arrived": 44695,
+            "exited": 44695,
+            "open": 0
+          },
+          "export": {
+            "arrived": 48323,
+            "exited": 48323,
+            "open": 0
+          }
+        },
+        "meanRoadMin": 12.38475922222939,
+        "importDelivered": 89349,
+        "exportReceived": 96444
+      }
+    },
+    {
+      "name": "Independent per-cargo custody forbids double successful delivery",
+      "ok": true,
+      "detail": {
+        "successfulCargoUnits": 103583,
+        "vehicleTeu": 207085
+      }
+    },
+    {
+      "name": "Every model conservation flag true and final workload reconciliation",
+      "ok": true,
+      "detail": {
+        "cargoConserved": true,
+        "workloadConserved": true,
+        "truckConserved": true,
+        "resourcesWithinBounds": true,
+        "plannedTeu": 207085,
+        "plannedImport": 103524,
+        "plannedExport": 103561,
+        "unallocatedTeu": 0,
+        "dischargedImport": 103524,
+        "receivedImport": 103524,
+        "deliveredImport": 103524,
+        "importStock": 0,
+        "exportReceived": 103561,
+        "exportHandled": 103561,
+        "exportStock": 0,
+        "exportInTransit": 0,
+        "exportPending": 0,
+        "activeStock": 0,
+        "inProcess": 0,
+        "unprocessed": 0,
+        "arrived": 103583,
+        "exited": 103583,
+        "rejected": 0,
+        "open": 0,
+        "stagingPeak": 450,
+        "operations": 1029806,
+        "events": 62839,
+        "plannedTruckVisits": 103583,
+        "individualTruckVisits": 103583,
+        "totalTruckSteps": 1411534
+      }
+    },
+    {
+      "name": "100 seek cuts preserve resource bounds, exact active truck counts, finite progress and positions",
+      "ok": true,
+      "detail": {
+        "cuts": 101,
+        "peakActiveSampled": 1506,
+        "seekMs": 786
+      }
+    },
+    {
+      "name": "Queue labels and spatial ranks correspond to exact waiters without duplicate slots",
+      "ok": true,
+      "detail": {
+        "snapshots": 60,
+        "maxQueued": 1433,
+        "maxVisible": 526
+      }
+    },
+    {
+      "name": "Active internal tractor and RTG identities agree with actual resource leases",
+      "ok": true,
+      "detail": {
+        "observed": 936,
+        "peak": 24
+      }
+    },
+    {
+      "name": "Import and export traces expose real linked cargo handovers and route",
+      "ok": true,
+      "detail": {
+        "import": {
+          "id": "T001-001-I01",
+          "cargoId": "L001-001-I01",
+          "arrival": 153123,
+          "exit": 154636,
+          "traceKinds": [
+            "export-batch-ready",
+            "quay-work-start",
+            "quay-batch",
+            "internal-transfer-start",
+            "yard-receipt",
+            "export-quay-receipt",
+            "cargo-release-ready",
+            "truck-arrival",
+            "road-approach-complete",
+            "truck-staging",
+            "road-staging-complete",
+            "gate-in-start",
+            "gate-in-complete",
+            "road-yard-arrival",
+            "yard-retrieval-start",
+            "yard-retrieval-complete",
+            "road-exit-arrival",
+            "gate-out-start",
+            "truck-hold",
+            "gate-out-complete",
+            "truck-gate-out"
+          ],
+          "times": [
+            153627,
+            153756
+          ],
+          "pos1": [
+            41.2,
+            80.97474903474904
+          ],
+          "pos2": [
+            23.017876447876432,
+            20.95
+          ]
+        },
+        "export": {
+          "id": "T001-001-E01",
+          "cargoId": "L001-001-E01",
+          "arrival": 34330,
+          "exit": 35714,
+          "traceKinds": [
+            "truck-arrival",
+            "road-approach-complete",
+            "truck-staging",
+            "road-staging-complete",
+            "gate-in-start",
+            "gate-in-complete",
+            "road-yard-arrival",
+            "yard-delivery-start",
+            "yard-delivery-complete",
+            "road-exit-arrival",
+            "gate-out-start",
+            "gate-out-complete",
+            "export-batch-ready",
+            "truck-gate-out",
+            "quay-work-start",
+            "quay-batch",
+            "internal-transfer-start",
+            "yard-receipt",
+            "export-quay-receipt",
+            "cargo-release-ready"
+          ],
+          "times": [
+            34765,
+            34884
+          ],
+          "pos1": [
+            41.2,
+            80.78937238493724
+          ],
+          "pos2": [
+            32.835941422594146,
+            20.95
+          ]
+        }
+      }
+    },
+    {
+      "name": "Road travel projection is continuous and does not reset during arbitrary seeks",
+      "ok": true,
+      "detail": {
+        "travelSegments": 20,
+        "maxSampleDistance": 13.337606177606176
+      }
+    },
+    {
+      "name": "Timed route handoff continuity across adjacent seconds; disclose discrete queue advancement",
+      "ok": true,
+      "detail": {
+        "directTimedCuts": 51,
+        "maxDirectDistanceUnits": 1.510588235294108,
+        "queueDispatchCuts": 0,
+        "maxQueueDispatchDistanceUnits": 0,
+        "note": "Queue positions are schematic at discrete dispatch cuts, not microscopic road collision physics"
+      }
+    },
+    {
+      "name": "Determinism on a smaller independent two-direction run and matched counterfactual",
+      "ok": true,
+      "detail": {
+        "hash": "9b15394a21aad749c1e3b6feb087bcf92bdef9d962139f7713e797adfc301be4",
+        "base": 0.005370524562864279,
+        "fast": 0.00027754648903691365,
+        "turnBase": 33.57403552595055,
+        "turnFast": 31.003483208437412
+      }
+    },
+    {
+      "name": "Zero inbound lanes block all departures instead of allowing phantom truck clearance",
+      "ok": true,
+      "detail": {
+        "cargoConserved": true,
+        "workloadConserved": true,
+        "truckConserved": true,
+        "resourcesWithinBounds": true,
+        "plannedTeu": 120,
+        "plannedImport": 60,
+        "plannedExport": 60,
+        "unallocatedTeu": 0,
+        "dischargedImport": 60,
+        "receivedImport": 60,
+        "deliveredImport": 0,
+        "importStock": 60,
+        "exportReceived": 0,
+        "exportHandled": 0,
+        "exportStock": 0,
+        "exportInTransit": 0,
+        "exportPending": 60,
+        "activeStock": 60,
+        "inProcess": 0,
+        "unprocessed": 60,
+        "arrived": 60,
+        "exited": 0,
+        "rejected": 0,
+        "open": 60,
+        "stagingPeak": 60,
+        "operations": 195,
+        "events": 30,
+        "plannedTruckVisits": 60,
+        "individualTruckVisits": 60,
+        "totalTruckSteps": 240
+      }
+    },
+    {
+      "name": "Zero demand creates no traffic and cannot invent export handling",
+      "ok": true,
+      "detail": {
+        "cargoConserved": true,
+        "workloadConserved": true,
+        "truckConserved": true,
+        "resourcesWithinBounds": true,
+        "plannedTeu": 120,
+        "plannedImport": 60,
+        "plannedExport": 60,
+        "unallocatedTeu": 0,
+        "dischargedImport": 60,
+        "receivedImport": 60,
+        "deliveredImport": 0,
+        "importStock": 60,
+        "exportReceived": 0,
+        "exportHandled": 0,
+        "exportStock": 0,
+        "exportInTransit": 0,
+        "exportPending": 60,
+        "activeStock": 60,
+        "inProcess": 0,
+        "unprocessed": 60,
+        "arrived": 0,
+        "exited": 0,
+        "rejected": 0,
+        "open": 0,
+        "stagingPeak": 0,
+        "operations": 14,
+        "events": 22,
+        "plannedTruckVisits": 0,
+        "individualTruckVisits": 0,
+        "totalTruckSteps": 0
+      }
+    },
+    {
+      "name": "Duplicate attempts cannot remove or send the same cargo more than once",
+      "ok": true,
+      "detail": {
+        "success": 50,
+        "rejected": 50
+      }
+    },
+    {
+      "name": "Zero shared equipment stops cargo move completion without false handling",
+      "ok": true,
+      "detail": {
+        "cargoConserved": true,
+        "workloadConserved": true,
+        "truckConserved": true,
+        "resourcesWithinBounds": true,
+        "plannedTeu": 120,
+        "plannedImport": 60,
+        "plannedExport": 60,
+        "unallocatedTeu": 0,
+        "dischargedImport": 60,
+        "receivedImport": 0,
+        "deliveredImport": 0,
+        "importStock": 0,
+        "exportReceived": 0,
+        "exportHandled": 0,
+        "exportStock": 0,
+        "exportInTransit": 0,
+        "exportPending": 60,
+        "activeStock": 0,
+        "inProcess": 60,
+        "unprocessed": 60,
+        "arrived": 30,
+        "exited": 0,
+        "rejected": 0,
+        "open": 30,
+        "stagingPeak": 4,
+        "operations": 161,
+        "events": 24,
+        "plannedTruckVisits": 60,
+        "individualTruckVisits": 30,
+        "totalTruckSteps": 210
+      }
+    }
+  ],
+  "version": "V2-independent",
+  "fixture": {
+    "import": {
+      "id": "T001-001-I01",
+      "cargoId": "L001-001-I01",
+      "arrival": 153123,
+      "exit": 154636,
+      "traceKinds": [
+        "export-batch-ready",
+        "quay-work-start",
+        "quay-batch",
+        "internal-transfer-start",
+        "yard-receipt",
+        "export-quay-receipt",
+        "cargo-release-ready",
+        "truck-arrival",
+        "road-approach-complete",
+        "truck-staging",
+        "road-staging-complete",
+        "gate-in-start",
+        "gate-in-complete",
+        "road-yard-arrival",
+        "yard-retrieval-start",
+        "yard-retrieval-complete",
+        "road-exit-arrival",
+        "gate-out-start",
+        "truck-hold",
+        "gate-out-complete",
+        "truck-gate-out"
+      ],
+      "times": [
+        153627,
+        153756
+      ],
+      "pos1": [
+        41.2,
+        80.97474903474904
+      ],
+      "pos2": [
+        23.017876447876432,
+        20.95
+      ]
+    },
+    "export": {
+      "id": "T001-001-E01",
+      "cargoId": "L001-001-E01",
+      "arrival": 34330,
+      "exit": 35714,
+      "traceKinds": [
+        "truck-arrival",
+        "road-approach-complete",
+        "truck-staging",
+        "road-staging-complete",
+        "gate-in-start",
+        "gate-in-complete",
+        "road-yard-arrival",
+        "yard-delivery-start",
+        "yard-delivery-complete",
+        "road-exit-arrival",
+        "gate-out-start",
+        "gate-out-complete",
+        "export-batch-ready",
+        "truck-gate-out",
+        "quay-work-start",
+        "quay-batch",
+        "internal-transfer-start",
+        "yard-receipt",
+        "export-quay-receipt",
+        "cargo-release-ready"
+      ],
+      "times": [
+        34765,
+        34884
+      ],
+      "pos1": [
+        41.2,
+        80.78937238493724
+      ],
+      "pos2": [
+        32.835941422594146,
+        20.95
+      ]
+    }
+  },
+  "modelVersion": "2.0.0",
+  "runtimeMs": 8085,
+  "metrics": {
+    "callsArrived": 95,
+    "callsBerthed": 90,
+    "callsCompleted": 86,
+    "meanWaitH": 16.148169590643274,
+    "meanTrtH": 52.79978070175437,
+    "p90WaitH": 35.4775,
+    "borPct": 88.29630401234569,
+    "meanTruckMin": 282.79746446924,
+    "p90TruckMin": 486.45,
+    "truckArrived": 93018,
+    "truckExited": 93018,
+    "truckOpen": 0,
+    "peakYardTeu": 8438,
+    "meanYorPct": 50.96465732738912,
+    "throughputTeu": 191560,
+    "endStock": 7063,
+    "openCalls": 9,
+    "vesselWaitHours": 1534.076111111111,
+    "truckWaitHours": 400818.98027777567,
+    "meanApproachMin": 1.2984671425603092,
+    "meanGateInWaitMin": 70.47428257613167,
+    "meanYardWaitMin": 0.007619672178144723,
+    "meanGateOutWaitMin": 186.76248055931808,
+    "meanInsideMin": 209.06745343195445,
+    "berthOccupiedH": 3178.6669444444447,
+    "berthAvailableH": 3600,
+    "availableBorPct": 88.29630401234569,
+    "truckRejected": 0,
+    "unservedCalls": 0,
+    "truckOpenAtMonthEnd": 947,
+    "truckExitedInMonth": 92071,
+    "truckRejectedInMonth": 0,
+    "unallocatedTeu": 0,
+    "rtgBusyHours": 9984.810277777779,
+    "headTruckBusyHours": 6392.538333333333,
+    "entryLaneBusyHours": 6134.871388888889,
+    "exitLaneBusyHours": 5389.434722222222,
+    "pilotBusyHours": 151.72861111111112,
+    "tugBusyHours": 169.5311111111111,
+    "quayEquipmentBusyHours": 4566.466388888889,
+    "rtgUtilPct": 57.782466885288066,
+    "headTruckUtilPct": 24.662570730452675,
+    "entryUtilPct": 85.20654706790124,
+    "exitUtilPct": 93.56657503858025,
+    "pilotUtilPct": 7.024472736625515,
+    "tugUtilPct": 5.886496913580247,
+    "quayEquipmentUtilPct": 52.85262024176955,
+    "quayHeldHours": 154.44611111111112,
+    "openVesselWaitHoursAtMonthEnd": 101.42722222222223,
+    "openTruckTimeHoursAtMonthEnd": 4776.779722222221,
+    "importTruckArrived": 44695,
+    "exportTruckArrived": 48323,
+    "importTruckExited": 44695,
+    "exportTruckExited": 48323,
+    "importTruckOpen": 0,
+    "exportTruckOpen": 0,
+    "importDeliveredTeu": 89349,
+    "exportReceivedTeu": 96444,
+    "exportLoadedTeu": 95724,
+    "exportPendingTeu": 7837,
+    "meanRoadMin": 12.384759222229379,
+    "peakEntryQueue": 618,
+    "peakYardQueue": 12,
+    "peakExitQueue": 1186
+  },
+  "invariants": {
+    "cargoConserved": true,
+    "workloadConserved": true,
+    "truckConserved": true,
+    "resourcesWithinBounds": true,
+    "plannedTeu": 207085,
+    "plannedImport": 103524,
+    "plannedExport": 103561,
+    "unallocatedTeu": 0,
+    "dischargedImport": 103524,
+    "receivedImport": 103524,
+    "deliveredImport": 103524,
+    "importStock": 0,
+    "exportReceived": 103561,
+    "exportHandled": 103561,
+    "exportStock": 0,
+    "exportInTransit": 0,
+    "exportPending": 0,
+    "activeStock": 0,
+    "inProcess": 0,
+    "unprocessed": 0,
+    "arrived": 103583,
+    "exited": 103583,
+    "rejected": 0,
+    "open": 0,
+    "stagingPeak": 450,
+    "operations": 1029806,
+    "events": 62839,
+    "plannedTruckVisits": 103583,
+    "individualTruckVisits": 103583,
+    "totalTruckSteps": 1411534
+  },
+  "defaultScenario": {
+    "month": 9,
+    "seed": 2027,
+    "calls": 95,
+    "teu": 207085,
+    "clustering": 48,
+    "service": 1,
+    "spread": 0.22,
+    "pilots": 3,
+    "tugs": 4,
+    "berths": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5"
+    ],
+    "yardCapacity": 100,
+    "rtgs": 24,
+    "headTrucks": 36,
+    "truckDemand": 1,
+    "truckClustering": 35,
+    "inLanes": 10,
+    "outLanes": 8,
+    "ocrLanes": 2,
+    "gateSpeed": 1,
+    "releaseHours": 30,
+    "retrieval": 1,
+    "dispatch": "eligible",
+    "channelHours": 0,
+    "oceanShare": 14.50381679389313
+  },
+  "bookmarks": [
+    {
+      "id": "incompatible",
+      "label": "Open berth, waiting ship",
+      "timeSec": 140559,
+      "subjectId": "V005",
+      "detail": "Compatible berths occupied; an open berth is physically or operationally incompatible."
+    },
+    {
+      "id": "linked-truck",
+      "label": "Follow a cargo pickup",
+      "timeSec": 153834,
+      "subjectId": "T001-001-I01",
+      "detail": "Trace from quay batch through yard receipt and release to linked pickup."
+    },
+    {
+      "id": "export-truck",
+      "label": "Follow an export delivery",
+      "timeSec": 34956,
+      "subjectId": "T001-001-E01",
+      "detail": "Trace export truck arrival, actual yard deposit, internal tractor movement and assigned vessel loading."
+    },
+    {
+      "id": "import-motion",
+      "label": "Watch an import truck travel",
+      "subjectId": "T001-001-I01",
+      "timeSec": 153704,
+      "detail": "Actual timed road-to-yard leg, follow the truck camera to its assigned yard block."
+    },
+    {
+      "id": "export-motion",
+      "label": "Watch a loaded export truck travel",
+      "subjectId": "T001-001-E01",
+      "timeSec": 34836,
+      "detail": "Actual timed road-to-yard leg, follow the truck camera to its assigned yard block."
+    },
+    {
+      "id": "gate-queue",
+      "label": "Inspect the entry queue peak",
+      "timeSec": 758489,
+      "detail": "Actual modeled queue peak: 618 waiting individual trucks."
+    },
+    {
+      "id": "yard-queue",
+      "label": "Inspect the yard queue peak",
+      "timeSec": 533799,
+      "detail": "Actual modeled queue peak: 12 waiting individual trucks."
+    },
+    {
+      "id": "exit-queue",
+      "label": "Inspect the exit queue peak",
+      "timeSec": 1210585,
+      "detail": "Actual modeled queue peak: 1186 waiting individual trucks."
+    },
+    {
+      "id": "yard-pressure",
+      "label": "Quay blocked by yard",
+      "timeSec": 654905,
+      "subjectId": "V019",
+      "detail": "Y4 insufficient unreserved TEU slots"
+    },
+    {
+      "id": "truck-pressure",
+      "label": "Truck queue pressure",
+      "timeSec": 317493,
+      "subjectId": "T011-010-E01",
+      "detail": "Staging capacity exhausted"
+    },
+    {
+      "id": "overview",
+      "label": "Active port overview",
+      "timeSec": 972000,
+      "subjectId": "V036",
+      "detail": "Computed cut: 1 waiting vessel(s), 1 open berth(s), 761 active individual truck visits, 8,085 TEU stock."
+    },
+    {
+      "id": "month-end",
+      "label": "End of accounting month",
+      "timeSec": 2591999,
+      "detail": "Half-open calendar boundary; unfinished work remains visible."
+    }
+  ],
+  "queueFixture": {
+    "timeSec": 1189770,
+    "total": 1433,
+    "visible": 526,
+    "labels": [
+      {
+        "stage": "gate-out-wait",
+        "count": 1099,
+        "visible": 192,
+        "overflow": 907
+      },
+      {
+        "stage": "staging",
+        "count": 334,
+        "visible": 334,
+        "overflow": 0
+      }
+    ]
+  }
+}

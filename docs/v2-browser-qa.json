@@ -1,0 +1,227 @@
+{
+  "checks": [
+    {
+      "name": "Production V2 desktop computed port loads in actual browser",
+      "ok": true,
+      "detail": {
+        "loadMs": 14898,
+        "diagnostics": {
+          "data-visible-trucks": "456",
+          "data-total-trucks": "761",
+          "data-visible-tractors": "0",
+          "data-total-tractors": "0",
+          "data-sim-time": "972000",
+          "data-follow-id": "",
+          "data-queue-count": "693",
+          "data-view-mode": "3D"
+        },
+        "screenshot": "docs/screenshots/v2-desktop.png"
+      }
+    },
+    {
+      "name": "Visible actor counts disclose renderer cap, not invented vehicle counts",
+      "ok": true,
+      "detail": {
+        "counts": {
+          "data-visible-trucks": "456",
+          "data-total-trucks": "761",
+          "data-visible-tractors": "0",
+          "data-total-tractors": "0",
+          "data-sim-time": "972000",
+          "data-follow-id": "",
+          "data-queue-count": "693",
+          "data-view-mode": "2D"
+        },
+        "screenshot": "docs/screenshots/v2-2d-overview.png"
+      }
+    },
+    {
+      "name": "Physical ordered queue is present at computed congestion cut with case-model count",
+      "ok": true,
+      "detail": {
+        "modeledWaiting": 1433,
+        "visibleWaiting2D": 526,
+        "queueLabels": [
+          {
+            "stage": "gate-out-wait",
+            "count": 1099,
+            "visible": 192,
+            "overflow": 907
+          },
+          {
+            "stage": "staging",
+            "count": 334,
+            "visible": 334,
+            "overflow": 0
+          }
+        ],
+        "screenshot": "docs/screenshots/v2-queue-congestion.png"
+      }
+    },
+    {
+      "name": "Import truck travels continuously on real modeled road interval, deterministic seek",
+      "ok": true,
+      "detail": {
+        "id": "T001-001-I01",
+        "start": [
+          41.2,
+          80.975,
+          "road-to-yard"
+        ],
+        "end": [
+          23.018,
+          20.95,
+          "road-to-yard"
+        ],
+        "replayed": [
+          41.2,
+          80.975,
+          "road-to-yard"
+        ],
+        "screenshot": "docs/screenshots/v2-import-journey.png"
+      }
+    },
+    {
+      "name": "Export truck travels continuously on real modeled road interval, deterministic seek",
+      "ok": true,
+      "detail": {
+        "id": "T001-001-E01",
+        "start": [
+          41.2,
+          80.789,
+          "road-to-yard"
+        ],
+        "end": [
+          32.836,
+          20.95,
+          "road-to-yard"
+        ],
+        "replayed": [
+          41.2,
+          80.789,
+          "road-to-yard"
+        ],
+        "screenshot": "docs/screenshots/v2-export-journey.png"
+      }
+    },
+    {
+      "name": "2D actor click selects individual; 3D follow tracks same selected ID as clock changes",
+      "ok": false,
+      "detail": "Locator.click: Timeout 12000ms exceeded.\nCall log:\n  - waiting for locator(\"[data-actor-id=\\\"T001-001-I01\\\"]\").first\n    - locator resolved to <g data-rank=\"\" tabindex=\"0\" data-queue=\"\" role=\"button\" data-x=\"41.200\" data-z=\"80.975\" data-loaded=\"false\" data-status=\"road-to-yard\" data-actor-id=\"T001-001-I01\" class=\"ps-map-target ps-map-vehicle ps-map-selected\" aria-label=\"T001-001-I01, road-to-yard, import, empty\" transform=\"translate(41.2 80.97474903474904) rotate(-90)\">\u2026</g>\n  - attempting click action\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - element is outside of the viewport\n    - retrying click action\n    - waiting 20ms\n    2 \u00d7 waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - element is outside of the viewport\n    - retrying click action\n      - waiting 100ms\n    23 \u00d7 waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - element is outside of the viewport\n     - retrying click action\n       - waiting 500ms\n"
+    },
+    {
+      "name": "Ground-level close-up changes camera to selected truck; expanded operational scene works",
+      "ok": true,
+      "detail": {
+        "closeup": "docs/screenshots/v2-ground-level-truck.png",
+        "expanded": "docs/screenshots/v2-expanded-close-up.png"
+      }
+    },
+    {
+      "name": "Both import and export inspector traces include actual gate, internal road and cargo pathway",
+      "ok": true,
+      "detail": "docs/screenshots/v2-export-linked-trace.png"
+    },
+    {
+      "name": "Continuous replay advances and pause freezes modeled clock (software-rendered benchmark)",
+      "ok": true,
+      "detail": {
+        "from": 34765,
+        "to": 34947,
+        "softwareRaf": {
+          "frames": 32,
+          "ms": 1505.2000000007465,
+          "rafHz": 21.259633271315526
+        },
+        "speeds": [
+          "1",
+          "5",
+          "15",
+          "30",
+          "60",
+          "120",
+          "600",
+          "3600"
+        ]
+      }
+    },
+    {
+      "name": "30-minute Operations range, true 1\u00d7 playback, minute nudge and watch journey auto-follow",
+      "ok": false,
+      "detail": ""
+    },
+    {
+      "name": "Close-up gate camera with actual individual lane scene",
+      "ok": true,
+      "detail": "docs/screenshots/v2-gates-closeup.png"
+    },
+    {
+      "name": "WebGL context loss preserves actual simulation time, selection and interactive 2D",
+      "ok": true,
+      "detail": "docs/screenshots/v2-context-loss.png"
+    },
+    {
+      "name": "V2 experiments still execute actual monthly matched comparison with separate cash attribution",
+      "ok": true,
+      "detail": {
+        "refMeanWait": 16.148169590643274,
+        "altMeanWait": 14.963859649122801,
+        "screenshot": "docs/screenshots/v2-comparison.png"
+      }
+    },
+    {
+      "name": "V1 evidence reconciliation and navigation retained",
+      "ok": true,
+      "detail": "Observed case reconciliation and navigation retained"
+    },
+    {
+      "name": "V1 scenario JSON imports, recomputes V2 and retires grouped actor identity",
+      "ok": false,
+      "detail": "Locator.wait_for: Timeout 12000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"dialog\", name=\"Preview scenario import\") to be visible\n"
+    },
+    {
+      "name": "Emulated phone V2 canvas, exact individual selection, inspector and no overflow",
+      "ok": true,
+      "detail": {
+        "loadMs": 11532,
+        "screenshot": "docs/screenshots/v2-mobile-inspector.png"
+      }
+    },
+    {
+      "name": "WebGL disabled at startup maintains an interactive model in 2D",
+      "ok": true,
+      "detail": [
+        true,
+        {
+          "inner": 390,
+          "body": 390
+        },
+        "docs/screenshots/v2-2d-fallback.png"
+      ]
+    },
+    {
+      "name": "No unexpected remote runtime requests",
+      "ok": true,
+      "detail": "None"
+    },
+    {
+      "name": "No uncaught page exceptions",
+      "ok": true,
+      "detail": "None"
+    }
+  ],
+  "browser": "158.0.8127.0",
+  "console": [
+    "THREE.WebGLRenderer: Error creating WebGL context."
+  ],
+  "pageErrors": [],
+  "requests": [
+    "http://127.0.0.1:4177/",
+    "http://127.0.0.1:4177/assets/index--JtdUtfM.js",
+    "http://127.0.0.1:4177/assets/index-BHJfhgGU.css",
+    "http://127.0.0.1:4177/assets/worker-BUoyZIGu.js"
+  ],
+  "coldLoadMs": 14898,
+  "requestCount": 13,
+  "status": "16/19"
+}

@@ -17,3 +17,8 @@ test('bounds import bytes and validates integer replay time',()=>{
  assert.throws(()=>parsePlan('x'.repeat(250001)))
  assert.throws(()=>parsePlan(JSON.stringify({...plan(),timeSec:.1})))
 })
+test('V1 scenario inputs migrate without treating old grouped selections as V2 actors',()=>{
+ const legacy={...plan(),modelVersion:'1.0.0',selectedId:'T001-001'}
+ const result=parsePlan(JSON.stringify(legacy))
+ assert.deepEqual(result.scenario,DEFAULT);assert.equal(result.selectedId,null);assert.equal(result.migratedFrom,'1.0.0')
+})

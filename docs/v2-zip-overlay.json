@@ -1,0 +1,16 @@
+{
+  "filesInV1": 119,
+  "filesInV2": 149,
+  "overlappingFiles": 115,
+  "newFiles": 34,
+  "checkedByteIdentity": true,
+  "rootLayoutPreserved": true,
+  "vercel": {
+    "framework": "vite",
+    "installCommand": "npm ci",
+    "buildCommand": "npm run build",
+    "outputDirectory": "dist"
+  },
+  "upgradeSha256": "b8875e92ae05cdc4cc9b3ca55262dcb8755047cdae6b702895ea56e36ab23899",
+  "cleanOverlayBuild": true
+}

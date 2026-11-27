@@ -1,0 +1,46 @@
+{
+  "checks": [
+    {
+      "name": "Focused physical 2D actor click selects actual individual; following camera moves with it",
+      "ok": true,
+      "detail": {
+        "actor": "T001-001-I01",
+        "followId": "T001-001-I01",
+        "screenshot": "docs/screenshots/v2-vehicle-follow.png"
+      }
+    },
+    {
+      "name": "30-minute replay, 1\u00d7 clock, minute nudge and Watch journey from arrival follow",
+      "ok": true,
+      "detail": {
+        "scopeSec": 1800,
+        "clockDeltaAt1x": 2,
+        "wallSeconds": 2.75,
+        "nudge": 60,
+        "watchTime": 153125,
+        "arrival": 153123,
+        "followId": "T001-001-I01",
+        "screenshot": "docs/screenshots/v2-operations-window.png"
+      }
+    },
+    {
+      "name": "Valid V1 scenario JSON migration preserves inputs, recomputes V2, retires grouped selection",
+      "ok": true,
+      "detail": {
+        "modelVersion": "2.0.0",
+        "sameScenario": true,
+        "retiredGroupedId": true
+      }
+    }
+  ],
+  "requests": [
+    "http://127.0.0.1:4177/",
+    "http://127.0.0.1:4177/assets/index--JtdUtfM.js",
+    "http://127.0.0.1:4177/assets/index-BHJfhgGU.css",
+    "http://127.0.0.1:4177/assets/worker-BUoyZIGu.js",
+    "http://127.0.0.1:4177/assets/worker-BUoyZIGu.js"
+  ],
+  "pageErrors": [],
+  "loadMs": 10387,
+  "status": "3/3"
+}

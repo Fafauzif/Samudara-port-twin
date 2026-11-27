@@ -1,0 +1,16 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> samudra-nusantara-port-twin@2.0.0 build
+> tsc --noEmit && vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 48 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                 0.69 kB │ gzip:   0.43 kB
+dist/assets/worker-BUoyZIGu.js                 66.96 kB
+dist/assets/sensitivity.worker-BYrLtlnw.js     67.53 kB
+dist/assets/index-CefPlK3P.css                 63.87 kB │ gzip:  14.33 kB
+dist/assets/index-BEU8liLk.js               1,017.86 kB │ gzip: 290.14 kB
+✓ built in 6.06s

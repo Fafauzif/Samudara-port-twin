@@ -1,0 +1,64 @@
+{
+  "tests": [
+    {
+      "test": "layout-1440x900",
+      "result": {
+        "viewport": 1440,
+        "width": 1440,
+        "bodyWidth": 1440,
+        "layout": 1293.625,
+        "comparison": 953.625
+      }
+    },
+    {
+      "test": "legacy branch isolation",
+      "result": "V1 stored branch untouched, V2 branch stored separately"
+    },
+    {
+      "test": "migration A/B run and branch comparison",
+      "result": "Stress A\n\nSeptember 2025 · 4 calls · seed 2027\nd3a6b519 · wait 1.6h\n\nHide comparison\nLoad draft\nRemove"
+    },
+    {
+      "test": "comparison export lineage",
+      "result": {
+        "matched": true,
+        "gateDelta": -65.29173829990444,
+        "yardDelta": 136.72863644023164,
+        "turnDelta": -3.563292881646703
+      }
+    },
+    {
+      "test": "sensitivity worker completes",
+      "result": "Vessel clustering (%)\tMean wait (h)\tTruck turn (min)\tPeak yard (TEU)\tCompleted calls\n0\t1.6 – 1.6\t2,759.8 – 2,759.8\t5,828 – 5,828\t2 – 2\n50\t1.6 – 1.6\t5,495.4 – 5,495.4\t6,136 – 6,136\t1 – 1\n100\t1.6 – 1.6\t10,849.0 – 10,849.0\t5,950 – 5,950\t0 – 0"
+    },
+    {
+      "test": "individual export truck trace",
+      "result": "Recorded gate, road or yard transitions with related cargo records"
+    },
+    {
+      "test": "invalid numeric range retained last valid draft",
+      "result": "4"
+    },
+    {
+      "test": "sensitivity cancellation",
+      "result": "Incomplete range not published"
+    },
+    {
+      "test": "layout-360x800",
+      "result": {
+        "viewport": 360,
+        "width": 360,
+        "bodyWidth": 360,
+        "layout": 320,
+        "comparison": 320
+      }
+    },
+    {
+      "test": "controls-360x800",
+      "result": "touch preset + keyboard slider passed"
+    }
+  ],
+  "pageErrors": [],
+  "complete": false,
+  "browser": "158.0.8127.0"
+}

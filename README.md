@@ -1,50 +1,55 @@
-# Samudra Nusantara — Port Intelligence Workbench
+# Samudra Nusantara V2 — Port Intelligence Workbench
 
-**IOE 2027 · fictional container terminal · local analytical digital twin**
+**IOE 2027 · fictional container terminal · living, local analytical digital twin**
 
-A frontend-only, event-driven research workbench for exploring vessel/berth constraints, coupled quay/yard/truck processes, and the wider case evidence. No credentials, backend, database, tracking beacon or runtime API is required.
+V2 upgrades the original project with individual synthetic truck journeys, import/export custody, connected terminal roads, visible queues, equipment choreography, and an operations-speed replay. The existing professional Port / Issues / Experiments / Evidence workbench remains. No backend, database, analytics beacon, account, runtime API or credentials.
 
-## Quick start
+## Upgrade your V1 repository
 
-Requires Node.js **22.18+** (developed and tested with Node 24.22.3) and npm.
+1. Extract this ZIP into the **same repository root** used for V1. Replace overlapping files when prompted. Retain your existing Git metadata and Vercel project.
+2. Commit the changed files. Vercel can automatically build the same Vite project.
+3. Use the included vercel.json: framework Vite, install npm ci, build npm run build, output dist. Node 22.18+ (22.x or 24.x) is supported.
+
+V2 is a complete source tree, not just a patch. The ZIP also contains the tested static build. No deployment has been performed. The raw case attachment, node_modules, development credentials and workspace metadata are excluded.
+
+## Local run
 
 ```sh
 npm ci
 npm run dev
-# Open http://127.0.0.1:5173
+# http://127.0.0.1:5173
 npm test
-npm run test:independent
 npm run test:source
+npm run test:independent
 npm run build
 npm run preview
 ```
 
-The production output is `dist/`. Serve it through an HTTP static server; opening index.html directly as file:// is not supported because the simulation uses module workers. No live data is fetched. In Vercel select Vite, use the included `vercel.json` (install npm ci, build npm run build, output dist), and select Node 22.x or 24.x. Copy/extract the contents of this ZIP into your repository root, commit them, then connect the repository to Vercel. The ZIP contains source and a tested build; build from source for deployment. Nothing has been pushed or deployed on your behalf.
+Serve the built dist directory using an HTTP static server; file:// is unsupported (module workers).
 
-## Five-minute demo
+## Five-minute V2 walkthrough
 
-1. Open **Port**. At the default computed active overview, the quay, yard and truck groups share the same replay cut. The case and run-specific results on the KPI cards are deliberately separate.
-2. Select **Scenario bookmarks → Open berth, waiting ship**. The default scenario picks synthetic V005 at +39.04 h. Use **Inspector → Overview** to see active wait reasons and the compatibility matrix; click an incompatible open berth. **Focus in scene** deliberately moves the camera; selecting does not force camera movement.
-3. Select **Follow a cargo pickup**, then **Event trace** to follow the import lot's actual modeled timestamps. Event rows jump the replay clock; use previous/next event or scrubber. To inspect spillover, check the bounded continuation.
-4. In **Experiments**, change arrival clustering at the same seed, calls and workload, then Run. A paired comparison uses identical keyed call attributes. Capture a branch to add a third run. For a strong queue migration demonstration, use **Migration fixture · A**, run and capture the result; then **B**, run and compare the branch. The extreme fixture's gates improve but the downstream yard wait worsens.
-5. Open **Issues** to filter concern families and switch severity/attention scoring. Review source evidence, owner, uncertainty and next measurement. **Evidence** contains source registry, discrepancies, observed/derived/scenario scopes and bounded calculators.
-6. The top-right save/import/export actions store or transfer a versioned JSON scenario without an account. Use the downloaded scenario JSON to reproduce its inputs and replay position. Evidence and comparison exports are separate analytical records, not scenario-import files.
+1. Open **Port**. The default bookmark selects a computed active cut. The main scene is a realistic but fictional architectural miniature.
+2. Select an external truck. Its inspector shows direction, linked vessel and cargo, current stage, queue position, actual lane where assigned, and time-stamped journey checkpoints. Click **Watch journey from arrival** to jump to its entry and start slow operational replay. You can also follow a selected actor using the scene controls. The clock, selection, and data are separate from the camera.
+3. Use **Operations · 30 min**, 1×–60× playback, one-minute nudges, or event stepping to inspect vehicle movements. Use Month and higher speeds for long-horizon analysis. Event steps while a truck is selected traverse its actual compact stage trace; elsewhere they use the terminal ledger.
+4. Inspect the gate lanes, road queues, yard block and internal tractors. Switch to interactive 2D; both views share the same underlying replay state.
+5. Use scenario bookmarks to observe an import pickup, export drop-off, waiting vessel and congested queues. In Experiments adjust assumptions, run paired branches and compare their computed outcomes. Issues and Evidence retain the original case provenance and owner-specific impact boundaries.
+6. Save or export versioned local scenario JSON, and reimport it. V1 saved scenario **inputs** are migrated into V2; old truck-group selections and output metrics are not considered V2 records. Old branch comparisons are not silently treated as matched V2 results.
 
-## What the results mean
+## What this is — and isn't
 
-The reference month is **September 2025** (95 calls, 207,085 TEU, 17.4 h observed ATA→ATB, 85.4% BOR, 79 min truck turn). Individual calls, box workload allocation, readiness, equipment and truck service times are synthetic. We do **not** force calibration to the historical averages. The model is an explanatory mechanism experiment rather than a forecast, operational-control system, navigational guide, procurement recommendation or ROI model. Truck groups approximate shared clocks; the import path is operationally coupled, while non-import movements are aggregate quay throughput. Read the modeled boundaries before interpreting comparisons.
+The terminal and individual movements are **synthetic, case-constrained model outcomes, not a reconstruction of historical GPS, equipment telemetry or container manifests**. Case-specific observed KPIs remain unchanged. Case facts (five berth lengths, nominal depths, nominal equipment and slots) are kept separate from assumed geometry, road times, vehicle mix and service processes. The model is a research/diagnosis tool, not a navigational or operational instruction system, calibrated prediction, injury model or investment optimiser.
 
-## Project map
+Visual level-of-detail preserves model counts and discloses any display cap. Road placement, cranes and equipment choreography are schematic model-linked representations. The data register exposes assumptions and source scope. See docs/MODEL.md, docs/V2_QA.md, and the graphics documentation for specific assumptions and verified limitations.
 
-- `src/model.ts`: pure deterministic event engine + projections.
-- `src/worker.ts`, `src/sensitivity.worker.ts`: local workers.
-- `src/evidence.ts`: typed case source and issue register.
-- `src/PortScene.tsx`, `src/portGeometry.ts`: shared-ID 3D and 2D.
-- `src/App.tsx`, `src/persistence.ts`: timeline, inspector, navigation, versioned local storage and import/export.
-- `src/Experiments.tsx`, `src/EvidenceViews.tsx`: analytic controls and evidence.
-- `data/`: extracted fixture tables, including independent benchmark validation (not live operational feeds).
-- `docs/`: [model](docs/MODEL.md), [graphics](docs/GRAPHICS.md), [architecture](docs/ARCHITECTURE.md), [QA](docs/QA.md), screenshots and reports.
+## Repository map
 
-## Privacy and data
+- src/model.ts: deterministic event engine and replay projection.
+- src/portGeometry.ts, src/portMotion.ts: terminal layout and motion projection.
+- src/PortScene.tsx: 3D and interactive 2D.
+- src/App.tsx, src/persistence.ts: replay, inspection, local storage and migration.
+- src/Experiments.tsx, src/EvidenceViews.tsx, src/evidence.ts: scenario comparison and case provenance.
+- data/: case and peer fixtures; not live feeds.
+- docs/: model, architecture, graphics, evidence and QA.
 
-Only browser-local state is persisted. Source files, scenario results and exports are not uploaded by the application. Links in the evidence register open original references only when the user chooses. The raw private build prompt and full case packet are excluded from the repository ZIP; the normalized case values and extracted fixtures necessary for the app/tests are included. Review competition sharing restrictions before making your GitHub repository or Vercel site public.
+V1's original QA evidence documents the previous version and must not be mistaken for V2 verification. Refer to the V2 QA report for the latest tests.

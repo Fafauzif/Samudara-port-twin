@@ -1,3 +1,5 @@
+> **Historical V1 audit** — this document describes the original 1.0.0 release. For the upgraded model and UI see V2_QA.md.
+
 # Independent verification and improvement log
 
 **2026-11-27 · Release candidate 1.0.0 · case revision `ioe-2027.case.v1`**
