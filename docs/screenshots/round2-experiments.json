@@ -1,0 +1,455 @@
+{
+  "viewport": 1440,
+  "height": 900,
+  "documentWidth": 1440,
+  "bodyWidth": 1440,
+  "canvas": 0,
+  "svg": 12,
+  "buttons": [
+    {
+      "text": "SAMUDRA/NUSANTARA\nPORT INTELLIGENCE WORKBENCH",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Port",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Issues",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Experiments",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Evidence",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "",
+      "name": "Save scenario",
+      "title": "Save scenario",
+      "disabled": false
+    },
+    {
+      "text": "",
+      "name": "Import scenario",
+      "title": "Import scenario",
+      "disabled": false
+    },
+    {
+      "text": "",
+      "name": "Export scenario",
+      "title": "Export scenario",
+      "disabled": false
+    },
+    {
+      "text": "Assumptions",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Results",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Branches",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Trace",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Sensitivity",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Time exposure",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "▶ Run comparison",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Even vessel arrivals",
+      "name": null,
+      "title": "Hold demand and keyed draws fixed; remove time clustering.",
+      "disabled": false
+    },
+    {
+      "text": "Concentrated calls",
+      "name": null,
+      "title": "Hold planned workload fixed; concentrate arrival timestamps.",
+      "disabled": false
+    },
+    {
+      "text": "B2 unavailable",
+      "name": null,
+      "title": "Remove one existing berth from the available set.",
+      "disabled": false
+    },
+    {
+      "text": "Marine capacity hold",
+      "name": null,
+      "title": "Limit marine resources to one each.",
+      "disabled": false
+    },
+    {
+      "text": "Yard contention",
+      "name": null,
+      "title": "Constrain yard reception and shared crane capacity; changes two assumptions.",
+      "disabled": false
+    },
+    {
+      "text": "Release latency",
+      "name": null,
+      "title": "Set modeled cargo release latency to one day.",
+      "disabled": false
+    },
+    {
+      "text": "Migration fixture · A",
+      "name": null,
+      "title": "Extreme synthetic yard stress: four large calls and one RTG. Capture the result, then apply B.",
+      "disabled": false
+    },
+    {
+      "text": "Migration fixture · B",
+      "name": null,
+      "title": "Same extreme stress fixture with faster gate checks; compare queue migration within the matched branch.",
+      "disabled": false
+    },
+    {
+      "text": "Reset reference",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Undo edit",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "New seed",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Save draft",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Capture last result",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "View event ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Previous 40",
+      "name": null,
+      "title": "",
+      "disabled": true
+    },
+    {
+      "text": "Next 40",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Export entity trace CSV",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Run grid",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Download JSON",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Download CSV",
+      "name": null,
+      "title": "",
+      "disabled": false
+    }
+  ],
+  "text": "SAMUDRA/NUSANTARA\nPORT INTELLIGENCE WORKBENCH\nPort\nIssues\nExperiments\nEvidence\nLOCAL SESSION\nSCENARIO LAB / REPLAY ANALYSIS\nTest the operating conditions.\n\nIsolate assumptions, run the same synthetic workload and trace how queues change. No investment ranking or causal forecast.\n\nLocal compute only\nInputs aligned\nAssumptions\nResults\nBranches\nTrace\nSensitivity\nTime exposure\n01 / DRAFT CONDITIONS\nOperating assumptions\n\nChanges take effect only after a new run. All adjustable inputs are assumptions, including quantities seeded from case observations.\n\nCase reference month\nJanuary 2025\nFebruary 2025\nMarch 2025\nApril 2025\nMay 2025\nJune 2025\nJuly 2025\nAugust 2025\nSeptember 2025\nOctober 2025\nNovember 2025\nDecember 2025\n\nCase reference: 95 calls · 207,085 TEU\n\n▶ Run comparison\nEven vessel arrivals\nConcentrated calls\nB2 unavailable\nMarine capacity hold\nYard contention\nRelease latency\nMigration fixture · A\nMigration fixture · B\n\nQueue migration demo: run fixture A (extreme yard stress), capture the result below, then run B to compare faster gate checks while holding all other inputs fixed.\n\nWorkload & arrivals\nScheduled vessel calls\ncalls\nSynthetic identities; reference count comes from the selected month. (0–150 calls)\nPlanned workload\nTEU\nAggregate designed workload, not historical vessel allocations. (0–350000 TEU)\nVessel arrival clustering\n%\nGroups arrival times at fixed call IDs and planned workload. (0–100 %)\nOcean-going share\n%\nAssumed class mix; eligibility and population may change. (0–100 %)\nBerth & marine access\nYard & shared resources\nTruck gates & release\nReproducibility\nChanged inputs\n0\n\nNo edits since the last completed run.\n\nReset reference\nUndo edit\nNew seed\nSave draft\n02 / COMPUTED OUTCOME\nReference vs selected run\nMatched workload\nSame planned keyed vessel identities, seed, workload and pickup rules; realized visits and completion subsets may differ. Differences describe the modeled condition, not proven real-world causes.\n\nSeptember 2025 · 95 designed calls · 207,085 designed TEU · seed 2027 · Simulated — calendar quantities clip to the month; completed-arrival waiting and truck-turn metrics can include bounded continuation.\n\nMEAN VESSEL WAIT\n5.3h\n0.0 vs reference\nMonth arrivals berthed by bounded tail; ATA → ATB\nMEAN TRUCK TURN\n78.1min\n0.0 vs reference\nMonth arrivals exited with cargo by bounded tail; approach → exit\nPEAK MODELED YARD STOCK\n8,349TEU\n0 vs reference\nSimulated stock, not case YOR proxy\nReference\nSelected\nMean vessel wait · h\nReference\n5.3\nSelected\n5.3\nMean truck turn · min\nReference\n78.1\nSelected\n78.1\nYard / release wait · min\nReference\n0.0\nSelected\n0.0\nMean modeled YOR · %\nReference\n47.3\nSelected\n47.3\nAll metrics & cohort definitions\nMetric / population\tReference\tSelected\tΔ selected − ref.\nMean vessel wait (h)\nMonth arrivals berthed by bounded tail; ATA → ATB\n\t5.3\t5.3\t0.0\nP90 vessel wait (h)\nMonth arrivals berthed by bounded tail; 90th percentile\n\t15.1\t15.1\t0.0\nMean turnaround (h)\nMonth arrivals completed by bounded tail; ATA → ATD\n\t37.0\t37.0\t0.0\nCalendar berth occupancy (%)\nOccupied / all berth calendar hours\n\t78.5\t78.5\t0.0\nAvailable-hour BOR (%)\nOccupied / available berth hours\n\t78.5\t78.5\t0.0\nMean truck turn (min)\nMonth arrivals exited with cargo by bounded tail; approach → exit\n\t78.1\t78.1\t0.0\nP90 truck turn (min)\nMonth arrivals exited with cargo by bounded tail; 90th percentile\n\t118.7\t118.7\t0.0\nApproach / staging wait (min)\nCompleted nonrejected month-arrival cohorts through bounded tail\n\t0.0\t0.0\t0.0\nInbound"
+}

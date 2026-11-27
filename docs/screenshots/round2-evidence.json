@@ -1,0 +1,131 @@
+{
+  "viewport": 1440,
+  "height": 900,
+  "documentWidth": 1440,
+  "bodyWidth": 1440,
+  "canvas": 0,
+  "svg": 12,
+  "buttons": [
+    {
+      "text": "SAMUDRA/NUSANTARA\nPORT INTELLIGENCE WORKBENCH",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Port",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Issues",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Experiments",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Evidence",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "",
+      "name": "Save scenario",
+      "title": "Save scenario",
+      "disabled": false
+    },
+    {
+      "text": "",
+      "name": "Import scenario",
+      "title": "Import scenario",
+      "disabled": false
+    },
+    {
+      "text": "",
+      "name": "Export scenario",
+      "title": "Export scenario",
+      "disabled": false
+    },
+    {
+      "text": "CSV ↓",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Export evidence ↓",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Observations",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Derived & reconciliation",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Scenario lenses",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Source register",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Port operations\npp. 3–8",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Digital & workforce\npp. 4, 8–9",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Safety & disruptions\npp. 9–10",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Energy & emissions\npp. 11–12",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Hinterland & commercial\npp. 4–6, 13–15",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Peer benchmark\nAppendix C",
+      "name": null,
+      "title": "",
+      "disabled": false
+    }
+  ],
+  "text": "SAMUDRA/NUSANTARA\nPORT INTELLIGENCE WORKBENCH\nPort\nIssues\nExperiments\nEvidence\nLOCAL SESSION\nDATA & ASSUMPTIONS · 04\nEvidence room\n\nInspect what the case prints, what the model assumes, and what the evidence cannot establish.\n\nCSV ↓\nExport evidence ↓\nCase observation\nDerived from case\nPeer benchmark\nAssumption\nSimulated\nUnavailable ≠ zero\nVersion ioe-2027.case.v1\nObservations\nDerived & reconciliation\nScenario lenses\nSource register\nPort operations\npp. 3–8\nDigital & workforce\npp. 4, 8–9\nSafety & disruptions\npp. 9–10\nEnergy & emissions\npp. 11–12\nHinterland & commercial\npp. 4–6, 13–15\nPeer benchmark\nAppendix C\nQUAY\n1,450 m\n5 berth zones · p. 3\nYARD CAPACITY\n13,500 TEU\n42 ha · p. 3\nMONTHLY TOTAL\n913 calls\n2025 · pp. 6–7\nMonthly case metrics\n\nCase observations (waiting includes marine transit). YOR is a printed stock proxy, not measured occupancy.\n\nMonth\tCalls\tTEU\tBOR %\tATA→ATB h\tTRT h\tDwell d\tYOR proxy %\tTruck min\n01/2025\t72\t154,963\t55.2\t6.9\t39\t2.79\t51.7\t51\n02/2025\t57\t136,183\t59.4\t4.9\t38.9\t2.75\t49.5\t59\n03/2025\t71\t155,875\t62.2\t8\t40.7\t3.01\t56.1\t61\n04/2025\t76\t159,558\t66.1\t9.1\t40.4\t2.98\t58.7\t64\n05/2025\t62\t132,376\t54.2\t4.1\t36.2\t3.05\t48.2\t52\n06/2025\t65\t150,459\t61.2\t9\t42.6\t3.11\t57.8\t63\n07/2025\t79\t181,130\t67.5\t10.1\t42.8\t3.59\t77.7\t63\n08/2025\t86\t183,581\t72.4\t10.3\t41.9\t2.87\t62.9\t73\n09/2025\t95\t207,085\t85.4\t17.4\t49.4\t2.62\t67\t79\n10/2025\t86\t182,955\t78.7\t12.6\t45.9\t3.02\t66\t75\n11/2025\t84\t195,077\t75.4\t15.7\t48.5\t2.89\t69.6\t68\n12/2025\t80\t182,604\t70.9\t10.7\t44.3\t2.89\t63\t68\nBerth geometry and designation\n\nNominal LWS depth is not a clearance claim. Source pp. 4 and 7.\n\nBerth\tLength m\tDepth m LWS\tQC\tAlt.\tUse\tAvg. BOR %\tMax. BOR %\nB1\t350\t14\t3\t—\tOcean-going/Feeder\t63.1\t80.5\nB2\t350\t14\t3\t—\tOcean-going/Feeder\t61.6\t82.7\nB3\t300\t13\t2\t—\tFeeder/Domestic\t73\t91.6\nB4\t250\t13\t0\tMHC\tFeeder/Domestic\t74.3\t90.3\nB5\t200\t10\t0\tMHC\tDomestic\t67.8\t91.6\nCargo handling equipment\n\np. 8 · Availability and monthly downtime may have different denominators.\n\nEquipment\tCount\tAge yr\tAvail. %\tPool down h/mo\tMaint. Rp m\nQuay crane\t8\t12.4\t94.5\t38\t4,200\nMobile harbour crane\t4\t9\t91\t62\t1,900\nRTG\t24\t10.9\t99.3\t125.7\t8,084\nReach stacker\t6\t7.5\t90.2\t48\t1,500\nInternal head truck\t36\t6.2\t89.5\t55\t6,200\nCase process map\n\np. 7 · Separate objects/clocks; these means must not be summed into a single observed visit.\n\nStage\tResponsible party\tAvg. hours\tObject\nPre-arrival\tAgent/Shipping line\t24\tVessel\nBerth planning\tOperator\t8\tVessel\nATA to ATB\tOP/KSOP, Pilot, Operator\t10.4\tVessel\nLoading & unloading at berth\tOperator, PBM\t30\tVessel\nUnberthing & departure\tPilot/tug\t1\tVessel\nGate-in export / yard\tTruck, Operator\t6\tContainer\nImport pre-clearance\tImporter/PPJK, INSW\t26\tContainer\nCustoms clearance\tCustoms, Quarantine\t10\tContainer\nPost-clearance to gate-out\tImporter, Truck, Operator\t36\tContainer\nAnnual flows\n\np. 6 · 917 annual-flow calls vs 913 monthly/financial calls; GT inconsistency means no trend inference.\n\nYear\tCalls\tGT m\tTEU\tBulk t\n2,020\t905\t30.1\t1,710,000\t1,350,000\n2,021\t880\t29.4\t1,780,000\t1,310,000\n2,022\t905\t30.8\t1,890,000\t1,420,000\n2,023\t925\t31.9\t1,960,000\t1,480,000\n2,024\t930\t32.4\t1,990,000\t1,520,000\n2,025\t917\t19.7\t2,021,846\t1,570,000\nSource: Case BCC IOE 2027 · Embedded exhibits and provider-day benchmark · All calculations local, no external transmission."
+}

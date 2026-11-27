@@ -1,0 +1,102 @@
+{
+  "tests": [
+    {
+      "test": "layout-1440x900",
+      "result": {
+        "viewport": 1440,
+        "width": 1440,
+        "bodyWidth": 1440,
+        "layout": 1293.625,
+        "comparison": 953.625
+      }
+    },
+    {
+      "test": "migration A/B run and branch comparison",
+      "result": "Stress A\n\nSeptember 2025 · 4 calls · seed 2027\nd3a6b519 · wait 1.6h\n\nHide comparison\nLoad draft\nRemove"
+    },
+    {
+      "test": "comparison export lineage",
+      "result": {
+        "matched": true,
+        "gateDelta": -57.252084667378085,
+        "yardDelta": 91.41249377445672,
+        "turnDelta": 9.302678762005598
+      }
+    },
+    {
+      "test": "sensitivity worker completes",
+      "result": "Vessel clustering (%)\tMean wait (h)\tTruck turn (min)\tPeak yard (TEU)\tCompleted calls\n0\t1.6 – 1.6\t352.5 – 352.5\t1,872 – 1,872\t3 – 3\n50\t1.6 – 1.6\t424.7 – 424.7\t2,184 – 2,184\t4 – 4\n100\t1.6 – 1.6\t1,157.7 – 1,157.7\t3,857 – 3,857\t3 – 3"
+    },
+    {
+      "test": "linked lot trace",
+      "result": "Quay discharge → yard receipt → truck gate-out"
+    },
+    {
+      "test": "invalid numeric range retained last valid draft",
+      "result": "4"
+    },
+    {
+      "test": "sensitivity cancellation",
+      "result": "Incomplete range not published"
+    },
+    {
+      "test": "layout-360x800",
+      "result": {
+        "viewport": 360,
+        "width": 360,
+        "bodyWidth": 360,
+        "layout": 320,
+        "comparison": 320
+      }
+    },
+    {
+      "test": "controls-360x800",
+      "result": "touch preset + keyboard slider passed"
+    },
+    {
+      "test": "layout-390x844",
+      "result": {
+        "viewport": 390,
+        "width": 390,
+        "bodyWidth": 390,
+        "layout": 350,
+        "comparison": 350
+      }
+    },
+    {
+      "test": "controls-390x844",
+      "result": "touch preset + keyboard slider passed"
+    },
+    {
+      "test": "layout-412x915",
+      "result": {
+        "viewport": 412,
+        "width": 412,
+        "bodyWidth": 412,
+        "layout": 366,
+        "comparison": 366
+      }
+    },
+    {
+      "test": "controls-412x915",
+      "result": "touch preset + keyboard slider passed"
+    },
+    {
+      "test": "layout-844x390",
+      "result": {
+        "viewport": 844,
+        "width": 844,
+        "bodyWidth": 844,
+        "layout": 757.375,
+        "comparison": 463.375
+      }
+    },
+    {
+      "test": "controls-844x390",
+      "result": "touch preset + keyboard slider passed"
+    }
+  ],
+  "pageErrors": [],
+  "complete": true,
+  "browser": "158.0.8127.0"
+}

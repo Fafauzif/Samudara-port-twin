@@ -1,0 +1,26 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> samudra-nusantara-port-twin@1.0.0 test:source
+> node tests/source-appendix.qa.mjs
+
+{
+  "calls": 913,
+  "teu": 2021846,
+  "H1": [
+    403,
+    7.133746898263026,
+    32.56550868486353
+  ],
+  "H2": [
+    510,
+    12.931568627450979,
+    32.642941176470586
+  ],
+  "berthLength": 1450,
+  "peerRows": 1095,
+  "peerTotals": {
+    "Tanjung Priok": 4559,
+    "Surabaya": 3005,
+    "Semarang": 965
+  }
+}

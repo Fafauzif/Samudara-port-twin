@@ -1,0 +1,4 @@
+{
+ "compilerOptions": {"target":"ES2022","useDefineForClassFields":true,"lib":["ES2022","DOM","DOM.Iterable","WebWorker"],"module":"ESNext","moduleResolution":"Bundler","allowImportingTsExtensions":true,"skipLibCheck":true,"jsx":"react-jsx","strict":true,"noEmit":true,"resolveJsonModule":true,"noUncheckedIndexedAccess":false,"allowJs":true},
+ "include":["src","vite.config.ts"]
+}

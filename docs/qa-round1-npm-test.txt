@@ -1,0 +1,37 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> samudra-nusantara-port-twin@1.0.0 test
+> node --experimental-strip-types --test tests/*.test.*
+
+✔ Source catalog IDs, scopes, labels, and discrepancies (3.094852ms)
+✔ Annual risk register explicitly observed, not injury forecasts (0.575237ms)
+✔ Carrier time/exposure respects missing rates, zero and signs (0.365454ms)
+✔ Shore power net emission units and signs, before losses (0.603818ms)
+✔ Priority formula handles missing/invalid weights and cannot exceed 100 (0.584852ms)
+✔ CSV text formula prefixes neutralized while numeric signs preserved (14.884712ms)
+✔ Missing and invalid rates remain unavailable; signed owner deltas (1.805788ms)
+✔ Comparison CSV does not turn textual formula prefixes into spreadsheet formulas (0.59651ms)
+✔ Queue migration fixture keeps workload and keyed dates but changes gate/yard queues (81.408086ms)
+✔ shared berth descriptors exactly match lengths/depth and assigned nominal crane totals (1.158476ms)
+✔ yard descriptors are non-overlapping and shared IDs cover all six blocks (1.053961ms)
+✔ case authority, calendar lengths and independent berth proxy (1.574193ms)
+✔ deterministic baseline ledger, all conserved, independent projections (546.916114ms)
+✔ one vessel / exact one-truck fixture, manual clock identities and cargo custody (2.028168ms)
+✔ actual incompatible-idle-berth bookmark and no double berth occupancy (1.929776ms)
+✔ physical eligibility inclusive at safe equality and explicit infeasible fixture (2.042376ms)
+✔ zero demand, zero marine, zero gate and zero yard resources are bounded and explicit (2.554174ms)
+✔ yard fullness physically holds quay work; missing pickups not manufactured (5.167031ms)
+✔ release latency prevents early retrieval and duplicate visits cannot deliver twice (1.625767ms)
+✔ monotone event order, exact snapshot boundary and lane allocation non-overlap (32.667854ms)
+✔ fixed-call clustering keeps stable IDs, workload and independent keyed draws (504.745889ms)
+✔ downstream queue migration under faster gate at fixed retrieval resources (19.756439ms)
+✔ large valid scenario, stress queues and bounded continuation (1708.276861ms)
+✔ normalization guards numeric and identifier boundaries (1.840685ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 24
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4035.641957

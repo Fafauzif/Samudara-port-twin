@@ -1,0 +1,221 @@
+{
+  "viewport": 844,
+  "height": 390,
+  "documentWidth": 844,
+  "bodyWidth": 844,
+  "canvas": 1,
+  "svg": 20,
+  "buttons": [
+    {
+      "text": "SAMUDRA/NUSANTARA\nPORT INTELLIGENCE WORKBENCH",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Port",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Issues",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Experiments",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Evidence",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "",
+      "name": "Save scenario",
+      "title": "Save scenario",
+      "disabled": false
+    },
+    {
+      "text": "",
+      "name": "Import scenario",
+      "title": "Import scenario",
+      "disabled": false
+    },
+    {
+      "text": "",
+      "name": "Export scenario",
+      "title": "Export scenario",
+      "disabled": false
+    },
+    {
+      "text": "How to use",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Scenario lab",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "◈ 3D",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "▤ 2D",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Objects ⌄",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Layers ⌄",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Standard",
+      "name": "Graphics quality Standard, toggle",
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Whole",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Berths",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Yard",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Gates",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Top",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "↺",
+      "name": "Reset camera view",
+      "title": "Reset view",
+      "disabled": false
+    },
+    {
+      "text": "",
+      "name": "Close inspector",
+      "title": "Close inspector",
+      "disabled": false
+    },
+    {
+      "text": "Focus in scene",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Overview",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Event trace 117",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "B1\n350m · 14m LWS\nDomestic not in Ocean-going/Feeder service designation",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "B2\n350m · 14m LWS\nDomestic not in Ocean-going/Feeder service designation",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "B3\n300m · 13m LWS\nEligible by physical/designation assumptions",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "B4\n250m · 13m LWS\nEligible by physical/designation assumptions",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "B5\n200m · 10m LWS\nEligible by physical/designation assumptions",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Open event trace →",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "",
+      "name": "Previous event",
+      "title": "Previous event",
+      "disabled": false
+    },
+    {
+      "text": "",
+      "name": "Play replay",
+      "title": "Play replay",
+      "disabled": false
+    },
+    {
+      "text": "",
+      "name": "Next event",
+      "title": "Next event",
+      "disabled": false
+    },
+    {
+      "text": "",
+      "name": "Reset timeline",
+      "title": "Reset timeline",
+      "disabled": false
+    }
+  ],
+  "text": "SAMUDRA/NUSANTARA\nPORT INTELLIGENCE WORKBENCH\nPort\nIssues\nExperiments\nEvidence\nIOE 2027 / DIGITAL TWIN / OPERATIONS\nContainer terminal.\n\nSeptember 2025 · fictional case · modeled replay | WIB (UTC+7)\n\nRun 708b12d6\nHow to use\nScenario lab\nVessel calls\nCASE OBS.\n95calls\n95\narrived\nBerth occupancy\nCASE OBS.\n85.4%\n78.5\n% modeled\nArrival → berth\nCASE OBS.\n17.4h\n5.3\nh modeled\nTruck turn\nCASE OBS.\n79min\n78.1\nmin modeled\nMonthly volume\nCASE OBS.\n207,085TEU\n198,601\nTEU processed\nB1\n350 m · 14 m LWS\nB2\n350 m · 14 m LWS\nB3\n300 m · 13 m LWS\nB4\n250 m · 13 m LWS\nB5\n200 m · 10 m LWS\nY1\n48% stock\nY2\n56% stock\nY3\n62% stock\nY4\n57% stock\nY5\n58% stock\nY6\n47% stock\nGATES\n10 IN / 8 OUT\nSTAGING\n450 reference\nV057\nV059\nV060\nV061\nWAITING\nV062\nWAITING\n◈ 3D\n▤ 2D\nObjects ⌄\nLayers ⌄\nStandard\nWhole\nBerths\nYard\nGates\nTop\n↺\nWaiting\nWorking\nClosed\nSCHEMATIC · 10 M / UNIT · NOMINAL EQUIPMENT\n6/6 vessels · 16/16 truck groups (192 visits)\nMODELED SNAPSHOT\n2 vessels waiting\n192 trucks in queue/system\n126,773 TEU processed to time\nLIVE ANALYSIS\nInspector\nSELECT AN ENTITY\nTerminal overview\nV057 · berthed\nV058 · berthed\nV059 · berthed\nV060 · berthed\nV061 · waiting\nV062 · waiting\nB1 · Ocean-going/Feeder\nB2 · Ocean-going/Feeder\nB3 · Feeder/Domestic\nB4 · Feeder/Domestic\nB5 · Domestic\nY1\nY2\nY3\nY4\nY5\nY6\nT053-001 · gate-out\nT051-036 · retrieving\nT051-038 · staging\nT050-042 · retrieving\nT053-006 · gate-out\nT053-009 · gate-in\nT054-004 · retrieving\nT052-006 · staging\nT053-012 · retrieving\nT055-002 · staging\nT053-017 · gate-in\nT054-018 · staging\nT055-017 · staging\nT054-022 · staging\nT054-025 · gate-in\nT055-026 · gate-in\nGATES\nPILOTS\nRTG\nPARKING\nFocus in scene\nOverview\nEvent trace 117\nSIMULATED CALL\nSN Nusa 061\nWAITING\nVessel ID / class\nV061 / Domestic\nLength / draft\n133 m / 7.5 m\nAssigned workload\n1,684 TEU\nATA\n20 Sept, 07:34\nBerth\nUnassigned at cut\nATB\nPending at cut\nATD\nPending at cut\nBinding conditions at replay time\n\nAll eligible berths occupied or reserved\n\nBerth compatibility · physical / operational\nB1\n350m · 14m LWS\nDomestic not in Ocean-going/Feeder service designation\nB2\n350m · 14m LWS\nDomestic not in Ocean-going/Feeder service designation\nB3\n300m · 13m LWS\nEligible by physical/designation assumptions\nB4\n250m · 13m LWS\nEligible by physical/designation assumptions\nB5\n200m · 10m LWS\nEligible by physical/designation assumptions\n\nDimensions and clearance are scenario assumptions; berth lengths and nominal depths are case observations. Engine trace controls actual assignment.\n\nLAST EVENT AT THIS CUT\nvessel held\n\nAll eligible berths occupied or reserved\n\nOpen event trace →\nREPLAY CLOCK · WIB\n20 Sept, 12:00\n+468.00 h from month start\n60×\n120×\n600×\n3600×\nJUMP TO EVENT\nScenario bookmarks\nOpen berth, waiting ship\nFollow a cargo pickup\nTruck queue pressure\nActive port overview\nEnd of accounting month\n01 Sep\nQUAY WORK START · V057 · Handling batch L057-053\nMonth end\nInclude bounded +14-day continuation\nModel: 1.0.0 · Case revision: ioe-2027.case.v1 · 57,441 events · 354 ms compute\nCase data ≠ simulated outcomes · no external data transmission"
+}

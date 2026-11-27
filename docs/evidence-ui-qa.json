@@ -1,0 +1,12 @@
+[
+  {
+    "viewport": "1440x900",
+    "touchEmulated": false,
+    "results": "filters, pin, reconciliation, calculators, simulated register, CSV export, no horizontal overflow, no page errors: PASS"
+  },
+  {
+    "viewport": "360x800",
+    "touchEmulated": true,
+    "results": "filters, pin, reconciliation, calculators, simulated register, CSV export, no horizontal overflow, no page errors: PASS"
+  }
+]

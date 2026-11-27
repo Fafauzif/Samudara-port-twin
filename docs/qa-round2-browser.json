@@ -1,0 +1,203 @@
+{
+  "browser": "158.0.8127.0",
+  "round": 2,
+  "results": [
+    {
+      "name": "Desktop cold load",
+      "ok": true,
+      "details": 4984
+    },
+    {
+      "name": "Desktop layout",
+      "ok": true,
+      "details": "docs/screenshots/round2-desktop.png"
+    },
+    {
+      "name": "WebGL2 hardware probe",
+      "ok": true,
+      "details": {
+        "webgl2": true,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+      }
+    },
+    {
+      "name": "Navigate Issues",
+      "ok": true,
+      "details": "docs/screenshots/round2-issues.png"
+    },
+    {
+      "name": "Navigate Experiments",
+      "ok": true,
+      "details": "docs/screenshots/round2-experiments.png"
+    },
+    {
+      "name": "Navigate Evidence",
+      "ok": true,
+      "details": "docs/screenshots/round2-evidence.png"
+    },
+    {
+      "name": "Navigate Port",
+      "ok": true,
+      "details": "docs/screenshots/round2-port.png"
+    },
+    {
+      "name": "Mobile emulated 360x800",
+      "ok": true,
+      "details": [
+        2440,
+        "docs/screenshots/round2-mobile-360x800.png"
+      ]
+    },
+    {
+      "name": "Mobile emulated 390x844",
+      "ok": true,
+      "details": [
+        2320,
+        "docs/screenshots/round2-mobile-390x844.png"
+      ]
+    },
+    {
+      "name": "Mobile emulated 412x915",
+      "ok": true,
+      "details": [
+        2809,
+        "docs/screenshots/round2-mobile-412x915.png"
+      ]
+    },
+    {
+      "name": "Mobile emulated 844x390",
+      "ok": true,
+      "details": [
+        3407,
+        "docs/screenshots/round2-mobile-844x390.png"
+      ]
+    },
+    {
+      "name": "Explicit WebGL unavailable + reduced motion",
+      "ok": true,
+      "details": [
+        2943,
+        "docs/screenshots/round2-webgl-disabled.png"
+      ]
+    },
+    {
+      "name": "No unexpected remote requests",
+      "ok": true,
+      "details": []
+    },
+    {
+      "name": "No uncaught page errors",
+      "ok": true,
+      "details": [
+        {
+          "kind": "error",
+          "value": "THREE.WebGLRenderer: Error creating WebGL context."
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "kind": "error",
+      "value": "THREE.WebGLRenderer: Error creating WebGL context."
+    }
+  ],
+  "requests": [
+    {
+      "url": "http://127.0.0.1:4173/",
+      "type": "document"
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/index-C3VbBqin.js",
+      "type": "script"
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/index-hX2CguN-.css",
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/worker-CDFc2I_9.js",
+      "type": "script"
+    },
+    {
+      "url": "http://127.0.0.1:4173/",
+      "type": "document"
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/index-C3VbBqin.js",
+      "type": "script"
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/index-hX2CguN-.css",
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/worker-CDFc2I_9.js",
+      "type": "script"
+    },
+    {
+      "url": "http://127.0.0.1:4173/",
+      "type": "document"
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/index-C3VbBqin.js",
+      "type": "script"
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/index-hX2CguN-.css",
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/worker-CDFc2I_9.js",
+      "type": "script"
+    },
+    {
+      "url": "http://127.0.0.1:4173/",
+      "type": "document"
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/index-C3VbBqin.js",
+      "type": "script"
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/index-hX2CguN-.css",
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/worker-CDFc2I_9.js",
+      "type": "script"
+    },
+    {
+      "url": "http://127.0.0.1:4173/",
+      "type": "document"
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/index-C3VbBqin.js",
+      "type": "script"
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/index-hX2CguN-.css",
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/worker-CDFc2I_9.js",
+      "type": "script"
+    },
+    {
+      "url": "http://127.0.0.1:4173/",
+      "type": "document"
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/index-C3VbBqin.js",
+      "type": "script"
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/index-hX2CguN-.css",
+      "type": "stylesheet"
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/worker-CDFc2I_9.js",
+      "type": "script"
+    }
+  ]
+}

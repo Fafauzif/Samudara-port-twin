@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+const parseCsv = text => {const [header,...rows]=text.trim().split(/\r?\n/);return rows.map(row=>Object.fromEntries(header.split(',').map((h,i)=>[h,row.split(',')[i]])))};
+const blocks = ['monthly-case.csv','berth-case.csv','capex-context.csv','peer-daily-2025.csv'].map(file=>parseCsv(fs.readFileSync(new URL('../data/'+file,import.meta.url),'utf8')));
+const monthly=blocks.find(rows=>rows[0].month); const peers=blocks.find(rows=>rows[0].portname); const berth=blocks.find(rows=>rows[0].berth);
+const sum=(ary,key)=>ary.reduce((s,v)=>s+Number(v[key]),0);
+assert.equal(monthly.length,12); assert.equal(sum(monthly,'calls'),913); assert.equal(sum(monthly,'teu'),2021846);
+assert.equal(Number(monthly[8].calls),95); assert.equal(Number(monthly[8].teu),207085); assert.equal(Number(monthly[8].bor_pct),85.4);
+assert.equal(sum(berth,'length_m'),1450); assert.equal(sum(berth,'quay_cranes'),8);
+const weighted=rows=>[sum(rows,'calls'),rows.reduce((s,v)=>s+Number(v.calls)*Number(v.waiting_h),0)/sum(rows,'calls'),rows.reduce((s,v)=>s+Number(v.calls)*(Number(v.trt_h)-Number(v.waiting_h)),0)/sum(rows,'calls')];
+const h1=weighted(monthly.slice(0,6)); const h2=weighted(monthly.slice(6));
+assert.ok(Math.abs(h1[1]-7.1337469)<1e-6);assert.ok(Math.abs(h2[1]-12.9315686)<1e-6);assert.ok(Math.abs(h1[2]-32.5655087)<1e-6);assert.ok(Math.abs(h2[2]-32.6429412)<1e-6);
+assert.equal(peers.length,1095);
+const totals=Object.fromEntries(['Tanjung Priok','Surabaya','Semarang'].map(port=>{const rows=peers.filter(r=>r.portname===port);assert.equal(rows.length,365);assert.equal(new Set(rows.map(r=>r.date)).size,365);return [port,sum(rows,'portcalls_container')]}));
+assert.deepEqual(totals,{'Tanjung Priok':4559,Surabaya:3005,Semarang:965});
+console.log(JSON.stringify({calls:sum(monthly,'calls'),teu:sum(monthly,'teu'),H1:h1,H2:h2,berthLength:sum(berth,'length_m'),peerRows:peers.length,peerTotals:totals},null,2));

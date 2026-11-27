@@ -1,0 +1,45 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> samudra-nusantara-port-twin@1.0.0 test
+> node --experimental-strip-types --test tests/*.test.*
+
+✔ Source catalog IDs, scopes, labels, and discrepancies (2.716565ms)
+✔ Annual risk register explicitly observed, not injury forecasts (0.313032ms)
+✔ Carrier time/exposure respects missing rates, zero and signs (0.394586ms)
+✔ Shore power net emission units and signs, before losses (0.60959ms)
+✔ Priority formula handles missing/invalid weights and cannot exceed 100 (0.474767ms)
+✔ CSV text formula prefixes neutralized while numeric signs preserved (42.301864ms)
+✔ Missing and invalid rates remain unavailable; signed owner deltas (1.322221ms)
+✔ Comparison CSV does not turn textual formula prefixes into spreadsheet formulas (0.438455ms)
+✔ Queue migration fixture keeps workload and keyed dates but changes gate/yard queues (118.277044ms)
+✔ shared berth descriptors exactly match lengths/depth and assigned nominal crane totals (1.349505ms)
+✔ yard descriptors are non-overlapping and shared IDs cover all six blocks (1.352644ms)
+✔ case authority, calendar lengths and independent berth proxy (23.511152ms)
+✔ deterministic baseline ledger, all conserved, independent projections (1621.660621ms)
+✔ one vessel / exact one-truck fixture, manual clock identities and cargo custody (2.872643ms)
+✔ actual incompatible-idle-berth bookmark and no double berth occupancy (2.552125ms)
+✔ overview bookmark contains only computed active-cut counts (0.895503ms)
+✔ physical eligibility inclusive at safe equality and explicit infeasible fixture (2.702968ms)
+✔ zero demand, zero marine, zero gate and zero yard resources are bounded and explicit (13.335219ms)
+✔ yard fullness physically holds quay work; missing pickups not manufactured (8.530669ms)
+✔ release latency prevents early retrieval and duplicate visits cannot deliver twice (2.331685ms)
+✔ monotone event order, exact snapshot boundary and lane allocation non-overlap (24.890204ms)
+✔ resource utilization reducers and exact stage/resource snapshot counts (5.752377ms)
+✔ ledger provenance resolves to actual registry and aliases route actual resource traces (88.897584ms)
+✔ fixed-call clustering keeps stable IDs, workload and independent keyed draws (940.03487ms)
+✔ downstream queue migration under faster gate at fixed retrieval resources (11.371019ms)
+✔ stronger migration can increase end-to-end truck time at fixed yard resources (42.945752ms)
+✔ large valid scenario, stress queues and bounded continuation (1424.679129ms)
+✔ normalization guards numeric and identifier boundaries (1.390709ms)
+✔ versioned scenario JSON round-trip preserves normalized inputs (7.290269ms)
+✔ reject unknown revision, model version, and invalid scenario without mutating input (6.316316ms)
+✔ bounds import bytes and validates integer replay time (0.321172ms)
+✔ Generated provenance is separate from case and covers all normalized run inputs and projections (89.466297ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 32
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5663.382201

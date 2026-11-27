@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.vercel/
+.env*
+*.local
+.DS_Store
+__pycache__/
+upload/
+.codex/
+graphics-preview.html
+src/_graphicsPreview.tsx

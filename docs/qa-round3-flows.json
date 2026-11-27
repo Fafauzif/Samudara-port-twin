@@ -1,0 +1,441 @@
+{
+  "round": 3,
+  "checks": [
+    {
+      "name": "Bookmark waiting V005 and actual open B2, explicit focus",
+      "ok": true,
+      "detail": "docs/screenshots/round3-selected-vessel.png"
+    },
+    {
+      "name": "Timeline next/previous/play/pause preserve clock semantics",
+      "ok": true,
+      "detail": {
+        "before": 140559,
+        "next": 140569,
+        "paused": 142357
+      }
+    },
+    {
+      "name": "Linked cargo pickup inspector includes quay through release, gate and retrieval",
+      "ok": false,
+      "detail": ""
+    },
+    {
+      "name": "Interactive 2D supports keyboard selection",
+      "ok": true,
+      "detail": "docs/screenshots/round3-interactive-2d.png"
+    },
+    {
+      "name": "Replayable scenario download",
+      "ok": true,
+      "detail": {
+        "schemaVersion": 1,
+        "name": "Local scenario",
+        "notes": "",
+        "scenario": {
+          "month": 9,
+          "seed": 2027,
+          "calls": 95,
+          "teu": 207085,
+          "clustering": 48,
+          "service": 1,
+          "spread": 0.22,
+          "pilots": 3,
+          "tugs": 4,
+          "berths": [
+            "B1",
+            "B2",
+            "B3",
+            "B4",
+            "B5"
+          ],
+          "yardCapacity": 100,
+          "rtgs": 24,
+          "headTrucks": 36,
+          "truckDemand": 1,
+          "truckClustering": 35,
+          "inLanes": 10,
+          "outLanes": 8,
+          "ocrLanes": 2,
+          "gateSpeed": 1,
+          "releaseHours": 30,
+          "retrieval": 1,
+          "dispatch": "eligible",
+          "channelHours": 0,
+          "oceanShare": 14.50381679389313
+        },
+        "timeSec": 190016,
+        "selectedId": "B2",
+        "timezone": "Asia/Jakarta",
+        "caseRevision": "ioe-2027.case.v1",
+        "modelVersion": "1.0.0",
+        "exportedAt": "2026-11-27T12:59:52.881Z"
+      }
+    },
+    {
+      "name": "Run counterfactual, inspect matched result, branch, export comparison",
+      "ok": true,
+      "detail": {
+        "exportSections": [
+          "schema",
+          "created",
+          "timezone",
+          "kind",
+          "comparison",
+          "branchComparison",
+          "runs",
+          "metricDefinitions",
+          "sensitivity",
+          "customerTimeExposure"
+        ],
+        "screenshot": "docs/screenshots/round3-comparison.png"
+      }
+    },
+    {
+      "name": "Cancellation and last result retain draft",
+      "ok": true,
+      "detail": "Retained last successful result"
+    },
+    {
+      "name": "Issue mode, pin and pinned-only filter",
+      "ok": true,
+      "detail": "docs/screenshots/round3-issue-filter.png"
+    },
+    {
+      "name": "Evidence reconciliation, unavailable cost, source register and export",
+      "ok": true,
+      "detail": {
+        "records": 643,
+        "version": "ioe-2027.case.v1"
+      }
+    },
+    {
+      "name": "Invalid import rejected, valid scenario round-trip/reload preserves normalized configuration",
+      "ok": true,
+      "detail": {
+        "scenario": {
+          "month": 9,
+          "seed": 2027,
+          "calls": 95,
+          "teu": 207085,
+          "clustering": 48,
+          "service": 1,
+          "spread": 0.22,
+          "pilots": 3,
+          "tugs": 4,
+          "berths": [
+            "B1",
+            "B2",
+            "B3",
+            "B4",
+            "B5"
+          ],
+          "yardCapacity": 100,
+          "rtgs": 24,
+          "headTrucks": 36,
+          "truckDemand": 1,
+          "truckClustering": 35,
+          "inLanes": 10,
+          "outLanes": 8,
+          "ocrLanes": 2,
+          "gateSpeed": 1,
+          "releaseHours": 30,
+          "retrieval": 1,
+          "dispatch": "eligible",
+          "channelHours": 0,
+          "oceanShare": 14.50381679389313
+        },
+        "version": "ioe-2027.case.v1"
+      }
+    },
+    {
+      "name": "Desktop no unnamed clickable button",
+      "ok": true,
+      "detail": "All visible buttons have a name or title"
+    },
+    {
+      "name": "Mobile 360x800 actual model + WebGL ready",
+      "ok": true,
+      "detail": [
+        {
+          "viewport": [
+            360,
+            800
+          ],
+          "width": 360
+        },
+        "docs/screenshots/round3-mobile-360x800.png"
+      ]
+    },
+    {
+      "name": "Mobile 360x800 Issues layout",
+      "ok": true,
+      "detail": [
+        null,
+        {
+          "viewport": [
+            360,
+            800
+          ],
+          "width": 360
+        }
+      ]
+    },
+    {
+      "name": "Mobile 360x800 Experiments layout",
+      "ok": true,
+      "detail": [
+        null,
+        {
+          "viewport": [
+            360,
+            800
+          ],
+          "width": 360
+        }
+      ]
+    },
+    {
+      "name": "Mobile 360x800 Evidence layout",
+      "ok": true,
+      "detail": [
+        null,
+        {
+          "viewport": [
+            360,
+            800
+          ],
+          "width": 360
+        }
+      ]
+    },
+    {
+      "name": "Mobile 390x844 actual model + WebGL ready",
+      "ok": true,
+      "detail": [
+        {
+          "viewport": [
+            390,
+            844
+          ],
+          "width": 390
+        },
+        "docs/screenshots/round3-mobile-390x844.png"
+      ]
+    },
+    {
+      "name": "Touch pinch changes 3D camera; actor menu opens and dismisses mobile sheet; 2D toggles",
+      "ok": false,
+      "detail": "Locator.tap: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator(\".ps-object\").filter(has_text=\"V005\").first\n"
+    },
+    {
+      "name": "Mobile 390x844 Issues layout",
+      "ok": true,
+      "detail": [
+        null,
+        {
+          "viewport": [
+            390,
+            844
+          ],
+          "width": 390
+        }
+      ]
+    },
+    {
+      "name": "Mobile 390x844 Experiments layout",
+      "ok": true,
+      "detail": [
+        null,
+        {
+          "viewport": [
+            390,
+            844
+          ],
+          "width": 390
+        }
+      ]
+    },
+    {
+      "name": "Mobile 390x844 Evidence layout",
+      "ok": true,
+      "detail": [
+        null,
+        {
+          "viewport": [
+            390,
+            844
+          ],
+          "width": 390
+        }
+      ]
+    },
+    {
+      "name": "Mobile 412x915 actual model + WebGL ready",
+      "ok": true,
+      "detail": [
+        {
+          "viewport": [
+            412,
+            915
+          ],
+          "width": 412
+        },
+        "docs/screenshots/round3-mobile-412x915.png"
+      ]
+    },
+    {
+      "name": "Mobile 412x915 Issues layout",
+      "ok": true,
+      "detail": [
+        null,
+        {
+          "viewport": [
+            412,
+            915
+          ],
+          "width": 412
+        }
+      ]
+    },
+    {
+      "name": "Mobile 412x915 Experiments layout",
+      "ok": true,
+      "detail": [
+        null,
+        {
+          "viewport": [
+            412,
+            915
+          ],
+          "width": 412
+        }
+      ]
+    },
+    {
+      "name": "Mobile 412x915 Evidence layout",
+      "ok": true,
+      "detail": [
+        null,
+        {
+          "viewport": [
+            412,
+            915
+          ],
+          "width": 412
+        }
+      ]
+    },
+    {
+      "name": "Mobile 844x390 actual model + WebGL ready",
+      "ok": true,
+      "detail": [
+        {
+          "viewport": [
+            844,
+            390
+          ],
+          "width": 844
+        },
+        "docs/screenshots/round3-mobile-844x390.png"
+      ]
+    },
+    {
+      "name": "Mobile 844x390 Issues layout",
+      "ok": true,
+      "detail": [
+        null,
+        {
+          "viewport": [
+            844,
+            390
+          ],
+          "width": 844
+        }
+      ]
+    },
+    {
+      "name": "Mobile 844x390 Experiments layout",
+      "ok": true,
+      "detail": [
+        null,
+        {
+          "viewport": [
+            844,
+            390
+          ],
+          "width": 844
+        }
+      ]
+    },
+    {
+      "name": "Mobile 844x390 Evidence layout",
+      "ok": true,
+      "detail": [
+        null,
+        {
+          "viewport": [
+            844,
+            390
+          ],
+          "width": 844
+        }
+      ]
+    },
+    {
+      "name": "WebGL disabled automatically retains real model via interactive 2D",
+      "ok": true,
+      "detail": [
+        null,
+        null,
+        "docs/screenshots/round3-automatic-2d-fallback.png"
+      ]
+    },
+    {
+      "name": "No external runtime requests",
+      "ok": true,
+      "detail": "Offline runtime confirmed"
+    }
+  ],
+  "errors": [
+    "[console] THREE.WebGLRenderer: Error creating WebGL context."
+  ],
+  "requests": [
+    "http://127.0.0.1:4173/",
+    "http://127.0.0.1:4173/assets/index-C3VbBqin.js",
+    "http://127.0.0.1:4173/assets/index-hX2CguN-.css",
+    "http://127.0.0.1:4173/assets/worker-CDFc2I_9.js",
+    "http://127.0.0.1:4173/assets/worker-CDFc2I_9.js",
+    "http://127.0.0.1:4173/assets/worker-CDFc2I_9.js",
+    "http://127.0.0.1:4173/assets/worker-CDFc2I_9.js",
+    "http://127.0.0.1:4173/",
+    "http://127.0.0.1:4173/assets/index-C3VbBqin.js",
+    "http://127.0.0.1:4173/assets/index-hX2CguN-.css",
+    "http://127.0.0.1:4173/assets/worker-CDFc2I_9.js",
+    "http://127.0.0.1:4173/",
+    "http://127.0.0.1:4173/assets/index-C3VbBqin.js",
+    "http://127.0.0.1:4173/assets/index-hX2CguN-.css",
+    "http://127.0.0.1:4173/assets/worker-CDFc2I_9.js",
+    "http://127.0.0.1:4173/",
+    "http://127.0.0.1:4173/assets/index-C3VbBqin.js",
+    "http://127.0.0.1:4173/assets/index-hX2CguN-.css",
+    "http://127.0.0.1:4173/assets/worker-CDFc2I_9.js",
+    "http://127.0.0.1:4173/",
+    "http://127.0.0.1:4173/assets/index-BZ7i-NPk.js",
+    "http://127.0.0.1:4173/assets/index-5QBo0zJM.css",
+    "http://127.0.0.1:4173/assets/worker-0EhqtqJ6.js",
+    "http://127.0.0.1:4173/",
+    "http://127.0.0.1:4173/assets/index-BZ7i-NPk.js",
+    "http://127.0.0.1:4173/assets/index-5QBo0zJM.css",
+    "http://127.0.0.1:4173/assets/worker-0EhqtqJ6.js",
+    "http://127.0.0.1:4173/",
+    "http://127.0.0.1:4173/assets/index-BZ7i-NPk.js",
+    "http://127.0.0.1:4173/assets/index-5QBo0zJM.css",
+    "http://127.0.0.1:4173/assets/worker-0EhqtqJ6.js"
+  ],
+  "browser": "158.0.8127.0",
+  "unexpectedRemote": [],
+  "pageErrors": [
+    "[console] THREE.WebGLRenderer: Error creating WebGL context."
+  ]
+}

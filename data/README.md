@@ -1,0 +1,3 @@
+# Embedded case fixtures
+
+Extracted from the appendices supplied with the IOE 2027 build brief. Monthly and berth records are the fictional Samudra Nusantara case authority; capex is context only. The peer daily snapshot is 1,095 observations from the IMF PortWatch 2025 reference excerpt (365 dates per port). It is not used as Samudra arrivals or causation evidence. Raw case pages and the private build prompt are not included in the public-ready package. The frontend uses the typed source register in `src/evidence.ts` instead of requesting remote data. The independent QA fixture verifies all four extracted totals.

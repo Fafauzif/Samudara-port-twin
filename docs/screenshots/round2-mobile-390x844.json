@@ -1,0 +1,161 @@
+{
+  "viewport": 390,
+  "height": 844,
+  "documentWidth": 390,
+  "bodyWidth": 390,
+  "canvas": 1,
+  "svg": 20,
+  "buttons": [
+    {
+      "text": "SAMUDRA/NUSANTARA\nPORT INTELLIGENCE WORKBENCH",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "",
+      "name": "Save scenario",
+      "title": "Save scenario",
+      "disabled": false
+    },
+    {
+      "text": "",
+      "name": "Import scenario",
+      "title": "Import scenario",
+      "disabled": false
+    },
+    {
+      "text": "",
+      "name": "Export scenario",
+      "title": "Export scenario",
+      "disabled": false
+    },
+    {
+      "text": "How to use",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Scenario lab",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "◈ 3D",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "▤ 2D",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Objects ⌄",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Layers ⌄",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Lite",
+      "name": "Graphics quality Lite, toggle",
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Whole",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Berths",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Yard",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Gates",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Top",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "↺",
+      "name": "Reset camera view",
+      "title": "Reset view",
+      "disabled": false
+    },
+    {
+      "text": "Inspector",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "",
+      "name": "Previous event",
+      "title": "Previous event",
+      "disabled": false
+    },
+    {
+      "text": "",
+      "name": "Play replay",
+      "title": "Play replay",
+      "disabled": false
+    },
+    {
+      "text": "",
+      "name": "Next event",
+      "title": "Next event",
+      "disabled": false
+    },
+    {
+      "text": "Port",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Issues",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Experiments",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Evidence",
+      "name": null,
+      "title": "",
+      "disabled": false
+    }
+  ],
+  "text": "SAMUDRA/NUSANTARA\nPORT INTELLIGENCE WORKBENCH\nIOE 2027 / DIGITAL TWIN / OPERATIONS\nContainer terminal.\n\nSeptember 2025 · fictional case · modeled replay | WIB (UTC+7)\n\nRun 708b12d6\nHow to use\nScenario lab\nVessel calls\nCASE OBS.\n95calls\n95\narrived\nBerth occupancy\nCASE OBS.\n85.4%\n78.5\n% modeled\nArrival → berth\nCASE OBS.\n17.4h\n5.3\nh modeled\nTruck turn\nCASE OBS.\n79min\n78.1\nmin modeled\nMonthly volume\nCASE OBS.\n207,085TEU\n198,601\nTEU processed\nB1\nB2\nB3\nB4\nB5\nY1\nY2\nY3\nY4\nY5\nY6\nGATES\nSTAGING\nV057\nV060\nV061\nWAITING\nV062\nWAITING\n◈ 3D\n▤ 2D\nObjects ⌄\nLayers ⌄\nLite\nWhole\nBerths\nYard\nGates\nTop\n↺\nWaiting\nWorking\nClosed\nSCHEMATIC · 10 M / UNIT · NOMINAL EQUIPMENT\n6/6 vessels · 16/16 truck groups (192 visits)\nMODELED SNAPSHOT\n2 vessels waiting\n192 trucks in queue/system\nInspector\nREPLAY CLOCK · WIB\n20 Sept, 12:00\n+468.00 h from month start\n60×\n120×\n600×\n3600×\nJUMP TO EVENT\nScenario bookmarks\nOpen berth, waiting ship\nFollow a cargo pickup\nTruck queue pressure\nActive port overview\nEnd of accounting month\n01 Sep\nQUAY WORK START · V057 · Handling batch L057-053\nMonth end\nInclude bounded +14-day continuation\nModel: 1.0.0 · Case revision: ioe-2027.case.v1 · 57,441 events · 527 ms compute\nCase data ≠ simulated outcomes · no external data transmission\nPort\nIssues\nExperiments\nEvidence"
+}

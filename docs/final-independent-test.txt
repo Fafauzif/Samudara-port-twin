@@ -1,0 +1,448 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> samudra-nusantara-port-twin@1.0.0 test:independent
+> node --experimental-strip-types --test tests/independent-model.qa.mjs
+
+Reference run: 508 ms; 57441 events
+PASS Case data source and September preserved { calls: 95, teu: 207085 }
+PASS Stable ledger and metrics for same seed & config f67f59dae4dc52407cbc48fb5bd83cb7e623ac1c5403a5be673a2500aa159ede
+PASS Ledger chronological, integer seconds and unique IDs 57441
+PASS Vessel IDs unique, clipped call count, exact aggregate workload 95
+PASS Berth service intervals never overlap all 5 berth sequences
+PASS Manual per-vessel waiting arithmetic { count: 95, sumHours: 501.4772222222222, mean: 5.278707602339181 }
+PASS Snapshot invariants at 101 monotonically spaced seeks { peakSampledYard: 8177, totalMs: 37 }
+PASS Matched clustering changes event timings, preserves IDs & workloads { reference: 5.278707602339181, clustered: 5.844315789473682 }
+PASS Zero demand: no phantom vessel/cargo activity {
+  callsArrived: 0,
+  callsBerthed: 0,
+  callsCompleted: 0,
+  meanWaitH: null,
+  meanTrtH: null,
+  p90WaitH: null,
+  borPct: 0,
+  meanTruckMin: null,
+  p90TruckMin: null,
+  truckArrived: 0,
+  truckExited: 0,
+  truckOpen: 0,
+  peakYardTeu: 0,
+  meanYorPct: 0,
+  throughputTeu: 0,
+  endStock: 0,
+  openCalls: 0,
+  vesselWaitHours: 0,
+  truckWaitHours: 0,
+  meanApproachMin: null,
+  meanGateInWaitMin: null,
+  meanYardWaitMin: null,
+  meanGateOutWaitMin: null,
+  meanInsideMin: null,
+  berthOccupiedH: 0,
+  berthAvailableH: 3600,
+  availableBorPct: 0,
+  truckRejected: 0,
+  unservedCalls: 0,
+  truckOpenAtMonthEnd: 0,
+  truckExitedInMonth: 0,
+  truckRejectedInMonth: 0,
+  unallocatedTeu: 0,
+  rtgBusyHours: 0,
+  headTruckBusyHours: 0,
+  entryLaneBusyHours: 0,
+  exitLaneBusyHours: 0,
+  pilotBusyHours: 0,
+  tugBusyHours: 0,
+  quayEquipmentBusyHours: 0,
+  rtgUtilPct: 0,
+  headTruckUtilPct: 0,
+  entryUtilPct: 0,
+  exitUtilPct: 0,
+  pilotUtilPct: 0,
+  tugUtilPct: 0,
+  quayEquipmentUtilPct: 0,
+  quayHeldHours: 0,
+  openVesselWaitHoursAtMonthEnd: 0,
+  openTruckTimeHoursAtMonthEnd: 0
+}
+PASS Zero pilot capacity prevents berth starts 95
+PASS No available berths prevents berth starts 95
+PASS No inbound lanes prevents modeled truck exit { arrived: 6064, open: 6064 }
+PASS September calendar duration { september: 2592000, february: 2419200 }
+PASS Peak reported yard is within physical capacity { peak: 8349, end: 7054 }
+PASS Manual one-vessel and truck fixture with independent keyed RNG arithmetic {
+  vesselWaitSec: 3464,
+  berthHours: 0.37277777777777776,
+  truckStageSec: { inbound: 152, retrieval: 277, outbound: 238 },
+  truckTurnSec: 667
+}
+PASS Duplicate pickup cannot remove same import lot twice {
+  cargoConserved: true,
+  workloadConserved: true,
+  truckConserved: true,
+  resourcesWithinBounds: true,
+  plannedTeu: 2,
+  unallocatedTeu: 0,
+  dischargedImport: 1,
+  receivedImport: 1,
+  deliveredImport: 1,
+  exportHandled: 1,
+  activeStock: 0,
+  inProcess: 0,
+  unprocessed: 0,
+  arrived: 2,
+  exited: 1,
+  rejected: 1,
+  open: 0,
+  stagingPeak: 1,
+  operations: 15,
+  events: 29
+}
+PASS Cargo release hold actually prevents retrieval { ready: 1479719, retrieve: 1479719 }
+PASS Closed shared handling pool holds berth work {
+  cargoConserved: true,
+  workloadConserved: true,
+  truckConserved: true,
+  resourcesWithinBounds: true,
+  plannedTeu: 2,
+  unallocatedTeu: 0,
+  dischargedImport: 1,
+  receivedImport: 0,
+  deliveredImport: 0,
+  exportHandled: 1,
+  activeStock: 0,
+  inProcess: 1,
+  unprocessed: 0,
+  arrived: 0,
+  exited: 0,
+  rejected: 0,
+  open: 0,
+  stagingPeak: 0,
+  operations: 5,
+  events: 8
+}
+PASS Actual waiting/incompatible berth bookmark {
+  id: 'incompatible',
+  label: 'Open berth, waiting ship',
+  timeSec: 140559,
+  subjectId: 'V005',
+  detail: 'Compatible berths occupied; an open berth is physically or operationally incompatible.'
+}
+PASS Matched queue migration can worsen total after faster inbound service {
+  visits: 5001,
+  gate: [ 78.142113127001, 20.89002845962291 ],
+  yard: [ 990.008555674137, 1081.4210494485937 ],
+  turn: [ 1148.3520419779436, 1157.6547207399492 ]
+}
+{
+  "checks": [
+    {
+      "name": "Case data source and September preserved",
+      "ok": true,
+      "detail": {
+        "calls": 95,
+        "teu": 207085
+      }
+    },
+    {
+      "name": "Stable ledger and metrics for same seed & config",
+      "ok": true,
+      "detail": "f67f59dae4dc52407cbc48fb5bd83cb7e623ac1c5403a5be673a2500aa159ede"
+    },
+    {
+      "name": "Ledger chronological, integer seconds and unique IDs",
+      "ok": true,
+      "detail": 57441
+    },
+    {
+      "name": "Vessel IDs unique, clipped call count, exact aggregate workload",
+      "ok": true,
+      "detail": 95
+    },
+    {
+      "name": "Berth service intervals never overlap",
+      "ok": true,
+      "detail": "all 5 berth sequences"
+    },
+    {
+      "name": "Manual per-vessel waiting arithmetic",
+      "ok": true,
+      "detail": {
+        "count": 95,
+        "sumHours": 501.4772222222222,
+        "mean": 5.278707602339181
+      }
+    },
+    {
+      "name": "Snapshot invariants at 101 monotonically spaced seeks",
+      "ok": true,
+      "detail": {
+        "peakSampledYard": 8177,
+        "totalMs": 37
+      }
+    },
+    {
+      "name": "Matched clustering changes event timings, preserves IDs & workloads",
+      "ok": true,
+      "detail": {
+        "reference": 5.278707602339181,
+        "clustered": 5.844315789473682
+      }
+    },
+    {
+      "name": "Zero demand: no phantom vessel/cargo activity",
+      "ok": true,
+      "detail": {
+        "callsArrived": 0,
+        "callsBerthed": 0,
+        "callsCompleted": 0,
+        "meanWaitH": null,
+        "meanTrtH": null,
+        "p90WaitH": null,
+        "borPct": 0,
+        "meanTruckMin": null,
+        "p90TruckMin": null,
+        "truckArrived": 0,
+        "truckExited": 0,
+        "truckOpen": 0,
+        "peakYardTeu": 0,
+        "meanYorPct": 0,
+        "throughputTeu": 0,
+        "endStock": 0,
+        "openCalls": 0,
+        "vesselWaitHours": 0,
+        "truckWaitHours": 0,
+        "meanApproachMin": null,
+        "meanGateInWaitMin": null,
+        "meanYardWaitMin": null,
+        "meanGateOutWaitMin": null,
+        "meanInsideMin": null,
+        "berthOccupiedH": 0,
+        "berthAvailableH": 3600,
+        "availableBorPct": 0,
+        "truckRejected": 0,
+        "unservedCalls": 0,
+        "truckOpenAtMonthEnd": 0,
+        "truckExitedInMonth": 0,
+        "truckRejectedInMonth": 0,
+        "unallocatedTeu": 0,
+        "rtgBusyHours": 0,
+        "headTruckBusyHours": 0,
+        "entryLaneBusyHours": 0,
+        "exitLaneBusyHours": 0,
+        "pilotBusyHours": 0,
+        "tugBusyHours": 0,
+        "quayEquipmentBusyHours": 0,
+        "rtgUtilPct": 0,
+        "headTruckUtilPct": 0,
+        "entryUtilPct": 0,
+        "exitUtilPct": 0,
+        "pilotUtilPct": 0,
+        "tugUtilPct": 0,
+        "quayEquipmentUtilPct": 0,
+        "quayHeldHours": 0,
+        "openVesselWaitHoursAtMonthEnd": 0,
+        "openTruckTimeHoursAtMonthEnd": 0
+      }
+    },
+    {
+      "name": "Zero pilot capacity prevents berth starts",
+      "ok": true,
+      "detail": 95
+    },
+    {
+      "name": "No available berths prevents berth starts",
+      "ok": true,
+      "detail": 95
+    },
+    {
+      "name": "No inbound lanes prevents modeled truck exit",
+      "ok": true,
+      "detail": {
+        "arrived": 6064,
+        "open": 6064
+      }
+    },
+    {
+      "name": "September calendar duration",
+      "ok": true,
+      "detail": {
+        "september": 2592000,
+        "february": 2419200
+      }
+    },
+    {
+      "name": "Peak reported yard is within physical capacity",
+      "ok": true,
+      "detail": {
+        "peak": 8349,
+        "end": 7054
+      }
+    },
+    {
+      "name": "Manual one-vessel and truck fixture with independent keyed RNG arithmetic",
+      "ok": true,
+      "detail": {
+        "vesselWaitSec": 3464,
+        "berthHours": 0.37277777777777776,
+        "truckStageSec": {
+          "inbound": 152,
+          "retrieval": 277,
+          "outbound": 238
+        },
+        "truckTurnSec": 667
+      }
+    },
+    {
+      "name": "Duplicate pickup cannot remove same import lot twice",
+      "ok": true,
+      "detail": {
+        "cargoConserved": true,
+        "workloadConserved": true,
+        "truckConserved": true,
+        "resourcesWithinBounds": true,
+        "plannedTeu": 2,
+        "unallocatedTeu": 0,
+        "dischargedImport": 1,
+        "receivedImport": 1,
+        "deliveredImport": 1,
+        "exportHandled": 1,
+        "activeStock": 0,
+        "inProcess": 0,
+        "unprocessed": 0,
+        "arrived": 2,
+        "exited": 1,
+        "rejected": 1,
+        "open": 0,
+        "stagingPeak": 1,
+        "operations": 15,
+        "events": 29
+      }
+    },
+    {
+      "name": "Cargo release hold actually prevents retrieval",
+      "ok": true,
+      "detail": {
+        "ready": 1479719,
+        "retrieve": 1479719
+      }
+    },
+    {
+      "name": "Closed shared handling pool holds berth work",
+      "ok": true,
+      "detail": {
+        "cargoConserved": true,
+        "workloadConserved": true,
+        "truckConserved": true,
+        "resourcesWithinBounds": true,
+        "plannedTeu": 2,
+        "unallocatedTeu": 0,
+        "dischargedImport": 1,
+        "receivedImport": 0,
+        "deliveredImport": 0,
+        "exportHandled": 1,
+        "activeStock": 0,
+        "inProcess": 1,
+        "unprocessed": 0,
+        "arrived": 0,
+        "exited": 0,
+        "rejected": 0,
+        "open": 0,
+        "stagingPeak": 0,
+        "operations": 5,
+        "events": 8
+      }
+    },
+    {
+      "name": "Actual waiting/incompatible berth bookmark",
+      "ok": true,
+      "detail": {
+        "id": "incompatible",
+        "label": "Open berth, waiting ship",
+        "timeSec": 140559,
+        "subjectId": "V005",
+        "detail": "Compatible berths occupied; an open berth is physically or operationally incompatible."
+      }
+    },
+    {
+      "name": "Matched queue migration can worsen total after faster inbound service",
+      "ok": true,
+      "detail": {
+        "visits": 5001,
+        "gate": [
+          78.142113127001,
+          20.89002845962291
+        ],
+        "yard": [
+          990.008555674137,
+          1081.4210494485937
+        ],
+        "turn": [
+          1148.3520419779436,
+          1157.6547207399492
+        ]
+      }
+    }
+  ],
+  "referenceMetrics": {
+    "callsArrived": 95,
+    "callsBerthed": 94,
+    "callsCompleted": 90,
+    "meanWaitH": 5.278707602339181,
+    "meanTrtH": 36.96623391812866,
+    "p90WaitH": 15.090555555555556,
+    "borPct": 78.4944598765432,
+    "meanTruckMin": 78.1000072251723,
+    "p90TruckMin": 118.7,
+    "truckArrived": 46135,
+    "truckExited": 46135,
+    "truckOpen": 0,
+    "peakYardTeu": 8349,
+    "meanYorPct": 47.32272689757659,
+    "throughputTeu": 198601,
+    "endStock": 7054,
+    "openCalls": 5,
+    "vesselWaitHours": 501.4772222222222,
+    "truckWaitHours": 14986.897777777747,
+    "meanApproachMin": 0,
+    "meanGateInWaitMin": 18.137591850005457,
+    "meanYardWaitMin": 0.0012831906361764388,
+    "meanGateOutWaitMin": 1.3520508652144076,
+    "meanInsideMin": 59.96241537516707,
+    "berthOccupiedH": 2825.8005555555555,
+    "berthAvailableH": 3600,
+    "availableBorPct": 78.4944598765432,
+    "truckRejected": 0,
+    "unservedCalls": 0,
+    "truckOpenAtMonthEnd": 0,
+    "truckExitedInMonth": 46135,
+    "truckRejectedInMonth": 0,
+    "unallocatedTeu": 0,
+    "rtgBusyHours": 4016.4083333333333,
+    "headTruckBusyHours": 2407.845,
+    "entryLaneBusyHours": 3833.493611111111,
+    "exitLaneBusyHours": 2694.3925,
+    "pilotBusyHours": 159.34805555555556,
+    "tugBusyHours": 179.1761111111111,
+    "quayEquipmentBusyHours": 4735.939444444444,
+    "rtgUtilPct": 23.243103780864196,
+    "headTruckUtilPct": 9.289525462962963,
+    "entryUtilPct": 53.242966820987654,
+    "exitUtilPct": 46.77764756944445,
+    "pilotUtilPct": 7.377224794238683,
+    "tugUtilPct": 6.221392746913581,
+    "quayEquipmentUtilPct": 54.81411394032922,
+    "quayHeldHours": 0,
+    "openVesselWaitHoursAtMonthEnd": 11.27111111111111,
+    "openTruckTimeHoursAtMonthEnd": 0
+  },
+  "runSuiteMs": 2196
+}
+✔ tests/independent-model.qa.mjs (2437.253365ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2451.015162

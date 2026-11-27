@@ -1,0 +1,281 @@
+{
+  "viewport": 1440,
+  "height": 900,
+  "documentWidth": 1440,
+  "bodyWidth": 1440,
+  "canvas": 0,
+  "svg": 12,
+  "buttons": [
+    {
+      "text": "SAMUDRA/NUSANTARA\nPORT INTELLIGENCE WORKBENCH",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Port",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Issues",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Experiments",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Evidence",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "",
+      "name": "Save scenario",
+      "title": "Save scenario",
+      "disabled": false
+    },
+    {
+      "text": "",
+      "name": "Import scenario",
+      "title": "Import scenario",
+      "disabled": false
+    },
+    {
+      "text": "",
+      "name": "Export scenario",
+      "title": "Export scenario",
+      "disabled": false
+    },
+    {
+      "text": "Investigate first",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Operational attention",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "Show open questions",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "I01 · MARINE & BERTH\nSeverity 4/4\nCompatible berth access under peak demand\n\n85.4% September BOR\n\nQuantitative · Control 2/4",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "☆",
+      "name": "Pin Compatible berth access under peak demand",
+      "title": "Pin",
+      "disabled": false
+    },
+    {
+      "text": "I05 · YARD & GATES\nSeverity 4/4\nTruck turnover, gates and road access\n\n79 min September truck turn\n\nQuantitative · Control 2/4",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "☆",
+      "name": "Pin Truck turnover, gates and road access",
+      "title": "Pin",
+      "disabled": false
+    },
+    {
+      "text": "I07 · SAFETY & PEOPLE\nSeverity 4/4\nMixed traffic and fatigue require attention\n\nR01 and R02: 16/25 each\n\nQuantitative · Control 3/4",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "☆",
+      "name": "Pin Mixed traffic and fatigue require attention",
+      "title": "Pin",
+      "disabled": false
+    },
+    {
+      "text": "I13 · HINTERLAND\nSeverity 3/4\nTruck modal concentration and external dependency\n\n94% truck, 4% rail, 2% barge\n\nQuantitative · Control 1/4",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "☆",
+      "name": "Pin Truck modal concentration and external dependency",
+      "title": "Pin",
+      "disabled": false
+    },
+    {
+      "text": "I11 · ENERGY & ENVIRONMENT\nSeverity 3/4\nShore power carbon and grid headroom\n\n18.824 GWh technical potential\n\nQuantitative · Control 2/4",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "☆",
+      "name": "Pin Shore power carbon and grid headroom",
+      "title": "Pin",
+      "disabled": false
+    },
+    {
+      "text": "I10 · ENERGY & ENVIRONMENT\nSeverity 3/4\nDiesel intensity and equipment scope\n\nDiesel Rp76.77bn (all uses)\n\nQuantitative · Control 3/4",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "☆",
+      "name": "Pin Diesel intensity and equipment scope",
+      "title": "Pin",
+      "disabled": false
+    },
+    {
+      "text": "I14 · COMMERCIAL & LAND\nSeverity 3/4\nCapacity pressure and commercial accounting\n\n2,021,846 TEU of 2.6m design capacity\n\nQuantitative · Control 2/4",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "☆",
+      "name": "Pin Capacity pressure and commercial accounting",
+      "title": "Pin",
+      "disabled": false
+    },
+    {
+      "text": "I03 · QUAY & EQUIPMENT\nSeverity 3/4\nEquipment workload and interruptions\n\n8 QC, 4 MHC; 24 RTG\n\nQuantitative · Control 3/4",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "☆",
+      "name": "Pin Equipment workload and interruptions",
+      "title": "Pin",
+      "disabled": false
+    },
+    {
+      "text": "I04 · YARD & GATES\nSeverity 3/4\nYard receiving and retrieval pressure\n\n13,500 TEU slots\n\nQuantitative · Control 3/4",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "☆",
+      "name": "Pin Yard receiving and retrieval pressure",
+      "title": "Pin",
+      "disabled": false
+    },
+    {
+      "text": "I08 · SAFETY & PEOPLE\nSeverity 3/4\nReadiness and staffing differences\n\nHeavy equipment 2.6/5; gate/documents 2.1/5 readiness\n\nQuantitative · Control 3/4",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "☆",
+      "name": "Pin Readiness and staffing differences",
+      "title": "Pin",
+      "disabled": false
+    },
+    {
+      "text": "I02 · MARINE & BERTH\nSeverity 3/4\nAuthority and nautical readiness\n\n10.4h mean ATA→ATB process step\n\nQualitative · Control 1/4",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "☆",
+      "name": "Pin Authority and nautical readiness",
+      "title": "Pin",
+      "disabled": false
+    },
+    {
+      "text": "I06 · DIGITAL & RELEASE\nSeverity 3/4\nSeparate planning and release handoffs\n\nCEISA daily batch\n\nQualitative · Control 2/4",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "☆",
+      "name": "Pin Separate planning and release handoffs",
+      "title": "Pin",
+      "disabled": false
+    },
+    {
+      "text": "I09 · DIGITAL & RELEASE\nSeverity 3/4\nInformation-system continuity and cyber risk\n\nR07 TOS disruption 12; R11 Cyberattack 10\n\nQualitative · Control 2/4",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "☆",
+      "name": "Pin Information-system continuity and cyber risk",
+      "title": "Pin",
+      "disabled": false
+    },
+    {
+      "text": "I15 · COMMERCIAL & LAND\nSeverity 2/4\nLand buffer and disruption inventory\n\nUnused 6.5ha; CFS 55% utilization\n\nQuantitative · Control 2/4",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "☆",
+      "name": "Pin Land buffer and disruption inventory",
+      "title": "Pin",
+      "disabled": false
+    },
+    {
+      "text": "I12 · ENERGY & ENVIRONMENT\nSeverity 2/4\nSolar generation and waste context\n\nSolar potential 12.162 GWh/year; electricity 18.475 GWh/year\n\nQuantitative · Control 3/4",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "☆",
+      "name": "Pin Solar generation and waste context",
+      "title": "Pin",
+      "disabled": false
+    },
+    {
+      "text": "☆ Pin",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "B1 ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "B3 ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    },
+    {
+      "text": "B5 ↗",
+      "name": null,
+      "title": "",
+      "disabled": false
+    }
+  ],
+  "text": "SAMUDRA/NUSANTARA\nPORT INTELLIGENCE WORKBENCH\nPort\nIssues\nExperiments\nEvidence\nLOCAL SESSION\nDIAGNOSIS WORKBENCH · 02\nIssue register\n\nTrace observed pressures, competing mechanisms and unresolved evidence. Priorities are diagnostic, not investment recommendations.\n\n15\nConcern families\nInvestigate first\nOperational attention\nAuthored facets, not audit ratings\nShow open questions\nSort: severity → evidence → lower operator control\nFocus on measured pressure and unresolved mechanism ownership.\nDomain\nAll domains\nMarine & berth\nQuay & equipment\nYard & gates\nDigital & release\nSafety & people\nEnergy & environment\nHinterland\nCommercial & land\nEvidence\nAll evidence\nQuantitative\nQualitative\nContext only\nPinned only (0)\nWeighted view (optional)\n15 matching issues\nI01 · MARINE & BERTH\nSeverity 4/4\nCompatible berth access under peak demand\n\n85.4% September BOR\n\nQuantitative · Control 2/4\n☆\nI05 · YARD & GATES\nSeverity 4/4\nTruck turnover, gates and road access\n\n79 min September truck turn\n\nQuantitative · Control 2/4\n☆\nI07 · SAFETY & PEOPLE\nSeverity 4/4\nMixed traffic and fatigue require attention\n\nR01 and R02: 16/25 each\n\nQuantitative · Control 3/4\n☆\nI13 · HINTERLAND\nSeverity 3/4\nTruck modal concentration and external dependency\n\n94% truck, 4% rail, 2% barge\n\nQuantitative · Control 1/4\n☆\nI11 · ENERGY & ENVIRONMENT\nSeverity 3/4\nShore power carbon and grid headroom\n\n18.824 GWh technical potential\n\nQuantitative · Control 2/4\n☆\nI10 · ENERGY & ENVIRONMENT\nSeverity 3/4\nDiesel intensity and equipment scope\n\nDiesel Rp76.77bn (all uses)\n\nQuantitative · Control 3/4\n☆\nI14 · COMMERCIAL & LAND\nSeverity 3/4\nCapacity pressure and commercial accounting\n\n2,021,846 TEU of 2.6m design capacity\n\nQuantitative · Control 2/4\n☆\nI03 · QUAY & EQUIPMENT\nSeverity 3/4\nEquipment workload and interruptions\n\n8 QC, 4 MHC; 24 RTG\n\nQuantitative · Control 3/4\n☆\nI04 · YARD & GATES\nSeverity 3/4\nYard receiving and retrieval pressure\n\n13,500 TEU slots\n\nQuantitative · Control 3/4\n☆\nI08 · SAFETY & PEOPLE\nSeverity 3/4\nReadiness and staffing differences\n\nHeavy equipment 2.6/5; gate/documents 2.1/5 readiness\n\nQuantitative · Control 3/4\n☆\nI02 · MARINE & BERTH\nSeverity 3/4\nAuthority and nautical readiness\n\n10.4h mean ATA→ATB process step\n\nQualitative · Control 1/4\n☆\nI06 · DIGITAL & RELEASE\nSeverity 3/4\nSeparate planning and release handoffs\n\nCEISA daily batch\n\nQualitative · Control 2/4\n☆\nI09 · DIGITAL & RELEASE\nSeverity 3/4\nInformation-system continuity and cyber risk\n\nR07 TOS disruption 12; R11 Cyberattack 10\n\nQualitative · Control 2/4\n☆\nI15 · COMMERCIAL & LAND\nSeverity 2/4\nLand buffer and disruption inventory\n\nUnused 6.5ha; CFS 55% utilization\n\nQuantitative · Control 2/4\n☆\nI12 · ENERGY & ENVIRONMENT\nSeverity 2/4\nSolar generation and waste context\n\nSolar potential 12.162 GWh/year; electricity 18.475 GWh/year\n\nQuantitative · Control 3/4\n☆\nI01 / MARINE & BERTH\nCompatible berth access under peak demand\n☆ Pin\nQuantitative evidence\nDiagnostic rating\nSeverity\n4/4\nEvidence\n4/4\nUrgency\n4/4\nControl\n2/4\nMeasured / reported\n85.4% September BOR\n17.4h ATA→ATB; 49.4h TRT\nB3/B5 monthly max BOR 91.6%\nMechanism to investigate\nArrival bunching and compatibility restrictions may coexist with unused berth-hours.\nTerminal holds may prevent a physically free berth from taking a vessel.\nCompeting explanations\nMarine access, vessel readiness or changing call mix could explain waiting.\nWhy attention matters\n\nElevated recorded BOR and waiting; mechanism unresolved.\n\nDecision owner\nOperator / port authority / shipping line\n"
+}

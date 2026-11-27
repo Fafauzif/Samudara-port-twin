@@ -1,0 +1,1096 @@
+date,portid,portname,portcalls_container
+2025-01-01,port514,Tanjung Priok,9
+2025-01-02,port514,Tanjung Priok,14
+2025-01-03,port514,Tanjung Priok,11
+2025-01-04,port514,Tanjung Priok,17
+2025-01-05,port514,Tanjung Priok,12
+2025-01-06,port514,Tanjung Priok,9
+2025-01-07,port514,Tanjung Priok,12
+2025-01-08,port514,Tanjung Priok,10
+2025-01-09,port514,Tanjung Priok,17
+2025-01-10,port514,Tanjung Priok,14
+2025-01-11,port514,Tanjung Priok,16
+2025-01-12,port514,Tanjung Priok,15
+2025-01-13,port514,Tanjung Priok,10
+2025-01-14,port514,Tanjung Priok,17
+2025-01-15,port514,Tanjung Priok,12
+2025-01-16,port514,Tanjung Priok,13
+2025-01-17,port514,Tanjung Priok,17
+2025-01-18,port514,Tanjung Priok,11
+2025-01-19,port514,Tanjung Priok,12
+2025-01-20,port514,Tanjung Priok,10
+2025-01-21,port514,Tanjung Priok,15
+2025-01-22,port514,Tanjung Priok,12
+2025-01-23,port514,Tanjung Priok,13
+2025-01-24,port514,Tanjung Priok,17
+2025-01-25,port514,Tanjung Priok,13
+2025-01-26,port514,Tanjung Priok,11
+2025-01-27,port514,Tanjung Priok,12
+2025-01-28,port514,Tanjung Priok,11
+2025-01-29,port514,Tanjung Priok,10
+2025-01-30,port514,Tanjung Priok,14
+2025-01-31,port514,Tanjung Priok,10
+2025-02-01,port514,Tanjung Priok,17
+2025-02-02,port514,Tanjung Priok,12
+2025-02-03,port514,Tanjung Priok,9
+2025-02-04,port514,Tanjung Priok,14
+2025-02-05,port514,Tanjung Priok,11
+2025-02-06,port514,Tanjung Priok,11
+2025-02-07,port514,Tanjung Priok,14
+2025-02-08,port514,Tanjung Priok,12
+2025-02-09,port514,Tanjung Priok,9
+2025-02-10,port514,Tanjung Priok,15
+2025-02-11,port514,Tanjung Priok,18
+2025-02-12,port514,Tanjung Priok,12
+2025-02-13,port514,Tanjung Priok,13
+2025-02-14,port514,Tanjung Priok,12
+2025-02-15,port514,Tanjung Priok,18
+2025-02-16,port514,Tanjung Priok,15
+2025-02-17,port514,Tanjung Priok,13
+2025-02-18,port514,Tanjung Priok,12
+2025-02-19,port514,Tanjung Priok,13
+2025-02-20,port514,Tanjung Priok,10
+2025-02-21,port514,Tanjung Priok,18
+2025-02-22,port514,Tanjung Priok,11
+2025-02-23,port514,Tanjung Priok,10
+2025-02-24,port514,Tanjung Priok,14
+2025-02-25,port514,Tanjung Priok,9
+2025-02-26,port514,Tanjung Priok,16
+2025-02-27,port514,Tanjung Priok,14
+2025-02-28,port514,Tanjung Priok,13
+2025-03-01,port514,Tanjung Priok,10
+2025-03-02,port514,Tanjung Priok,14
+2025-03-03,port514,Tanjung Priok,9
+2025-03-04,port514,Tanjung Priok,15
+2025-03-05,port514,Tanjung Priok,11
+2025-03-06,port514,Tanjung Priok,10
+2025-03-07,port514,Tanjung Priok,10
+2025-03-08,port514,Tanjung Priok,19
+2025-03-09,port514,Tanjung Priok,13
+2025-03-10,port514,Tanjung Priok,10
+2025-03-11,port514,Tanjung Priok,18
+2025-03-12,port514,Tanjung Priok,11
+2025-03-13,port514,Tanjung Priok,15
+2025-03-14,port514,Tanjung Priok,6
+2025-03-15,port514,Tanjung Priok,14
+2025-03-16,port514,Tanjung Priok,18
+2025-03-17,port514,Tanjung Priok,7
+2025-03-18,port514,Tanjung Priok,14
+2025-03-19,port514,Tanjung Priok,11
+2025-03-20,port514,Tanjung Priok,13
+2025-03-21,port514,Tanjung Priok,9
+2025-03-22,port514,Tanjung Priok,15
+2025-03-23,port514,Tanjung Priok,12
+2025-03-24,port514,Tanjung Priok,15
+2025-03-25,port514,Tanjung Priok,10
+2025-03-26,port514,Tanjung Priok,13
+2025-03-27,port514,Tanjung Priok,13
+2025-03-28,port514,Tanjung Priok,9
+2025-03-29,port514,Tanjung Priok,7
+2025-03-30,port514,Tanjung Priok,3
+2025-03-31,port514,Tanjung Priok,8
+2025-04-01,port514,Tanjung Priok,11
+2025-04-02,port514,Tanjung Priok,8
+2025-04-03,port514,Tanjung Priok,4
+2025-04-04,port514,Tanjung Priok,15
+2025-04-05,port514,Tanjung Priok,3
+2025-04-06,port514,Tanjung Priok,11
+2025-04-07,port514,Tanjung Priok,10
+2025-04-08,port514,Tanjung Priok,10
+2025-04-09,port514,Tanjung Priok,13
+2025-04-10,port514,Tanjung Priok,8
+2025-04-11,port514,Tanjung Priok,15
+2025-04-12,port514,Tanjung Priok,12
+2025-04-13,port514,Tanjung Priok,12
+2025-04-14,port514,Tanjung Priok,15
+2025-04-15,port514,Tanjung Priok,11
+2025-04-16,port514,Tanjung Priok,13
+2025-04-17,port514,Tanjung Priok,12
+2025-04-18,port514,Tanjung Priok,14
+2025-04-19,port514,Tanjung Priok,11
+2025-04-20,port514,Tanjung Priok,12
+2025-04-21,port514,Tanjung Priok,11
+2025-04-22,port514,Tanjung Priok,12
+2025-04-23,port514,Tanjung Priok,11
+2025-04-24,port514,Tanjung Priok,11
+2025-04-25,port514,Tanjung Priok,13
+2025-04-26,port514,Tanjung Priok,12
+2025-04-27,port514,Tanjung Priok,14
+2025-04-28,port514,Tanjung Priok,9
+2025-04-29,port514,Tanjung Priok,16
+2025-04-30,port514,Tanjung Priok,15
+2025-05-01,port514,Tanjung Priok,12
+2025-05-02,port514,Tanjung Priok,14
+2025-05-03,port514,Tanjung Priok,11
+2025-05-04,port514,Tanjung Priok,8
+2025-05-05,port514,Tanjung Priok,14
+2025-05-06,port514,Tanjung Priok,14
+2025-05-07,port514,Tanjung Priok,18
+2025-05-08,port514,Tanjung Priok,8
+2025-05-09,port514,Tanjung Priok,9
+2025-05-10,port514,Tanjung Priok,14
+2025-05-11,port514,Tanjung Priok,15
+2025-05-12,port514,Tanjung Priok,15
+2025-05-13,port514,Tanjung Priok,13
+2025-05-14,port514,Tanjung Priok,11
+2025-05-15,port514,Tanjung Priok,15
+2025-05-16,port514,Tanjung Priok,11
+2025-05-17,port514,Tanjung Priok,13
+2025-05-18,port514,Tanjung Priok,10
+2025-05-19,port514,Tanjung Priok,13
+2025-05-20,port514,Tanjung Priok,13
+2025-05-21,port514,Tanjung Priok,10
+2025-05-22,port514,Tanjung Priok,13
+2025-05-23,port514,Tanjung Priok,12
+2025-05-24,port514,Tanjung Priok,10
+2025-05-25,port514,Tanjung Priok,17
+2025-05-26,port514,Tanjung Priok,12
+2025-05-27,port514,Tanjung Priok,14
+2025-05-28,port514,Tanjung Priok,10
+2025-05-29,port514,Tanjung Priok,13
+2025-05-30,port514,Tanjung Priok,17
+2025-05-31,port514,Tanjung Priok,13
+2025-06-01,port514,Tanjung Priok,10
+2025-06-02,port514,Tanjung Priok,8
+2025-06-03,port514,Tanjung Priok,15
+2025-06-04,port514,Tanjung Priok,14
+2025-06-05,port514,Tanjung Priok,13
+2025-06-06,port514,Tanjung Priok,10
+2025-06-07,port514,Tanjung Priok,12
+2025-06-08,port514,Tanjung Priok,5
+2025-06-09,port514,Tanjung Priok,17
+2025-06-10,port514,Tanjung Priok,9
+2025-06-11,port514,Tanjung Priok,22
+2025-06-12,port514,Tanjung Priok,9
+2025-06-13,port514,Tanjung Priok,16
+2025-06-14,port514,Tanjung Priok,15
+2025-06-15,port514,Tanjung Priok,17
+2025-06-16,port514,Tanjung Priok,10
+2025-06-17,port514,Tanjung Priok,11
+2025-06-18,port514,Tanjung Priok,14
+2025-06-19,port514,Tanjung Priok,11
+2025-06-20,port514,Tanjung Priok,11
+2025-06-21,port514,Tanjung Priok,17
+2025-06-22,port514,Tanjung Priok,14
+2025-06-23,port514,Tanjung Priok,13
+2025-06-24,port514,Tanjung Priok,6
+2025-06-25,port514,Tanjung Priok,13
+2025-06-26,port514,Tanjung Priok,15
+2025-06-27,port514,Tanjung Priok,13
+2025-06-28,port514,Tanjung Priok,17
+2025-06-29,port514,Tanjung Priok,8
+2025-06-30,port514,Tanjung Priok,12
+2025-07-01,port514,Tanjung Priok,12
+2025-07-02,port514,Tanjung Priok,11
+2025-07-03,port514,Tanjung Priok,11
+2025-07-04,port514,Tanjung Priok,14
+2025-07-05,port514,Tanjung Priok,6
+2025-07-06,port514,Tanjung Priok,16
+2025-07-07,port514,Tanjung Priok,12
+2025-07-08,port514,Tanjung Priok,14
+2025-07-09,port514,Tanjung Priok,14
+2025-07-10,port514,Tanjung Priok,15
+2025-07-11,port514,Tanjung Priok,10
+2025-07-12,port514,Tanjung Priok,17
+2025-07-13,port514,Tanjung Priok,8
+2025-07-14,port514,Tanjung Priok,14
+2025-07-15,port514,Tanjung Priok,12
+2025-07-16,port514,Tanjung Priok,15
+2025-07-17,port514,Tanjung Priok,15
+2025-07-18,port514,Tanjung Priok,16
+2025-07-19,port514,Tanjung Priok,9
+2025-07-20,port514,Tanjung Priok,10
+2025-07-21,port514,Tanjung Priok,11
+2025-07-22,port514,Tanjung Priok,15
+2025-07-23,port514,Tanjung Priok,17
+2025-07-24,port514,Tanjung Priok,8
+2025-07-25,port514,Tanjung Priok,13
+2025-07-26,port514,Tanjung Priok,13
+2025-07-27,port514,Tanjung Priok,15
+2025-07-28,port514,Tanjung Priok,13
+2025-07-29,port514,Tanjung Priok,13
+2025-07-30,port514,Tanjung Priok,12
+2025-07-31,port514,Tanjung Priok,11
+2025-08-01,port514,Tanjung Priok,10
+2025-08-02,port514,Tanjung Priok,10
+2025-08-03,port514,Tanjung Priok,14
+2025-08-04,port514,Tanjung Priok,15
+2025-08-05,port514,Tanjung Priok,12
+2025-08-06,port514,Tanjung Priok,13
+2025-08-07,port514,Tanjung Priok,18
+2025-08-08,port514,Tanjung Priok,9
+2025-08-09,port514,Tanjung Priok,12
+2025-08-10,port514,Tanjung Priok,19
+2025-08-11,port514,Tanjung Priok,14
+2025-08-12,port514,Tanjung Priok,7
+2025-08-13,port514,Tanjung Priok,16
+2025-08-14,port514,Tanjung Priok,13
+2025-08-15,port514,Tanjung Priok,14
+2025-08-16,port514,Tanjung Priok,16
+2025-08-17,port514,Tanjung Priok,9
+2025-08-18,port514,Tanjung Priok,8
+2025-08-19,port514,Tanjung Priok,15
+2025-08-20,port514,Tanjung Priok,11
+2025-08-21,port514,Tanjung Priok,12
+2025-08-22,port514,Tanjung Priok,11
+2025-08-23,port514,Tanjung Priok,12
+2025-08-24,port514,Tanjung Priok,16
+2025-08-25,port514,Tanjung Priok,16
+2025-08-26,port514,Tanjung Priok,16
+2025-08-27,port514,Tanjung Priok,9
+2025-08-28,port514,Tanjung Priok,14
+2025-08-29,port514,Tanjung Priok,19
+2025-08-30,port514,Tanjung Priok,8
+2025-08-31,port514,Tanjung Priok,13
+2025-09-01,port514,Tanjung Priok,16
+2025-09-02,port514,Tanjung Priok,9
+2025-09-03,port514,Tanjung Priok,18
+2025-09-04,port514,Tanjung Priok,13
+2025-09-05,port514,Tanjung Priok,9
+2025-09-06,port514,Tanjung Priok,10
+2025-09-07,port514,Tanjung Priok,12
+2025-09-08,port514,Tanjung Priok,20
+2025-09-09,port514,Tanjung Priok,8
+2025-09-10,port514,Tanjung Priok,9
+2025-09-11,port514,Tanjung Priok,16
+2025-09-12,port514,Tanjung Priok,12
+2025-09-13,port514,Tanjung Priok,12
+2025-09-14,port514,Tanjung Priok,13
+2025-09-15,port514,Tanjung Priok,14
+2025-09-16,port514,Tanjung Priok,16
+2025-09-17,port514,Tanjung Priok,13
+2025-09-18,port514,Tanjung Priok,13
+2025-09-19,port514,Tanjung Priok,11
+2025-09-20,port514,Tanjung Priok,14
+2025-09-21,port514,Tanjung Priok,13
+2025-09-22,port514,Tanjung Priok,10
+2025-09-23,port514,Tanjung Priok,15
+2025-09-24,port514,Tanjung Priok,11
+2025-09-25,port514,Tanjung Priok,8
+2025-09-26,port514,Tanjung Priok,17
+2025-09-27,port514,Tanjung Priok,14
+2025-09-28,port514,Tanjung Priok,10
+2025-09-29,port514,Tanjung Priok,10
+2025-09-30,port514,Tanjung Priok,12
+2025-10-01,port514,Tanjung Priok,9
+2025-10-02,port514,Tanjung Priok,12
+2025-10-03,port514,Tanjung Priok,18
+2025-10-04,port514,Tanjung Priok,18
+2025-10-05,port514,Tanjung Priok,15
+2025-10-06,port514,Tanjung Priok,5
+2025-10-07,port514,Tanjung Priok,17
+2025-10-08,port514,Tanjung Priok,17
+2025-10-09,port514,Tanjung Priok,16
+2025-10-10,port514,Tanjung Priok,9
+2025-10-11,port514,Tanjung Priok,12
+2025-10-12,port514,Tanjung Priok,12
+2025-10-13,port514,Tanjung Priok,13
+2025-10-14,port514,Tanjung Priok,12
+2025-10-15,port514,Tanjung Priok,9
+2025-10-16,port514,Tanjung Priok,11
+2025-10-17,port514,Tanjung Priok,13
+2025-10-18,port514,Tanjung Priok,15
+2025-10-19,port514,Tanjung Priok,8
+2025-10-20,port514,Tanjung Priok,14
+2025-10-21,port514,Tanjung Priok,19
+2025-10-22,port514,Tanjung Priok,11
+2025-10-23,port514,Tanjung Priok,16
+2025-10-24,port514,Tanjung Priok,12
+2025-10-25,port514,Tanjung Priok,12
+2025-10-26,port514,Tanjung Priok,12
+2025-10-27,port514,Tanjung Priok,12
+2025-10-28,port514,Tanjung Priok,10
+2025-10-29,port514,Tanjung Priok,13
+2025-10-30,port514,Tanjung Priok,15
+2025-10-31,port514,Tanjung Priok,15
+2025-11-01,port514,Tanjung Priok,11
+2025-11-02,port514,Tanjung Priok,11
+2025-11-03,port514,Tanjung Priok,14
+2025-11-04,port514,Tanjung Priok,13
+2025-11-05,port514,Tanjung Priok,7
+2025-11-06,port514,Tanjung Priok,16
+2025-11-07,port514,Tanjung Priok,11
+2025-11-08,port514,Tanjung Priok,8
+2025-11-09,port514,Tanjung Priok,8
+2025-11-10,port514,Tanjung Priok,9
+2025-11-11,port514,Tanjung Priok,14
+2025-11-12,port514,Tanjung Priok,17
+2025-11-13,port514,Tanjung Priok,18
+2025-11-14,port514,Tanjung Priok,11
+2025-11-15,port514,Tanjung Priok,12
+2025-11-16,port514,Tanjung Priok,10
+2025-11-17,port514,Tanjung Priok,15
+2025-11-18,port514,Tanjung Priok,8
+2025-11-19,port514,Tanjung Priok,13
+2025-11-20,port514,Tanjung Priok,11
+2025-11-21,port514,Tanjung Priok,15
+2025-11-22,port514,Tanjung Priok,14
+2025-11-23,port514,Tanjung Priok,8
+2025-11-24,port514,Tanjung Priok,16
+2025-11-25,port514,Tanjung Priok,13
+2025-11-26,port514,Tanjung Priok,16
+2025-11-27,port514,Tanjung Priok,14
+2025-11-28,port514,Tanjung Priok,12
+2025-11-29,port514,Tanjung Priok,10
+2025-11-30,port514,Tanjung Priok,10
+2025-12-01,port514,Tanjung Priok,7
+2025-12-02,port514,Tanjung Priok,14
+2025-12-03,port514,Tanjung Priok,13
+2025-12-04,port514,Tanjung Priok,13
+2025-12-05,port514,Tanjung Priok,18
+2025-12-06,port514,Tanjung Priok,13
+2025-12-07,port514,Tanjung Priok,13
+2025-12-08,port514,Tanjung Priok,11
+2025-12-09,port514,Tanjung Priok,13
+2025-12-10,port514,Tanjung Priok,6
+2025-12-11,port514,Tanjung Priok,14
+2025-12-12,port514,Tanjung Priok,18
+2025-12-13,port514,Tanjung Priok,10
+2025-12-14,port514,Tanjung Priok,12
+2025-12-15,port514,Tanjung Priok,13
+2025-12-16,port514,Tanjung Priok,10
+2025-12-17,port514,Tanjung Priok,12
+2025-12-18,port514,Tanjung Priok,11
+2025-12-19,port514,Tanjung Priok,13
+2025-12-20,port514,Tanjung Priok,14
+2025-12-21,port514,Tanjung Priok,10
+2025-12-22,port514,Tanjung Priok,15
+2025-12-23,port514,Tanjung Priok,17
+2025-12-24,port514,Tanjung Priok,12
+2025-12-25,port514,Tanjung Priok,8
+2025-12-26,port514,Tanjung Priok,16
+2025-12-27,port514,Tanjung Priok,13
+2025-12-28,port514,Tanjung Priok,12
+2025-12-29,port514,Tanjung Priok,12
+2025-12-30,port514,Tanjung Priok,11
+2025-12-31,port514,Tanjung Priok,11
+2025-01-01,port1237,Surabaya,7
+2025-01-02,port1237,Surabaya,8
+2025-01-03,port1237,Surabaya,7
+2025-01-04,port1237,Surabaya,5
+2025-01-05,port1237,Surabaya,10
+2025-01-06,port1237,Surabaya,7
+2025-01-07,port1237,Surabaya,11
+2025-01-08,port1237,Surabaya,7
+2025-01-09,port1237,Surabaya,8
+2025-01-10,port1237,Surabaya,8
+2025-01-11,port1237,Surabaya,8
+2025-01-12,port1237,Surabaya,5
+2025-01-13,port1237,Surabaya,5
+2025-01-14,port1237,Surabaya,11
+2025-01-15,port1237,Surabaya,5
+2025-01-16,port1237,Surabaya,8
+2025-01-17,port1237,Surabaya,8
+2025-01-18,port1237,Surabaya,9
+2025-01-19,port1237,Surabaya,5
+2025-01-20,port1237,Surabaya,7
+2025-01-21,port1237,Surabaya,9
+2025-01-22,port1237,Surabaya,11
+2025-01-23,port1237,Surabaya,9
+2025-01-24,port1237,Surabaya,7
+2025-01-25,port1237,Surabaya,6
+2025-01-26,port1237,Surabaya,9
+2025-01-27,port1237,Surabaya,7
+2025-01-28,port1237,Surabaya,9
+2025-01-29,port1237,Surabaya,3
+2025-01-30,port1237,Surabaya,6
+2025-01-31,port1237,Surabaya,9
+2025-02-01,port1237,Surabaya,7
+2025-02-02,port1237,Surabaya,6
+2025-02-03,port1237,Surabaya,5
+2025-02-04,port1237,Surabaya,8
+2025-02-05,port1237,Surabaya,9
+2025-02-06,port1237,Surabaya,6
+2025-02-07,port1237,Surabaya,10
+2025-02-08,port1237,Surabaya,6
+2025-02-09,port1237,Surabaya,8
+2025-02-10,port1237,Surabaya,8
+2025-02-11,port1237,Surabaya,5
+2025-02-12,port1237,Surabaya,8
+2025-02-13,port1237,Surabaya,12
+2025-02-14,port1237,Surabaya,7
+2025-02-15,port1237,Surabaya,9
+2025-02-16,port1237,Surabaya,11
+2025-02-17,port1237,Surabaya,5
+2025-02-18,port1237,Surabaya,12
+2025-02-19,port1237,Surabaya,8
+2025-02-20,port1237,Surabaya,10
+2025-02-21,port1237,Surabaya,5
+2025-02-22,port1237,Surabaya,11
+2025-02-23,port1237,Surabaya,6
+2025-02-24,port1237,Surabaya,13
+2025-02-25,port1237,Surabaya,10
+2025-02-26,port1237,Surabaya,7
+2025-02-27,port1237,Surabaya,9
+2025-02-28,port1237,Surabaya,7
+2025-03-01,port1237,Surabaya,7
+2025-03-02,port1237,Surabaya,6
+2025-03-03,port1237,Surabaya,5
+2025-03-04,port1237,Surabaya,9
+2025-03-05,port1237,Surabaya,8
+2025-03-06,port1237,Surabaya,8
+2025-03-07,port1237,Surabaya,9
+2025-03-08,port1237,Surabaya,5
+2025-03-09,port1237,Surabaya,10
+2025-03-10,port1237,Surabaya,6
+2025-03-11,port1237,Surabaya,10
+2025-03-12,port1237,Surabaya,8
+2025-03-13,port1237,Surabaya,9
+2025-03-14,port1237,Surabaya,5
+2025-03-15,port1237,Surabaya,12
+2025-03-16,port1237,Surabaya,7
+2025-03-17,port1237,Surabaya,9
+2025-03-18,port1237,Surabaya,8
+2025-03-19,port1237,Surabaya,7
+2025-03-20,port1237,Surabaya,11
+2025-03-21,port1237,Surabaya,8
+2025-03-22,port1237,Surabaya,5
+2025-03-23,port1237,Surabaya,10
+2025-03-24,port1237,Surabaya,8
+2025-03-25,port1237,Surabaya,8
+2025-03-26,port1237,Surabaya,7
+2025-03-27,port1237,Surabaya,14
+2025-03-28,port1237,Surabaya,9
+2025-03-29,port1237,Surabaya,7
+2025-03-30,port1237,Surabaya,0
+2025-03-31,port1237,Surabaya,4
+2025-04-01,port1237,Surabaya,2
+2025-04-02,port1237,Surabaya,4
+2025-04-03,port1237,Surabaya,4
+2025-04-04,port1237,Surabaya,10
+2025-04-05,port1237,Surabaya,6
+2025-04-06,port1237,Surabaya,9
+2025-04-07,port1237,Surabaya,7
+2025-04-08,port1237,Surabaya,5
+2025-04-09,port1237,Surabaya,4
+2025-04-10,port1237,Surabaya,9
+2025-04-11,port1237,Surabaya,9
+2025-04-12,port1237,Surabaya,11
+2025-04-13,port1237,Surabaya,8
+2025-04-14,port1237,Surabaya,9
+2025-04-15,port1237,Surabaya,6
+2025-04-16,port1237,Surabaya,4
+2025-04-17,port1237,Surabaya,9
+2025-04-18,port1237,Surabaya,10
+2025-04-19,port1237,Surabaya,9
+2025-04-20,port1237,Surabaya,9
+2025-04-21,port1237,Surabaya,7
+2025-04-22,port1237,Surabaya,11
+2025-04-23,port1237,Surabaya,9
+2025-04-24,port1237,Surabaya,10
+2025-04-25,port1237,Surabaya,9
+2025-04-26,port1237,Surabaya,9
+2025-04-27,port1237,Surabaya,6
+2025-04-28,port1237,Surabaya,7
+2025-04-29,port1237,Surabaya,7
+2025-04-30,port1237,Surabaya,9
+2025-05-01,port1237,Surabaya,9
+2025-05-02,port1237,Surabaya,5
+2025-05-03,port1237,Surabaya,14
+2025-05-04,port1237,Surabaya,8
+2025-05-05,port1237,Surabaya,10
+2025-05-06,port1237,Surabaya,8
+2025-05-07,port1237,Surabaya,9
+2025-05-08,port1237,Surabaya,7
+2025-05-09,port1237,Surabaya,7
+2025-05-10,port1237,Surabaya,11
+2025-05-11,port1237,Surabaya,10
+2025-05-12,port1237,Surabaya,13
+2025-05-13,port1237,Surabaya,4
+2025-05-14,port1237,Surabaya,7
+2025-05-15,port1237,Surabaya,8
+2025-05-16,port1237,Surabaya,14
+2025-05-17,port1237,Surabaya,10
+2025-05-18,port1237,Surabaya,11
+2025-05-19,port1237,Surabaya,5
+2025-05-20,port1237,Surabaya,7
+2025-05-21,port1237,Surabaya,7
+2025-05-22,port1237,Surabaya,10
+2025-05-23,port1237,Surabaya,7
+2025-05-24,port1237,Surabaya,10
+2025-05-25,port1237,Surabaya,6
+2025-05-26,port1237,Surabaya,12
+2025-05-27,port1237,Surabaya,10
+2025-05-28,port1237,Surabaya,8
+2025-05-29,port1237,Surabaya,6
+2025-05-30,port1237,Surabaya,7
+2025-05-31,port1237,Surabaya,11
+2025-06-01,port1237,Surabaya,11
+2025-06-02,port1237,Surabaya,4
+2025-06-03,port1237,Surabaya,8
+2025-06-04,port1237,Surabaya,3
+2025-06-05,port1237,Surabaya,7
+2025-06-06,port1237,Surabaya,9
+2025-06-07,port1237,Surabaya,12
+2025-06-08,port1237,Surabaya,14
+2025-06-09,port1237,Surabaya,6
+2025-06-10,port1237,Surabaya,3
+2025-06-11,port1237,Surabaya,8
+2025-06-12,port1237,Surabaya,9
+2025-06-13,port1237,Surabaya,5
+2025-06-14,port1237,Surabaya,12
+2025-06-15,port1237,Surabaya,8
+2025-06-16,port1237,Surabaya,6
+2025-06-17,port1237,Surabaya,6
+2025-06-18,port1237,Surabaya,9
+2025-06-19,port1237,Surabaya,10
+2025-06-20,port1237,Surabaya,11
+2025-06-21,port1237,Surabaya,6
+2025-06-22,port1237,Surabaya,7
+2025-06-23,port1237,Surabaya,7
+2025-06-24,port1237,Surabaya,9
+2025-06-25,port1237,Surabaya,11
+2025-06-26,port1237,Surabaya,9
+2025-06-27,port1237,Surabaya,10
+2025-06-28,port1237,Surabaya,10
+2025-06-29,port1237,Surabaya,5
+2025-06-30,port1237,Surabaya,7
+2025-07-01,port1237,Surabaya,9
+2025-07-02,port1237,Surabaya,5
+2025-07-03,port1237,Surabaya,11
+2025-07-04,port1237,Surabaya,4
+2025-07-05,port1237,Surabaya,6
+2025-07-06,port1237,Surabaya,6
+2025-07-07,port1237,Surabaya,6
+2025-07-08,port1237,Surabaya,9
+2025-07-09,port1237,Surabaya,10
+2025-07-10,port1237,Surabaya,3
+2025-07-11,port1237,Surabaya,12
+2025-07-12,port1237,Surabaya,11
+2025-07-13,port1237,Surabaya,8
+2025-07-14,port1237,Surabaya,6
+2025-07-15,port1237,Surabaya,8
+2025-07-16,port1237,Surabaya,9
+2025-07-17,port1237,Surabaya,7
+2025-07-18,port1237,Surabaya,11
+2025-07-19,port1237,Surabaya,8
+2025-07-20,port1237,Surabaya,10
+2025-07-21,port1237,Surabaya,6
+2025-07-22,port1237,Surabaya,7
+2025-07-23,port1237,Surabaya,6
+2025-07-24,port1237,Surabaya,6
+2025-07-25,port1237,Surabaya,7
+2025-07-26,port1237,Surabaya,14
+2025-07-27,port1237,Surabaya,8
+2025-07-28,port1237,Surabaya,9
+2025-07-29,port1237,Surabaya,10
+2025-07-30,port1237,Surabaya,7
+2025-07-31,port1237,Surabaya,5
+2025-08-01,port1237,Surabaya,10
+2025-08-02,port1237,Surabaya,8
+2025-08-03,port1237,Surabaya,11
+2025-08-04,port1237,Surabaya,4
+2025-08-05,port1237,Surabaya,8
+2025-08-06,port1237,Surabaya,9
+2025-08-07,port1237,Surabaya,12
+2025-08-08,port1237,Surabaya,9
+2025-08-09,port1237,Surabaya,11
+2025-08-10,port1237,Surabaya,8
+2025-08-11,port1237,Surabaya,8
+2025-08-12,port1237,Surabaya,7
+2025-08-13,port1237,Surabaya,9
+2025-08-14,port1237,Surabaya,9
+2025-08-15,port1237,Surabaya,8
+2025-08-16,port1237,Surabaya,14
+2025-08-17,port1237,Surabaya,11
+2025-08-18,port1237,Surabaya,7
+2025-08-19,port1237,Surabaya,7
+2025-08-20,port1237,Surabaya,7
+2025-08-21,port1237,Surabaya,8
+2025-08-22,port1237,Surabaya,6
+2025-08-23,port1237,Surabaya,12
+2025-08-24,port1237,Surabaya,9
+2025-08-25,port1237,Surabaya,8
+2025-08-26,port1237,Surabaya,8
+2025-08-27,port1237,Surabaya,12
+2025-08-28,port1237,Surabaya,8
+2025-08-29,port1237,Surabaya,6
+2025-08-30,port1237,Surabaya,9
+2025-08-31,port1237,Surabaya,9
+2025-09-01,port1237,Surabaya,8
+2025-09-02,port1237,Surabaya,7
+2025-09-03,port1237,Surabaya,12
+2025-09-04,port1237,Surabaya,8
+2025-09-05,port1237,Surabaya,12
+2025-09-06,port1237,Surabaya,10
+2025-09-07,port1237,Surabaya,8
+2025-09-08,port1237,Surabaya,11
+2025-09-09,port1237,Surabaya,6
+2025-09-10,port1237,Surabaya,9
+2025-09-11,port1237,Surabaya,10
+2025-09-12,port1237,Surabaya,3
+2025-09-13,port1237,Surabaya,12
+2025-09-14,port1237,Surabaya,7
+2025-09-15,port1237,Surabaya,8
+2025-09-16,port1237,Surabaya,9
+2025-09-17,port1237,Surabaya,9
+2025-09-18,port1237,Surabaya,8
+2025-09-19,port1237,Surabaya,5
+2025-09-20,port1237,Surabaya,10
+2025-09-21,port1237,Surabaya,10
+2025-09-22,port1237,Surabaya,7
+2025-09-23,port1237,Surabaya,4
+2025-09-24,port1237,Surabaya,10
+2025-09-25,port1237,Surabaya,7
+2025-09-26,port1237,Surabaya,7
+2025-09-27,port1237,Surabaya,12
+2025-09-28,port1237,Surabaya,9
+2025-09-29,port1237,Surabaya,10
+2025-09-30,port1237,Surabaya,6
+2025-10-01,port1237,Surabaya,9
+2025-10-02,port1237,Surabaya,8
+2025-10-03,port1237,Surabaya,4
+2025-10-04,port1237,Surabaya,14
+2025-10-05,port1237,Surabaya,4
+2025-10-06,port1237,Surabaya,10
+2025-10-07,port1237,Surabaya,10
+2025-10-08,port1237,Surabaya,8
+2025-10-09,port1237,Surabaya,8
+2025-10-10,port1237,Surabaya,6
+2025-10-11,port1237,Surabaya,7
+2025-10-12,port1237,Surabaya,11
+2025-10-13,port1237,Surabaya,11
+2025-10-14,port1237,Surabaya,6
+2025-10-15,port1237,Surabaya,10
+2025-10-16,port1237,Surabaya,8
+2025-10-17,port1237,Surabaya,11
+2025-10-18,port1237,Surabaya,8
+2025-10-19,port1237,Surabaya,8
+2025-10-20,port1237,Surabaya,9
+2025-10-21,port1237,Surabaya,5
+2025-10-22,port1237,Surabaya,10
+2025-10-23,port1237,Surabaya,11
+2025-10-24,port1237,Surabaya,10
+2025-10-25,port1237,Surabaya,4
+2025-10-26,port1237,Surabaya,10
+2025-10-27,port1237,Surabaya,8
+2025-10-28,port1237,Surabaya,9
+2025-10-29,port1237,Surabaya,10
+2025-10-30,port1237,Surabaya,8
+2025-10-31,port1237,Surabaya,11
+2025-11-01,port1237,Surabaya,11
+2025-11-02,port1237,Surabaya,8
+2025-11-03,port1237,Surabaya,10
+2025-11-04,port1237,Surabaya,4
+2025-11-05,port1237,Surabaya,10
+2025-11-06,port1237,Surabaya,5
+2025-11-07,port1237,Surabaya,12
+2025-11-08,port1237,Surabaya,6
+2025-11-09,port1237,Surabaya,6
+2025-11-10,port1237,Surabaya,8
+2025-11-11,port1237,Surabaya,7
+2025-11-12,port1237,Surabaya,7
+2025-11-13,port1237,Surabaya,14
+2025-11-14,port1237,Surabaya,6
+2025-11-15,port1237,Surabaya,12
+2025-11-16,port1237,Surabaya,4
+2025-11-17,port1237,Surabaya,10
+2025-11-18,port1237,Surabaya,9
+2025-11-19,port1237,Surabaya,7
+2025-11-20,port1237,Surabaya,10
+2025-11-21,port1237,Surabaya,9
+2025-11-22,port1237,Surabaya,10
+2025-11-23,port1237,Surabaya,5
+2025-11-24,port1237,Surabaya,8
+2025-11-25,port1237,Surabaya,12
+2025-11-26,port1237,Surabaya,9
+2025-11-27,port1237,Surabaya,12
+2025-11-28,port1237,Surabaya,8
+2025-11-29,port1237,Surabaya,10
+2025-11-30,port1237,Surabaya,7
+2025-12-01,port1237,Surabaya,6
+2025-12-02,port1237,Surabaya,6
+2025-12-03,port1237,Surabaya,7
+2025-12-04,port1237,Surabaya,11
+2025-12-05,port1237,Surabaya,6
+2025-12-06,port1237,Surabaya,12
+2025-12-07,port1237,Surabaya,10
+2025-12-08,port1237,Surabaya,7
+2025-12-09,port1237,Surabaya,10
+2025-12-10,port1237,Surabaya,9
+2025-12-11,port1237,Surabaya,8
+2025-12-12,port1237,Surabaya,8
+2025-12-13,port1237,Surabaya,10
+2025-12-14,port1237,Surabaya,9
+2025-12-15,port1237,Surabaya,9
+2025-12-16,port1237,Surabaya,11
+2025-12-17,port1237,Surabaya,8
+2025-12-18,port1237,Surabaya,9
+2025-12-19,port1237,Surabaya,6
+2025-12-20,port1237,Surabaya,15
+2025-12-21,port1237,Surabaya,9
+2025-12-22,port1237,Surabaya,6
+2025-12-23,port1237,Surabaya,6
+2025-12-24,port1237,Surabaya,7
+2025-12-25,port1237,Surabaya,9
+2025-12-26,port1237,Surabaya,10
+2025-12-27,port1237,Surabaya,9
+2025-12-28,port1237,Surabaya,12
+2025-12-29,port1237,Surabaya,9
+2025-12-30,port1237,Surabaya,7
+2025-12-31,port1237,Surabaya,10
+2025-01-01,port1179,Semarang,3
+2025-01-02,port1179,Semarang,1
+2025-01-03,port1179,Semarang,4
+2025-01-04,port1179,Semarang,3
+2025-01-05,port1179,Semarang,2
+2025-01-06,port1179,Semarang,4
+2025-01-07,port1179,Semarang,5
+2025-01-08,port1179,Semarang,2
+2025-01-09,port1179,Semarang,2
+2025-01-10,port1179,Semarang,2
+2025-01-11,port1179,Semarang,1
+2025-01-12,port1179,Semarang,3
+2025-01-13,port1179,Semarang,3
+2025-01-14,port1179,Semarang,3
+2025-01-15,port1179,Semarang,3
+2025-01-16,port1179,Semarang,2
+2025-01-17,port1179,Semarang,3
+2025-01-18,port1179,Semarang,1
+2025-01-19,port1179,Semarang,2
+2025-01-20,port1179,Semarang,3
+2025-01-21,port1179,Semarang,3
+2025-01-22,port1179,Semarang,3
+2025-01-23,port1179,Semarang,6
+2025-01-24,port1179,Semarang,1
+2025-01-25,port1179,Semarang,2
+2025-01-26,port1179,Semarang,2
+2025-01-27,port1179,Semarang,1
+2025-01-28,port1179,Semarang,4
+2025-01-29,port1179,Semarang,1
+2025-01-30,port1179,Semarang,3
+2025-01-31,port1179,Semarang,2
+2025-02-01,port1179,Semarang,1
+2025-02-02,port1179,Semarang,2
+2025-02-03,port1179,Semarang,0
+2025-02-04,port1179,Semarang,1
+2025-02-05,port1179,Semarang,2
+2025-02-06,port1179,Semarang,2
+2025-02-07,port1179,Semarang,1
+2025-02-08,port1179,Semarang,4
+2025-02-09,port1179,Semarang,3
+2025-02-10,port1179,Semarang,1
+2025-02-11,port1179,Semarang,4
+2025-02-12,port1179,Semarang,2
+2025-02-13,port1179,Semarang,2
+2025-02-14,port1179,Semarang,3
+2025-02-15,port1179,Semarang,4
+2025-02-16,port1179,Semarang,2
+2025-02-17,port1179,Semarang,2
+2025-02-18,port1179,Semarang,3
+2025-02-19,port1179,Semarang,0
+2025-02-20,port1179,Semarang,3
+2025-02-21,port1179,Semarang,4
+2025-02-22,port1179,Semarang,2
+2025-02-23,port1179,Semarang,1
+2025-02-24,port1179,Semarang,2
+2025-02-25,port1179,Semarang,3
+2025-02-26,port1179,Semarang,3
+2025-02-27,port1179,Semarang,2
+2025-02-28,port1179,Semarang,2
+2025-03-01,port1179,Semarang,2
+2025-03-02,port1179,Semarang,3
+2025-03-03,port1179,Semarang,3
+2025-03-04,port1179,Semarang,2
+2025-03-05,port1179,Semarang,2
+2025-03-06,port1179,Semarang,1
+2025-03-07,port1179,Semarang,1
+2025-03-08,port1179,Semarang,4
+2025-03-09,port1179,Semarang,1
+2025-03-10,port1179,Semarang,3
+2025-03-11,port1179,Semarang,1
+2025-03-12,port1179,Semarang,3
+2025-03-13,port1179,Semarang,2
+2025-03-14,port1179,Semarang,0
+2025-03-15,port1179,Semarang,2
+2025-03-16,port1179,Semarang,2
+2025-03-17,port1179,Semarang,3
+2025-03-18,port1179,Semarang,2
+2025-03-19,port1179,Semarang,3
+2025-03-20,port1179,Semarang,2
+2025-03-21,port1179,Semarang,2
+2025-03-22,port1179,Semarang,4
+2025-03-23,port1179,Semarang,4
+2025-03-24,port1179,Semarang,1
+2025-03-25,port1179,Semarang,3
+2025-03-26,port1179,Semarang,1
+2025-03-27,port1179,Semarang,5
+2025-03-28,port1179,Semarang,1
+2025-03-29,port1179,Semarang,2
+2025-03-30,port1179,Semarang,1
+2025-03-31,port1179,Semarang,2
+2025-04-01,port1179,Semarang,2
+2025-04-02,port1179,Semarang,1
+2025-04-03,port1179,Semarang,4
+2025-04-04,port1179,Semarang,0
+2025-04-05,port1179,Semarang,1
+2025-04-06,port1179,Semarang,1
+2025-04-07,port1179,Semarang,3
+2025-04-08,port1179,Semarang,1
+2025-04-09,port1179,Semarang,3
+2025-04-10,port1179,Semarang,3
+2025-04-11,port1179,Semarang,2
+2025-04-12,port1179,Semarang,3
+2025-04-13,port1179,Semarang,2
+2025-04-14,port1179,Semarang,3
+2025-04-15,port1179,Semarang,2
+2025-04-16,port1179,Semarang,0
+2025-04-17,port1179,Semarang,4
+2025-04-18,port1179,Semarang,3
+2025-04-19,port1179,Semarang,1
+2025-04-20,port1179,Semarang,4
+2025-04-21,port1179,Semarang,3
+2025-04-22,port1179,Semarang,4
+2025-04-23,port1179,Semarang,3
+2025-04-24,port1179,Semarang,2
+2025-04-25,port1179,Semarang,5
+2025-04-26,port1179,Semarang,2
+2025-04-27,port1179,Semarang,2
+2025-04-28,port1179,Semarang,4
+2025-04-29,port1179,Semarang,2
+2025-04-30,port1179,Semarang,1
+2025-05-01,port1179,Semarang,4
+2025-05-02,port1179,Semarang,4
+2025-05-03,port1179,Semarang,2
+2025-05-04,port1179,Semarang,4
+2025-05-05,port1179,Semarang,1
+2025-05-06,port1179,Semarang,3
+2025-05-07,port1179,Semarang,2
+2025-05-08,port1179,Semarang,2
+2025-05-09,port1179,Semarang,4
+2025-05-10,port1179,Semarang,2
+2025-05-11,port1179,Semarang,3
+2025-05-12,port1179,Semarang,2
+2025-05-13,port1179,Semarang,4
+2025-05-14,port1179,Semarang,3
+2025-05-15,port1179,Semarang,3
+2025-05-16,port1179,Semarang,3
+2025-05-17,port1179,Semarang,2
+2025-05-18,port1179,Semarang,4
+2025-05-19,port1179,Semarang,3
+2025-05-20,port1179,Semarang,4
+2025-05-21,port1179,Semarang,3
+2025-05-22,port1179,Semarang,3
+2025-05-23,port1179,Semarang,2
+2025-05-24,port1179,Semarang,3
+2025-05-25,port1179,Semarang,3
+2025-05-26,port1179,Semarang,2
+2025-05-27,port1179,Semarang,4
+2025-05-28,port1179,Semarang,2
+2025-05-29,port1179,Semarang,3
+2025-05-30,port1179,Semarang,2
+2025-05-31,port1179,Semarang,3
+2025-06-01,port1179,Semarang,1
+2025-06-02,port1179,Semarang,4
+2025-06-03,port1179,Semarang,1
+2025-06-04,port1179,Semarang,2
+2025-06-05,port1179,Semarang,1
+2025-06-06,port1179,Semarang,2
+2025-06-07,port1179,Semarang,4
+2025-06-08,port1179,Semarang,3
+2025-06-09,port1179,Semarang,3
+2025-06-10,port1179,Semarang,2
+2025-06-11,port1179,Semarang,2
+2025-06-12,port1179,Semarang,4
+2025-06-13,port1179,Semarang,3
+2025-06-14,port1179,Semarang,3
+2025-06-15,port1179,Semarang,4
+2025-06-16,port1179,Semarang,3
+2025-06-17,port1179,Semarang,2
+2025-06-18,port1179,Semarang,1
+2025-06-19,port1179,Semarang,4
+2025-06-20,port1179,Semarang,4
+2025-06-21,port1179,Semarang,2
+2025-06-22,port1179,Semarang,3
+2025-06-23,port1179,Semarang,4
+2025-06-24,port1179,Semarang,2
+2025-06-25,port1179,Semarang,2
+2025-06-26,port1179,Semarang,1
+2025-06-27,port1179,Semarang,1
+2025-06-28,port1179,Semarang,2
+2025-06-29,port1179,Semarang,4
+2025-06-30,port1179,Semarang,2
+2025-07-01,port1179,Semarang,3
+2025-07-02,port1179,Semarang,4
+2025-07-03,port1179,Semarang,2
+2025-07-04,port1179,Semarang,2
+2025-07-05,port1179,Semarang,4
+2025-07-06,port1179,Semarang,3
+2025-07-07,port1179,Semarang,1
+2025-07-08,port1179,Semarang,4
+2025-07-09,port1179,Semarang,3
+2025-07-10,port1179,Semarang,2
+2025-07-11,port1179,Semarang,2
+2025-07-12,port1179,Semarang,3
+2025-07-13,port1179,Semarang,4
+2025-07-14,port1179,Semarang,3
+2025-07-15,port1179,Semarang,3
+2025-07-16,port1179,Semarang,4
+2025-07-17,port1179,Semarang,3
+2025-07-18,port1179,Semarang,2
+2025-07-19,port1179,Semarang,3
+2025-07-20,port1179,Semarang,3
+2025-07-21,port1179,Semarang,3
+2025-07-22,port1179,Semarang,1
+2025-07-23,port1179,Semarang,2
+2025-07-24,port1179,Semarang,5
+2025-07-25,port1179,Semarang,3
+2025-07-26,port1179,Semarang,3
+2025-07-27,port1179,Semarang,4
+2025-07-28,port1179,Semarang,2
+2025-07-29,port1179,Semarang,1
+2025-07-30,port1179,Semarang,2
+2025-07-31,port1179,Semarang,2
+2025-08-01,port1179,Semarang,2
+2025-08-02,port1179,Semarang,3
+2025-08-03,port1179,Semarang,2
+2025-08-04,port1179,Semarang,3
+2025-08-05,port1179,Semarang,4
+2025-08-06,port1179,Semarang,4
+2025-08-07,port1179,Semarang,2
+2025-08-08,port1179,Semarang,4
+2025-08-09,port1179,Semarang,2
+2025-08-10,port1179,Semarang,4
+2025-08-11,port1179,Semarang,2
+2025-08-12,port1179,Semarang,3
+2025-08-13,port1179,Semarang,3
+2025-08-14,port1179,Semarang,4
+2025-08-15,port1179,Semarang,2
+2025-08-16,port1179,Semarang,4
+2025-08-17,port1179,Semarang,3
+2025-08-18,port1179,Semarang,3
+2025-08-19,port1179,Semarang,4
+2025-08-20,port1179,Semarang,2
+2025-08-21,port1179,Semarang,3
+2025-08-22,port1179,Semarang,3
+2025-08-23,port1179,Semarang,1
+2025-08-24,port1179,Semarang,4
+2025-08-25,port1179,Semarang,1
+2025-08-26,port1179,Semarang,5
+2025-08-27,port1179,Semarang,3
+2025-08-28,port1179,Semarang,2
+2025-08-29,port1179,Semarang,2
+2025-08-30,port1179,Semarang,2
+2025-08-31,port1179,Semarang,3
+2025-09-01,port1179,Semarang,3
+2025-09-02,port1179,Semarang,5
+2025-09-03,port1179,Semarang,2
+2025-09-04,port1179,Semarang,2
+2025-09-05,port1179,Semarang,4
+2025-09-06,port1179,Semarang,3
+2025-09-07,port1179,Semarang,4
+2025-09-08,port1179,Semarang,2
+2025-09-09,port1179,Semarang,5
+2025-09-10,port1179,Semarang,3
+2025-09-11,port1179,Semarang,3
+2025-09-12,port1179,Semarang,4
+2025-09-13,port1179,Semarang,4
+2025-09-14,port1179,Semarang,2
+2025-09-15,port1179,Semarang,3
+2025-09-16,port1179,Semarang,2
+2025-09-17,port1179,Semarang,3
+2025-09-18,port1179,Semarang,1
+2025-09-19,port1179,Semarang,2
+2025-09-20,port1179,Semarang,2
+2025-09-21,port1179,Semarang,4
+2025-09-22,port1179,Semarang,3
+2025-09-23,port1179,Semarang,3
+2025-09-24,port1179,Semarang,2
+2025-09-25,port1179,Semarang,2
+2025-09-26,port1179,Semarang,3
+2025-09-27,port1179,Semarang,2
+2025-09-28,port1179,Semarang,1
+2025-09-29,port1179,Semarang,4
+2025-09-30,port1179,Semarang,3
+2025-10-01,port1179,Semarang,2
+2025-10-02,port1179,Semarang,2
+2025-10-03,port1179,Semarang,3
+2025-10-04,port1179,Semarang,5
+2025-10-05,port1179,Semarang,4
+2025-10-06,port1179,Semarang,3
+2025-10-07,port1179,Semarang,4
+2025-10-08,port1179,Semarang,4
+2025-10-09,port1179,Semarang,3
+2025-10-10,port1179,Semarang,4
+2025-10-11,port1179,Semarang,2
+2025-10-12,port1179,Semarang,4
+2025-10-13,port1179,Semarang,3
+2025-10-14,port1179,Semarang,4
+2025-10-15,port1179,Semarang,2
+2025-10-16,port1179,Semarang,4
+2025-10-17,port1179,Semarang,4
+2025-10-18,port1179,Semarang,2
+2025-10-19,port1179,Semarang,2
+2025-10-20,port1179,Semarang,3
+2025-10-21,port1179,Semarang,2
+2025-10-22,port1179,Semarang,3
+2025-10-23,port1179,Semarang,2
+2025-10-24,port1179,Semarang,3
+2025-10-25,port1179,Semarang,1
+2025-10-26,port1179,Semarang,4
+2025-10-27,port1179,Semarang,2
+2025-10-28,port1179,Semarang,5
+2025-10-29,port1179,Semarang,2
+2025-10-30,port1179,Semarang,3
+2025-10-31,port1179,Semarang,3
+2025-11-01,port1179,Semarang,3
+2025-11-02,port1179,Semarang,5
+2025-11-03,port1179,Semarang,4
+2025-11-04,port1179,Semarang,1
+2025-11-05,port1179,Semarang,2
+2025-11-06,port1179,Semarang,3
+2025-11-07,port1179,Semarang,2
+2025-11-08,port1179,Semarang,1
+2025-11-09,port1179,Semarang,3
+2025-11-10,port1179,Semarang,3
+2025-11-11,port1179,Semarang,2
+2025-11-12,port1179,Semarang,1
+2025-11-13,port1179,Semarang,3
+2025-11-14,port1179,Semarang,2
+2025-11-15,port1179,Semarang,2
+2025-11-16,port1179,Semarang,4
+2025-11-17,port1179,Semarang,4
+2025-11-18,port1179,Semarang,2
+2025-11-19,port1179,Semarang,3
+2025-11-20,port1179,Semarang,2
+2025-11-21,port1179,Semarang,3
+2025-11-22,port1179,Semarang,3
+2025-11-23,port1179,Semarang,3
+2025-11-24,port1179,Semarang,1
+2025-11-25,port1179,Semarang,5
+2025-11-26,port1179,Semarang,4
+2025-11-27,port1179,Semarang,3
+2025-11-28,port1179,Semarang,3
+2025-11-29,port1179,Semarang,3
+2025-11-30,port1179,Semarang,1
+2025-12-01,port1179,Semarang,3
+2025-12-02,port1179,Semarang,3
+2025-12-03,port1179,Semarang,2
+2025-12-04,port1179,Semarang,2
+2025-12-05,port1179,Semarang,4
+2025-12-06,port1179,Semarang,2
+2025-12-07,port1179,Semarang,4
+2025-12-08,port1179,Semarang,2
+2025-12-09,port1179,Semarang,3
+2025-12-10,port1179,Semarang,4
+2025-12-11,port1179,Semarang,3
+2025-12-12,port1179,Semarang,2
+2025-12-13,port1179,Semarang,4
+2025-12-14,port1179,Semarang,2
+2025-12-15,port1179,Semarang,3
+2025-12-16,port1179,Semarang,2
+2025-12-17,port1179,Semarang,3
+2025-12-18,port1179,Semarang,3
+2025-12-19,port1179,Semarang,2
+2025-12-20,port1179,Semarang,2
+2025-12-21,port1179,Semarang,3
+2025-12-22,port1179,Semarang,3
+2025-12-23,port1179,Semarang,3
+2025-12-24,port1179,Semarang,2
+2025-12-25,port1179,Semarang,3
+2025-12-26,port1179,Semarang,2
+2025-12-27,port1179,Semarang,4
+2025-12-28,port1179,Semarang,1
+2025-12-29,port1179,Semarang,3
+2025-12-30,port1179,Semarang,1
+2025-12-31,port1179,Semarang,4

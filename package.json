@@ -1,0 +1,30 @@
+{
+  "name": "samudra-nusantara-port-twin",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node --experimental-strip-types --test tests/*.test.*",
+    "test:source": "node tests/source-appendix.qa.mjs",
+    "test:independent": "node --experimental-strip-types --test tests/independent-model.qa.mjs"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "three": "^0.180.0",
+    "zustand": "^5.0.8"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@types/three": "^0.180.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}

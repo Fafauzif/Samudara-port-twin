@@ -1,0 +1,102 @@
+{
+  "checks": [
+    {
+      "name": "Production static nested-subpath cold load with computed bookmark",
+      "ok": true,
+      "detail": {
+        "loadMs": 1573,
+        "run": "Run 708b12d6",
+        "screenshot": "docs/screenshots/round4-desktop.png"
+      }
+    },
+    {
+      "name": "Software Chromium rAF sample during active replay (not hardware FPS)",
+      "ok": true,
+      "detail": {
+        "frames": 91,
+        "milliseconds": 1511.6999999999998,
+        "rafHz": 60.19712905999869
+      }
+    },
+    {
+      "name": "Round 3 linked trace retest with actual event labels",
+      "ok": true,
+      "detail": "docs/screenshots/round4-linked-truck.png"
+    },
+    {
+      "name": "Actual WebGL context-loss event switches to 2D and preserves time/selection",
+      "ok": true,
+      "detail": "docs/screenshots/round4-context-loss.png"
+    },
+    {
+      "name": "Worker failure does not wipe last successful result",
+      "ok": true,
+      "detail": "Recoverable local worker failure, prior result visible"
+    },
+    {
+      "name": "Storage quota exception gracefully handled",
+      "ok": true,
+      "detail": "Save reports quota failure and points to JSON export"
+    },
+    {
+      "name": "Independent model vs browser export exact match; no invented operator cash",
+      "ok": true,
+      "detail": {
+        "expected": [
+          5.278707602339181,
+          5.844315789473682
+        ],
+        "actual": [
+          5.278707602339181,
+          5.844315789473682
+        ],
+        "delta": 0.5656081871345009,
+        "revenue": null,
+        "screenshot": "docs/screenshots/round4-comparison.png"
+      }
+    },
+    {
+      "name": "Reload on nested static subpath preserves hash route",
+      "ok": true,
+      "detail": "http://127.0.0.1:4173/port-twin/#evidence"
+    },
+    {
+      "name": "Round3 touch retest: pinch camera, active waiting call, dismiss sheet, and 2D berth tap",
+      "ok": true,
+      "detail": "docs/screenshots/round4-mobile-inspector.png"
+    },
+    {
+      "name": "Static subpath has no unexpected outbound requests",
+      "ok": true,
+      "detail": "No external requests"
+    },
+    {
+      "name": "No uncaught browser exceptions",
+      "ok": true,
+      "detail": "No page errors"
+    }
+  ],
+  "console": [],
+  "uncaught": [],
+  "requests": [
+    "http://127.0.0.1:4173/port-twin/",
+    "http://127.0.0.1:4173/port-twin/assets/index-DQf8ftNF.js",
+    "http://127.0.0.1:4173/port-twin/assets/index-B5bd-6sN.css",
+    "http://127.0.0.1:4173/port-twin/assets/worker-BI8X9fJd.js",
+    "http://127.0.0.1:4173/port-twin/",
+    "http://127.0.0.1:4173/port-twin/assets/index-DQf8ftNF.js",
+    "http://127.0.0.1:4173/port-twin/assets/index-B5bd-6sN.css",
+    "http://127.0.0.1:4173/port-twin/assets/worker-BI8X9fJd.js",
+    "http://127.0.0.1:4173/port-twin/assets/worker-BI8X9fJd.js",
+    "http://127.0.0.1:4173/port-twin/",
+    "http://127.0.0.1:4173/port-twin/assets/index-DQf8ftNF.js",
+    "http://127.0.0.1:4173/port-twin/assets/index-B5bd-6sN.css",
+    "http://127.0.0.1:4173/port-twin/assets/worker-BI8X9fJd.js",
+    "http://127.0.0.1:4173/port-twin/",
+    "http://127.0.0.1:4173/port-twin/assets/index-DQf8ftNF.js",
+    "http://127.0.0.1:4173/port-twin/assets/index-B5bd-6sN.css",
+    "http://127.0.0.1:4173/port-twin/assets/worker-BI8X9fJd.js"
+  ],
+  "browser": "158.0.8127.0",
+  "coldLoadMs": 1573
+}
